@@ -1,0 +1,2179 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+#include "verrsrc.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 영어(미국) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "#include ""verrsrc.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#include ""res\\mycam2.rc2""\r\n"
+    "#include ""afxres.rc""\r\n"
+    "#include ""afxprint.rc""\r\n"
+    "#if !defined(_AFXDLL)\r\n"
+    "#include ""afxribbon.rc""\r\n"
+    "#endif\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\MyCAM2.ico"
+IDI_FILE_VIEW           ICON                    "res\\file_view.ico"
+IDI_FILE_VIEW_HC        ICON                    "res\\file_view_hc.ico"
+IDI_CLASS_VIEW          ICON                    "res\\class_view.ico"
+IDI_CLASS_VIEW_HC       ICON                    "res\\class_view_hc.ico"
+IDI_RED                 ICON                    "res\\icon1.ico"
+IDI_MONITOR             ICON                    "res\\monitor.ico"
+IDI_GREEN               ICON                    "res\\green.ico"
+IDI_SKY                 ICON                    "res\\sky.ico"
+IDI_BLUE                ICON                    "res\\blue.ico"
+IDI_PINK                ICON                    "res\\pink.ico"
+IDI_BLACK               ICON                    "res\\black.ico"
+IDI_GRAY                ICON                    "res\\gray.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_MAINFRAME           BITMAP                  "res\\Toolbar.bmp"
+IDR_MAINFRAME_256       BITMAP                  "res\\Toolbar256.bmp"
+IDR_SORT                BITMAP                  "res\\sort.bmp"
+IDB_SORT_24             BITMAP                  "res\\sort_hc.bmp"
+IDB_FILE_VIEW           BITMAP                  "res\\fileview.bmp"
+IDB_FILE_VIEW_24        BITMAP                  "res\\fileview_hc.bmp"
+IDB_CLASS_VIEW          BITMAP                  "res\\classview.bmp"
+IDB_CLASS_VIEW_24       BITMAP                  "res\\classview_hc.bmp"
+IDR_EXPLORER            BITMAP                  "res\\explorer.bmp"
+IDB_EXPLORER_24         BITMAP                  "res\\explorer_hc.bmp"
+IDR_MENU_IMAGES         BITMAP                  "res\\menuimages.bmp"
+IDB_MENU_IMAGES_24      BITMAP                  "res\\menuimages_hc.bmp"
+IDR_LAYERLINETYPE       BITMAP                  "res\\layerlinetype.bmp"
+IDB_LINETYPE            BITMAP                  "res\\linetype_hc.bmp"
+IDB_LINEWIDTH           BITMAP                  "res\\linewidth.bmp"
+IDB_LINECOLOR           BITMAP                  "res\\linecolor.bmp"
+IDR_DRAW_256            BITMAP                  "res\\tooldraw.bmp"
+IDR_DRAW_LINE_SUB       BITMAP                  "res\\draw_line_sub.bmp"
+IDR_DRAW_CIR_SUB        BITMAP                  "res\\draw_cir_sub.bmp"
+IDR_EDIT_TRIM           BITMAP                  "res\\edittrim.bmp"
+IDR_EDIT_TRIM_SUB       BITMAP                  "res\\edittrim_sub.bmp"
+IDR_EDIT_EXTEND_SUB     BITMAP                  "res\\edit_extend_sub.bmp"
+IDR_EDIT_FILLET_SUB     BITMAP                  "res\\edit_fillet_sub.bmp"
+IDR_EDIT_COPY_SUB       BITMAP                  "res\\edit_copy_sub.bmp"
+IDR_TOOL_MISC           BITMAP                  "res\\tool_misc.bmp"
+IDR_TOOL_SNAP           BITMAP                  "res\\tool_snap.bmp"
+IDR_TOOL_WIRE           BITMAP                  "res\\tool_wire.bmp"
+IDR_ARRAY_256           BITMAP                  "res\\array_256.bmp"
+IDR_WIRE_EDIT           BITMAP                  "res\\wireeidt.bmp"
+IDB_LOGO                BITMAP                  "res\\biglogoGray.bmp"
+IDB_IMAGESEL            BITMAP                  "res\\IMAGESEL.BMP"
+IDR_WIRE_INSERT         BITMAP                  "res\\toolwire_ins.bmp"
+IDR_WIRE_MODIFY         BITMAP                  "res\\wire_modify.bmp"
+IDR_TOOL_SEL            BITMAP                  "res\\tool_sel.bmp"
+IDR_ITEM_MASK           BITMAP                  "res\\itemmask.bmp"
+IDR_TOOL_DIM            BITMAP                  "res\\dimension.bmp"
+IDR_TOOL_DIM_SUB        BITMAP                  "res\\draw_dim_sub.bmp"
+IDB_WORK_AREA           BITMAP                  "res\\WORK_AREA.bmp"
+IDR_TOOL_TOOL           BITMAP                  "res\\tool_tool.bmp"
+IDR_TOOLTRACE           BITMAP                  "res\\toolTrace.bmp"
+IDR_WIRE_SUB            BITMAP                  "res\\toolwire_ins.bmp"
+IDR_WIRE_MOD_SUB        BITMAP                  "res\\wire_modify.bmp"
+IDR_WIRE_MAIN           BITMAP                  "res\\wire_main.bmp"
+IDR_EDIT_MAIN           BITMAP                  "res\\edit_main.bmp"
+IDR_DRAW_POINT_SUB      BITMAP                  "res\\draw_point_sub.bmp"
+IDR_DRAW_ARC_SUB        BITMAP                  "res\\draw_arc_sub.bmp"
+IDR_DRAW_POLYGON_SUB    BITMAP                  "res\\draw_polygon_sub.bmp"
+IDR_WIRE_MAKE_SUB       BITMAP                  "res\\wire_make_sub.bmp"
+IDR_DRAW_MAIN           BITMAP                  "res\\drawmain.bmp"
+IDB_IMAGES              BITMAP                  "res\\smallico.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_MAINFRAME TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_FILE_NEW
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE
+    SEPARATOR
+    BUTTON      ID_BUTTON32781
+    BUTTON      ID_BUTTON32782
+    SEPARATOR
+    BUTTON      ID_FILE_PRINT
+    BUTTON      ID_APP_ABOUT
+END
+
+IDR_MAINFRAME_256 TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_FILE_NEW
+    SEPARATOR
+    BUTTON      ID_FILE_OPEN_DXF
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE_AS
+    BUTTON      ID_FILE_SAVE_ALL
+    SEPARATOR
+    BUTTON      ID_EDIT_UNDO
+    BUTTON      ID_EDIT_REDO
+    SEPARATOR
+    BUTTON      ID_FILE_PRINT
+    SEPARATOR
+    BUTTON      ID_FILE_SAVE
+END
+
+IDR_SORT TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_SORT_MENU
+    BUTTON      ID_NEW_FOLDER
+END
+
+IDR_EXPLORER TOOLBAR 16, 15
+BEGIN
+    BUTTON      ID_PROPERTIES
+END
+
+IDR_MENU_IMAGES TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_WINDOW_MANAGER
+    SEPARATOR
+    BUTTON      ID_WINDOW_CASCADE
+    BUTTON      ID_WINDOW_TILE_HORZ
+    BUTTON      ID_TOOLS_MACRO
+    BUTTON      ID_SORTING_SORTALPHABETIC
+    BUTTON      ID_SORTING_SORTBYTYPE
+    BUTTON      ID_SORTING_SORTBYACCESS
+    BUTTON      ID_SORTING_GROUPBYTYPE
+END
+
+IDR_LAYERLINETYPE TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DUMMY_LINETYPE
+    BUTTON      ID_DUMMY_LINEWIDTH
+    BUTTON      ID_DUMMY_LAYER
+    SEPARATOR
+    BUTTON      ID_LAYER_SET
+    BUTTON      ID_DUMMY_COLOR
+    BUTTON      ID_DUMMY_COLOR_TEMP
+END
+
+IDR_DRAW_256 TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_POINT
+    BUTTON      ID_DRAW_POINT_INC
+    SEPARATOR
+    BUTTON      ID_DRAW_LINE
+    BUTTON      ID_DRAW_LINE_HORI
+    SEPARATOR
+    BUTTON      ID_DRAW_CIR_CEN
+    BUTTON      ID_DRAW_CIR_3P
+    SEPARATOR
+    BUTTON      ID_DRAW_ARC_3P
+    SEPARATOR
+    BUTTON      ID_DRAW_RECT
+    BUTTON      ID_DRAW_RECT2
+    SEPARATOR
+    BUTTON      ID_DIM_LINER
+    SEPARATOR
+    BUTTON      ID_DRAW_TEXT
+END
+
+IDR_DRAW_LINE_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_LINE
+    BUTTON      ID_DRAW_LINE_HORI
+    BUTTON      ID_DRAW_LINE_VERT
+    SEPARATOR
+    BUTTON      ID_DRAW_LINE_MIDDLE
+    BUTTON      ID_DRAW_LINE_ROTATE
+    BUTTON      ID_DRAW_LINE_ANGLE_TAN
+    BUTTON      ID_DRAW_LINE_ANGLE
+    BUTTON      ID_DRAW_LINE_ANGLE_TAN_ST
+    BUTTON      ID_DRAW_LINE_TAN2TAN
+    BUTTON      ID_DRAW_LINE_PT_TAN
+    BUTTON      ID_DRAW_LINE_PERPEN_FULL
+    BUTTON      ID_DRAW_LINE_PERPEN
+    BUTTON      ID_DRAW_LINE_EXT
+END
+
+IDR_DRAW_CIR_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_CIR_CEN
+    BUTTON      ID_DRAW_CIR_3P
+    BUTTON      ID_DRAW_CIR_3TAN
+    BUTTON      ID_EDIT_ARC2CIR
+    BUTTON      ID_DRAW_1P_TAN
+    BUTTON      ID_DRAW_TAN_ON
+END
+
+IDR_EDIT_TRIM TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_EDIT_FILLET
+    BUTTON      ID_EDIT_OFFSET
+    BUTTON      ID_OFFSET_POLY
+    SEPARATOR
+    BUTTON      ID_TRIM_ONE
+    BUTTON      ID_TRIM_OUT
+    BUTTON      ID_TRIM_IN
+END
+
+IDR_EDIT_FILLET_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_EDIT_FILLET
+    BUTTON      ID_EDIT_FIL_ADJUST
+    BUTTON      ID_EDIT_ROUND
+    BUTTON      ID_EDIT_CHAMFER
+    BUTTON      ID_EDIT_OFFSET
+    BUTTON      ID_EDIT_OFFSET_PT
+    BUTTON      ID_OFFSET_POLY
+    BUTTON      ID_OFFSET_POLY_REMOVE
+    BUTTON      ID_EDIT_LOOPARC
+END
+
+IDR_EDIT_EXTEND_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_EDIT_EXTEND
+    BUTTON      ID_EDIT_EXTEND2
+    BUTTON      ID_EDIT_PEDIT
+    BUTTON      ID_EDIT_BREAK
+    BUTTON      ID_EDIT_BREAK_2
+    SEPARATOR
+    BUTTON      ID_DIVIDE_N
+    SEPARATOR
+    BUTTON      ID_DRAW_EXPLODE
+    BUTTON      ID_EDIT_TEXT
+END
+
+IDR_EDIT_COPY_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_EDIT_DUPLICATE
+    BUTTON      ID_EDIT_MIRROR
+    BUTTON      ID_EDIT_ROTATE
+    BUTTON      ID_EDIT_SCALE
+    BUTTON      ID_EDIT_MOVE
+    BUTTON      ID_EDIT_ARR_RECT
+    BUTTON      ID_EDIT_ARR_POLAR
+    BUTTON      ID_EDIT_ARR_ANGLE
+    BUTTON      ID_BLOCKINS
+    BUTTON      ID_BLOCK
+END
+
+IDR_EDIT_TRIM_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_TRIM_BOTH
+    BUTTON      ID_TRIM_TWO
+    BUTTON      ID_TRIM_ONE
+    BUTTON      ID_EDIT_JOIN
+    BUTTON      ID_TRIM_BOTH_CONTINUE
+END
+
+IDR_TOOL_MISC TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_MISC_ORG
+    BUTTON      ID_MISC_INFO
+    BUTTON      ID_CHANGE_COLOR
+    BUTTON      ID_MISC_DEL
+    BUTTON      ID_ZOOM_WINDOW
+    BUTTON      ID_ZOOM_EXT
+    BUTTON      ID_ZOOM_PRE
+    BUTTON      ID_LENGTH
+    BUTTON      ID_DIVIDE
+    SEPARATOR
+    BUTTON      ID_SUM_LENGTH
+    SEPARATOR
+    BUTTON      ID_CHANGE_LTYPE
+    BUTTON      ID_CHANGE_LAYER
+    BUTTON      ID_CHANGE_CIR_COL
+    BUTTON      ID_CHANGE_DIA
+    BUTTON      ID_CHANGE_ELE_PRO
+END
+
+IDR_TOOL_SNAP TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_SNAP_END
+    BUTTON      ID_SNAP_MID
+    BUTTON      ID_SNAP_CEN
+    BUTTON      ID_SNAP_TAN
+    BUTTON      ID_SNAP_QRT
+    BUTTON      ID_SNAP_INT
+    BUTTON      ID_SNAP_PER
+    BUTTON      ID_SNAP_NEAR
+    SEPARATOR
+    BUTTON      ID_MODE_ORTHO
+    BUTTON      ID_MODE_SNAP
+END
+
+IDR_TOOL_WIRE TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_W_LINK_START_UCS
+    BUTTON      ID_W_LINK_START
+    SEPARATOR
+    BUTTON      ID_WIRE_SAVE
+    BUTTON      ID_CUT_CLOSE
+    BUTTON      ID_CUT_CLOSE_COLOR
+    SEPARATOR
+    BUTTON      ID_W_MODI_PROPERTY
+    BUTTON      ID_NC_TRACE
+    BUTTON      ID_W_MODI_END
+    SEPARATOR
+    BUTTON      ID_W_MODI_SEQUENCE
+    BUTTON      ID_W_AUTOZOOM
+END
+
+IDR_ARRAY_256 TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_EDIT_DUPLICATE
+    BUTTON      ID_EDIT_MOVE
+    SEPARATOR
+    BUTTON      ID_CLIP_PASTE
+    BUTTON      ID_CLIP_COPY
+    BUTTON      ID_EDIT_MAGNETIC_COPY
+    BUTTON      ID_EDIT_MAGNETIC_VERIFY
+END
+
+IDR_WIRE_EDIT TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_WIRE_CLEARALL
+    BUTTON      ID_W_REMOVEAT
+    SEPARATOR
+    BUTTON      ID_DELETE_CL
+    BUTTON      ID_DELETE_CL_ZOOM
+    BUTTON      ID_SHOWNO_CLELEMENT
+    BUTTON      ID_DEL_CL_ORIGIN
+END
+
+IDR_WIRE_INSERT TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_W_INS_TRY
+    BUTTON      ID_W_OFFSET
+    BUTTON      ID_W_INS_RAPID
+    BUTTON      ID_W_SPLIT_PUNCH
+    BUTTON      ID_W_INSERT_ELE
+    BUTTON      ID_W_INSERT_BLOCK
+    BUTTON      ID_W_INSERT_MANUAL
+    BUTTON      ID_W_CHANGE_BREAK
+    BUTTON      ID_W_INSERT_BLOCK_CMD
+END
+
+IDR_WIRE_MODIFY TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_W_MODI_REVERSE
+    BUTTON      ID_W_MODI_LEAD
+    SEPARATOR
+    BUTTON      ID_RESET_ST_POINT
+    BUTTON      ID_W_MODI_COPY
+    BUTTON      ID_W_MODI_LINE2RAPID
+    SEPARATOR
+    BUTTON      ID_W_MODI_SEQUENCE
+    BUTTON      ID_W_MODI_CHG
+    BUTTON      ID_W_MODI_END
+    SEPARATOR
+    BUTTON      ID_W_SQC_CHANGE_BRIDGE
+    BUTTON      ID_W_MODI_INS
+    BUTTON      ID_W_MODI_ROTATE
+    BUTTON      ID_W_MODI_ARRAY
+    BUTTON      ID_W_MODI_POLAR
+END
+
+IDR_TOOL_SEL TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_SEL_CLICK
+    BUTTON      ID_SEL_COLOR
+    BUTTON      ID_SEL_CHAIN
+    BUTTON      ID_SEL_WINDOW
+    SEPARATOR
+    BUTTON      ID_SEL_OVERLAP
+END
+
+IDR_ITEM_MASK TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_MASK_LINE
+    BUTTON      ID_MASK_CIRCLE
+    BUTTON      ID_MASK_ARC
+    BUTTON      ID_MASK_POINT
+    BUTTON      ID_MASK_PLOYLINE
+    BUTTON      ID_MASK_TEXT
+    BUTTON      ID_MASK_DIM
+    SEPARATOR
+    BUTTON      ID_MASK_SPLINE
+END
+
+IDR_TOOL_DIM TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DIM_LINER
+    BUTTON      ID_DIM_DIA
+    BUTTON      ID_DIM_HORI
+    BUTTON      ID_DIM_RAD
+    BUTTON      ID_DIM_ALIGNED
+    BUTTON      ID_DIM_POINT
+    BUTTON      ID_DIM_ANGLE
+    BUTTON      ID_DIM_ARCLENGTH
+    BUTTON      ID_DIM_UPDATE
+    BUTTON      ID_DIM_SET
+END
+
+IDR_TOOL_DIM_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DIM_LINER
+    BUTTON      ID_DIM_DIA
+    BUTTON      ID_DIM_HORI
+    BUTTON      ID_DIM_RAD
+    BUTTON      ID_DIM_ALIGNED
+    BUTTON      ID_DIM_POINT
+    BUTTON      ID_DIM_ANGLE
+    BUTTON      ID_DIM_UPDATE
+    BUTTON      ID_DIM_SET
+END
+
+IDR_TOOL_TOOL TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_INI_SET
+    BUTTON      ID_HIDE_EMT
+    BUTTON      ID_DRAW_KMT
+END
+
+IDR_TOOLTRACE TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_CUT_TRACE
+    BUTTON      ID_TRACE_INFOR
+    BUTTON      ID_DRAW_EJECTE
+END
+
+IDR_WIRE_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_W_INS_TRY
+    BUTTON      ID_W_INS_RAPID
+    BUTTON      ID_W_INSERT_ELE
+    BUTTON      ID_W_INSERT_BLOCK
+    BUTTON      ID_W_INSERT_MANUAL
+    BUTTON      ID_W_INSERT_BLOCK_CMD
+    BUTTON      ID_W_CHANGE_BREAK
+    SEPARATOR
+    BUTTON      ID_WIRE_INFOR_SUMMARY
+    BUTTON      ID_W_PROPERTY_LIST
+    BUTTON      ID_W_INSERT_BLOCK_4AXIS
+END
+
+IDR_WIRE_MOD_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_W_MODI_REVERSE
+    BUTTON      ID_W_MODI_LEAD
+    SEPARATOR
+    BUTTON      ID_RESET_ST_POINT
+    BUTTON      ID_W_MODI_COPY
+    BUTTON      ID_W_MODI_LINE2RAPID
+    SEPARATOR
+    BUTTON      ID_W_MODI_SEQUENCE
+    BUTTON      ID_W_MODI_CHG
+    SEPARATOR
+    BUTTON      ID_W_MODI_END
+    BUTTON      ID_W_SQC_CHANGE_BRIDGE
+    BUTTON      ID_W_MODI_INS
+    BUTTON      ID_W_MODI_ROTATE
+    BUTTON      ID_W_MODI_ARRAY
+    BUTTON      ID_W_MODI_POLAR
+END
+
+IDR_WIRE_MAIN TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_WIRE_MACH_SET
+    BUTTON      ID_W_INS_TRY
+    BUTTON      ID_W_MODI_REVERSE
+END
+
+IDR_EDIT_MAIN TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_EDIT_FILLET
+    BUTTON      ID_TRIM_BOTH
+    BUTTON      ID_EDIT_EXTEND
+    BUTTON      ID_EDIT_DUPLICATE
+END
+
+IDR_DRAW_POINT_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_POINT
+    BUTTON      ID_DRAW_POINT_INC
+    BUTTON      ID_DRAW_POINT_MID
+    BUTTON      ID_DRAW_POINT_PER
+    BUTTON      ID_DRAW_POINT_CEN
+END
+
+IDR_DRAW_ARC_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_ARC_CEN
+    BUTTON      ID_DRAW_ARC_3P
+    BUTTON      ID_DRAW_ARC_2PR_TAN
+    BUTTON      ID_DRAW_ARC_2PR
+    BUTTON      ID_SPLINE2ARC
+    BUTTON      ID_DRAW_ARC_PR_TAN
+    BUTTON      ID_EDIT_ROUND
+    BUTTON      ID_EDIT_QUADRANT
+END
+
+IDR_DRAW_POLYGON_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_RECT
+    BUTTON      ID_DRAW_RECT2
+    BUTTON      ID_DRAW_ELLIPSE
+    BUTTON      ID_DRAW_JANG_TAN
+    BUTTON      ID_DRAW_JANG_INT
+    BUTTON      ID_DRAW_LIFT
+    BUTTON      ID_DRAW_PLOYGON
+    BUTTON      ID_SUPER_GEAR
+    BUTTON      ID_DRAW_SPLINE_CTRL
+    BUTTON      ID_DRAW_SPLINE_FIT
+END
+
+IDR_WIRE_MAKE_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_WIRE_MACH_SET
+    BUTTON      ID_WIRE_OPEN
+    BUTTON      ID_CUT_OPEN_PER
+    BUTTON      ID_CUT_CLOSE_COPY
+    BUTTON      ID_CUT_AUTO
+    BUTTON      ID_CUT_4AXIS
+    BUTTON      ID_CUT_4AXIS_C
+    BUTTON      ID_CUT_4AXIS_O
+    BUTTON      ID_CUT_TRACE
+    SEPARATOR
+    BUTTON      ID_ELE_PROPERTY_CHANGE
+    SEPARATOR
+    BUTTON      ID_W_SPLIT_PUNCH
+    BUTTON      ID_W_MODI_LEAD
+    SEPARATOR
+    BUTTON      ID_SUPER_NC
+    BUTTON      ID_COLOR_SET
+END
+
+IDR_DRAW_MAIN TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_POINT
+    BUTTON      ID_DRAW_LINE
+    BUTTON      ID_DRAW_CIR_CEN
+    BUTTON      ID_DRAW_ARC_CEN
+    BUTTON      ID_DRAW_RECT
+    BUTTON      ID_DIM_LINER
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_POPUP_EDIT MENU
+BEGIN
+    POPUP "Edit"
+    BEGIN
+        MENUITEM "Cu&t\tCtrl+X",                ID_EDIT_CUT
+        MENUITEM "&Copy\tCtrl+C",               ID_EDIT_COPY
+        MENUITEM "&Paste\tCtrl+V",              ID_EDIT_PASTE
+    END
+END
+
+IDR_POPUP_SORT MENU
+BEGIN
+    POPUP "Sort"
+    BEGIN
+        MENUITEM "Sort &Alphabetic",            ID_SORTING_SORTALPHABETIC
+        MENUITEM "Sort By &Type",               ID_SORTING_SORTBYTYPE
+        MENUITEM "Sort By Acc&ess",             ID_SORTING_SORTBYACCESS
+        MENUITEM "Group By &Type",              ID_SORTING_GROUPBYTYPE
+    END
+END
+
+IDR_POPUP_EXPLORER MENU
+BEGIN
+    POPUP "Explorer"
+    BEGIN
+        MENUITEM "&Open",                       ID_OPEN
+        MENUITEM "Open &With...",               ID_OPEN_WITH
+        MENUITEM SEPARATOR
+        MENUITEM "&Compile",                    ID_DUMMY_COMPILE
+        MENUITEM SEPARATOR
+        MENUITEM "Cu&t\tCtrl+X",                ID_EDIT_CUT
+        MENUITEM "&Copy\tCtrl+C",               ID_EDIT_COPY
+        MENUITEM "&Remove",                     ID_EDIT_CLEAR
+        MENUITEM SEPARATOR
+        MENUITEM "&Properties...",              ID_PROPERTIES
+    END
+END
+
+IDR_THEME_MENU MENU
+BEGIN
+    MENUITEM "Blue(&B)",                    ID_VIEW_APPLOOK_OFF_2007_BLUE
+    MENUITEM "Black(&L)",                   ID_VIEW_APPLOOK_OFF_2007_BLACK
+    MENUITEM "Silver(&S)",                  ID_VIEW_APPLOOK_OFF_2007_SILVER
+    MENUITEM "Aqua(&A)",                    ID_VIEW_APPLOOK_OFF_2007_AQUA
+    MENUITEM "Windows 7(&D)",               ID_VIEW_APPLOOK_WINDOWS_7
+END
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New\tCtrl+N",                ID_FILE_NEW
+        MENUITEM "&Open...\tCtrl+O",            ID_FILE_OPEN
+        MENUITEM "Open DXF",                    ID_FILE_OPEN_DXF
+        MENUITEM "&Save\tCtrl+S",               ID_FILE_SAVE
+        MENUITEM "Save &As...",                 ID_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "&Print...\tCtrl+P",           ID_FILE_PRINT
+        MENUITEM "P&rint Setup...",             ID_FILE_PRINT_SETUP
+        MENUITEM "Print &Colors...",            ID_PRINT_COLOR_SET
+        MENUITEM SEPARATOR
+        MENUITEM "Recent File",                 ID_FILE_MRU_FILE1
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                       ID_APP_EXIT
+    END
+    POPUP "&Draw"
+    BEGIN
+        MENUITEM "Origin",                      ID_MISC_ORG
+        POPUP "Point"
+        BEGIN
+            MENUITEM "Free Point(P)",               ID_DRAW_POINT
+            MENUITEM "Relative/Angle(PI)",          ID_DRAW_POINT_INC
+            MENUITEM "Midpoint(PM)",                ID_DRAW_POINT_MID
+            MENUITEM "Perp Point(PN)",              ID_DRAW_POINT_PER
+            MENUITEM "Cir->Point",                  ID_DRAW_POINT_CEN
+        END
+        POPUP "Line"
+        BEGIN
+            MENUITEM "Two Points(L)",               ID_DRAW_LINE
+            MENUITEM "Horizontal(LH)",              ID_DRAW_LINE_HORI
+            MENUITEM "Vertical(LV)",                ID_DRAW_LINE_VERT
+            MENUITEM "Angle(LA)",                   ID_DRAW_LINE_ANGLE
+            MENUITEM "Perpendicular(LN)",           ID_DRAW_LINE_PERPEN
+            MENUITEM "Middle Line",                 ID_DRAW_LINE_MIDDLE
+            MENUITEM "Rotate",                      ID_DRAW_LINE_ROTATE
+            MENUITEM "Extension",                   ID_DRAW_LINE_EXT
+            MENUITEM "Angle Tangent",               ID_DRAW_LINE_ANGLE_TAN
+            MENUITEM "Circle Tangent to 2",         ID_DRAW_LINE_TAN2TAN
+            MENUITEM "Circle Tangent to 1",         ID_DRAW_LINE_PT_TAN
+        END
+        POPUP "Circle"
+        BEGIN
+            MENUITEM "Center Dia(C)",               ID_DRAW_CIR_CEN
+            MENUITEM "3 Point(C3)",                 ID_DRAW_CIR_3P
+            MENUITEM "Arc->Circle",                 ID_EDIT_ARC2CIR
+            MENUITEM "3 Tangent",                   ID_DRAW_CIR_3TAN
+            MENUITEM "On Line Circle",              ID_DRAW_TAN_ON
+            MENUITEM "Circle Through Point, Tangent", ID_DRAW_1P_TAN
+            MENUITEM "Spline->Arc",                 ID_SPLINE2ARC
+        END
+        POPUP "Arc"
+        BEGIN
+            MENUITEM "Center R(A)",                 ID_DRAW_ARC_CEN
+            MENUITEM "Three Pts(A3)",               ID_DRAW_ARC_3P
+            MENUITEM "Two Pts R",                   ID_DRAW_ARC_2PR
+            MENUITEM "Tangent Arc",                 ID_DRAW_ARC_PR_TAN
+            MENUITEM "Corner Arc",                  ID_EDIT_ROUND
+            MENUITEM "Edge Arc",                    ID_EDIT_QUADRANT
+            MENUITEM "Loop(FL)",                    ID_EDIT_LOOPARC
+        END
+        POPUP "Polygon"
+        BEGIN
+            MENUITEM "Center Rect(RC)",             ID_DRAW_RECT
+            MENUITEM "Two Pts Rect(RP)",            ID_DRAW_RECT2
+            MENUITEM "Polygon",                     ID_DRAW_PLOYGON
+            MENUITEM "Ellipse",                     ID_DRAW_ELLIPSE
+            MENUITEM "Slot(Tan)",                   ID_DRAW_JANG_TAN
+            MENUITEM "Slot(Int)",                   ID_DRAW_JANG_INT
+            MENUITEM "Lift",                        ID_DRAW_LIFT
+        END
+        POPUP "Spline"
+        BEGIN
+            MENUITEM "Spline",                      ID_DRAW_SPLINE_CTRL
+            MENUITEM "Spline (Fit)",                ID_DRAW_SPLINE_FIT
+        END
+        MENUITEM SEPARATOR
+        MENUITEM "Gear",                        ID_SUPER_GEAR
+        POPUP "Text"
+        BEGIN
+            MENUITEM "Text",                        ID_DRAW_TEXT
+            MENUITEM "Settings",                    ID_DIM_SET
+        END
+        MENUITEM "Insert Block",                ID_BLOCKINS
+        MENUITEM SEPARATOR
+        POPUP "Array"
+        BEGIN
+            MENUITEM "Rect Array",                  ID_EDIT_ARR_RECT
+            MENUITEM "Polar Array",                 ID_EDIT_ARR_POLAR
+            MENUITEM "Angle Array",                 ID_EDIT_ARR_ANGLE
+        END
+        POPUP "Move/Copy"
+        BEGIN
+            MENUITEM "Copy(CO)",                    ID_EDIT_DUPLICATE
+            MENUITEM "Rotate",                      ID_EDIT_ROTATE
+            MENUITEM "Mirror",                      ID_EDIT_MIRROR
+            MENUITEM "Scale",                       ID_EDIT_SCALE
+            MENUITEM "Move(M)",                     ID_EDIT_MOVE
+        END
+    END
+    POPUP "&Edit"
+    BEGIN
+        MENUITEM "&Undo\tCtrl+Z",               ID_EDIT_UNDO
+        MENUITEM "&Redo\tCtrl+Y",               ID_EDIT_REDO
+        MENUITEM SEPARATOR
+        POPUP "Fillet(F)"
+        BEGIN
+            MENUITEM "Fillet(F)",                   ID_EDIT_FILLET
+            MENUITEM "Fillet2(FA)",                 ID_EDIT_FIL_ADJUST
+            MENUITEM "Corner Arc",                  ID_EDIT_ROUND, CHECKED
+        END
+        MENUITEM "Chamfer",                     ID_EDIT_CHAMFER
+        POPUP "Offset"
+        BEGIN
+            MENUITEM "General(O)",                  ID_EDIT_OFFSET
+            MENUITEM "Offset by Point",             ID_EDIT_OFFSET_PT
+            MENUITEM "No Overlap Offset",           ID_OFFSET_POLY
+            MENUITEM "Offset, Remove Interference (OR)", ID_OFFSET_POLY_REMOVE
+        END
+        POPUP "Trim"
+        BEGIN
+            MENUITEM "Both Trim(T)",                ID_TRIM_BOTH
+            MENUITEM "Trim1(T1)",                   ID_TRIM_ONE
+            MENUITEM "Trim2(T2)",                   ID_TRIM_TWO
+            MENUITEM "Keep Near(TI)",               ID_TRIM_OUT
+            MENUITEM "Del Near(TO)",                ID_TRIM_IN
+            MENUITEM "Near Copy",                   ID_TRIM_REMAIN
+            MENUITEM "Boundary Copy",               ID_TRIM_COPY
+            MENUITEM "Extend(EX)",                  ID_EDIT_EXTEND
+            MENUITEM "Extend(ET)",                  ID_EDIT_EXTEND2
+        END
+        POPUP "Cut"
+        BEGIN
+            MENUITEM "Break(free)",                 ID_EDIT_BREAK
+            MENUITEM "Break(int)",                  ID_EDIT_BREAK_2
+            MENUITEM "Divide N(DI)",                ID_DIVIDE_N
+        END
+        MENUITEM "Polyline",                    ID_EDIT_PEDIT
+        MENUITEM "Explode(EP)",                 ID_DRAW_EXPLODE
+        MENUITEM SEPARATOR
+        POPUP "Measure"
+        BEGIN
+            MENUITEM "Info(I)",                     ID_MISC_INFO
+            MENUITEM "Dist 2Pts(ME)",               ID_DIVIDE
+            MENUITEM "Dist 2Lines(LG)",             ID_LENGTH
+            MENUITEM "Path Length",                 ID_SUM_LENGTH
+        END
+        POPUP "Property"
+        BEGIN
+            MENUITEM "Color Change",                ID_CHANGE_COLOR
+            MENUITEM "LineType",                    ID_CHANGE_LTYPE
+            MENUITEM "Layer Move",                  ID_CHANGE_LAYER
+            MENUITEM "Text Edit",                   ID_EDIT_TEXT
+            MENUITEM "Dia Change",                  ID_CHANGE_DIA
+            MENUITEM "Cir Color Change",            ID_CHANGE_CIR_COL
+            MENUITEM "Match Properties",            ID_CHANGE_ELE_PRO
+        END
+        MENUITEM "Text Edit",                   ID_EDIT_TEXT
+        MENUITEM SEPARATOR
+        MENUITEM "Clipboard Copy",              ID_CLIP_COPY
+        MENUITEM "Clipboard Paste",             ID_CLIP_PASTE
+    END
+    POPUP "D&imension"
+    BEGIN
+        MENUITEM "Linear",                      ID_DIM_LINER
+        MENUITEM "Aligned",                     ID_DIM_ALIGNED
+        MENUITEM "Angle",                       ID_DIM_ANGLE
+        MENUITEM "Horiz/Vert",                  ID_DIM_HORI
+        MENUITEM SEPARATOR
+        MENUITEM "Radius",                      ID_DIM_RAD
+        MENUITEM "Diameter",                    ID_DIM_DIA
+        MENUITEM "Modify",                      ID_DIM_UPDATE
+    END
+    POPUP "&Machining"
+    BEGIN
+        MENUITEM "Start Pt(WS)",                ID_W_LINK_START
+        MENUITEM "UCS Move(WQ)",                ID_W_LINK_START_UCS
+        POPUP "Generate"
+        BEGIN
+            MENUITEM "Closed(W)",                   ID_CUT_CLOSE
+            MENUITEM "Open(WW)",                    ID_CUT_CLOSE_COLOR
+            MENUITEM "Closed Copy(WC)",             ID_CUT_CLOSE_COPY
+            MENUITEM "Open Perp(WO)",               ID_CUT_OPEN_PER
+            MENUITEM "Group Machining",             ID_CUT_AUTO
+            MENUITEM "Super DXF(SU)",               ID_SUPER_NC
+            MENUITEM SEPARATOR
+            MENUITEM "4-Axis(W4)",                  ID_CUT_4AXIS
+            MENUITEM "Simple 4-Axis Closed (4C)",   ID_CUT_4AXIS_C
+            MENUITEM "Simple 4-Axis Open (4O)",     ID_CUT_4AXIS_O
+            MENUITEM SEPARATOR
+            MENUITEM "Drill Start",                 ID_CUT_START
+            MENUITEM SEPARATOR
+            MENUITEM "Trace(WT)",                   ID_CUT_TRACE
+        END
+        MENUITEM SEPARATOR
+        MENUITEM "Color Cond(CS)",              ID_COLOR_SET
+        MENUITEM "Offset On/Off",               ID_OFFSET_ON_OFF
+        MENUITEM SEPARATOR
+        MENUITEM "Machine Setup",               ID_WIRE_MACH_SET
+        MENUITEM "Generate NC(PP)",             ID_WIRE_SAVE
+        MENUITEM "Edit NC",                     ID_WIRE_OPEN
+        MENUITEM "NC->USB",                     ID_HARD2USB
+    END
+    POPUP "&Path Edit"
+    BEGIN
+        POPUP "Insert"
+        BEGIN
+            MENUITEM "Corner Ctrl",                 ID_W_INS_TRY
+            MENUITEM "Rapid Pt",                    ID_W_INS_RAPID
+            MENUITEM "Bridge",                      ID_W_SPLIT_PUNCH
+            MENUITEM "Add Element",                 ID_W_INSERT_ELE
+            MENUITEM "Block Insert",                ID_W_INSERT_BLOCK
+            MENUITEM "Manual Insert",               ID_W_INSERT_MANUAL
+            MENUITEM "Code Insert",                 ID_W_INSERT_BLOCK_CMD
+            MENUITEM "Insert 4-Axis Block",         ID_W_INSERT_BLOCK_4AXIS
+        END
+        POPUP "Delete"
+        BEGIN
+            MENUITEM "Del All Paths(WA)",           ID_WIRE_CLEARALL
+            MENUITEM "Del Path(WE)",                ID_DELETE_CL
+            MENUITEM "Partial Del",                 ID_W_REMOVEAT
+            MENUITEM "Window Del",                  ID_DELETE_CL_ZOOM
+            MENUITEM "Delete 4-Axis Block",         ID_DEL_CL_ORIGIN
+        END
+        POPUP "Modify"
+        BEGIN
+            MENUITEM "Prop(Taper..)",               ID_ELE_PROPERTY_CHANGE
+            MENUITEM "Start Pt Reset",              ID_RESET_ST_POINT
+            MENUITEM "Lead Pos",                    ID_W_MODI_LEAD
+            MENUITEM "Reverse Dir",                 ID_W_MODI_REVERSE
+            MENUITEM "Property(WP)",                ID_W_MODI_PROPERTY
+            MENUITEM "Copy Cond",                   ID_W_MODI_COPY
+            MENUITEM "G01->G00",                    ID_W_MODI_LINE2RAPID
+        END
+        POPUP "Move"
+        BEGIN
+            MENUITEM "Copy Path",                   ID_W_MODI_INS
+            MENUITEM "Rotate Path",                 ID_W_MODI_ROTATE
+            MENUITEM "Rectangular Array Path",      ID_W_MODI_ARRAY
+            MENUITEM "Polar Array Path",            ID_W_MODI_POLAR
+        END
+        POPUP "Order"
+        BEGIN
+            MENUITEM "Reorder",                     ID_W_MODI_SEQUENCE
+            MENUITEM "Swap",                        ID_W_MODI_CHG
+            MENUITEM "Move to End",                 ID_W_MODI_END
+            MENUITEM SEPARATOR
+            MENUITEM "Bridge Order",                ID_W_SQC_CHANGE_BRIDGE
+        END
+        MENUITEM SEPARATOR
+        MENUITEM "NC Trace",                    ID_NC_TRACE
+        MENUITEM SEPARATOR
+        MENUITEM "Offset Output",               ID_WIRE_INFOR_SUMMARY
+        MENUITEM "Path element Info",           ID_W_PROPERTY_LIST
+        MENUITEM "Show Numbers",                ID_SHOWNO_CLELEMENT
+    END
+    POPUP "&Tools"
+    BEGIN
+        MENUITEM "Settings",                    ID_INI_SET
+        MENUITEM "Path Regen",                  ID_REGEN_CL
+        MENUITEM SEPARATOR
+        MENUITEM "&Language...",                ID_LANG_SELECT
+    END
+    POPUP "&Misc"
+    BEGIN
+        MENUITEM "Delete(E)",                   ID_MISC_DEL
+        MENUITEM "Offset Value",                ID_OFFSET_DATA
+        POPUP "Snap"
+        BEGIN
+            MENUITEM "Endpoint(S1)",                ID_SNAP_END
+            MENUITEM "Midpoint(S2)",                ID_SNAP_MID
+            MENUITEM "Center(S3)",                  ID_SNAP_CEN
+            MENUITEM "Tangent(S4)",                 ID_SNAP_TAN
+            MENUITEM "Intersect(S5)",               ID_SNAP_INT
+            MENUITEM "Perp(S6)",                    ID_SNAP_PER
+            MENUITEM "Quadrant(S7)",                ID_SNAP_QRT
+            MENUITEM "Nearest(S8)",                 ID_SNAP_NEAR
+        END
+        MENUITEM "Snap On/Off",                 ID_MODE_SNAP
+        MENUITEM "Ortho On/Off",                ID_MODE_ORTHO
+        POPUP "Select"
+        BEGIN
+            MENUITEM "Single",                      ID_SEL_CLICK
+            MENUITEM "Color",                       ID_SEL_COLOR
+            MENUITEM "Chain",                       ID_SEL_CHAIN
+            MENUITEM "Window",                      ID_SEL_WINDOW
+            MENUITEM "Overlap",                     ID_SEL_OVERLAP
+        END
+    END
+    POPUP "&View"
+    BEGIN
+        POPUP "&Toolbars and Docking Windows"
+        BEGIN
+            MENUITEM "&Toolbars",                   ID_VIEW_TOOLBAR
+        END
+        MENUITEM "&Status Bar",                 ID_VIEW_STATUS_BAR
+        POPUP "&Application Look"
+        BEGIN
+            MENUITEM "Windows 2000(&2)",            ID_VIEW_APPLOOK_WIN_2000
+            MENUITEM "Office XP(&X)",               ID_VIEW_APPLOOK_OFF_XP
+            MENUITEM "Windows XP(&W)",              ID_VIEW_APPLOOK_WIN_XP
+            MENUITEM "Office 2003(&3)",             ID_VIEW_APPLOOK_OFF_2003
+            MENUITEM "Visual Studio 200&5",         ID_VIEW_APPLOOK_VS_2005
+            MENUITEM "Visual Studio 200&8",         ID_VIEW_APPLOOK_VS_2008
+            POPUP "Office 2007(&7)"
+            BEGIN
+                MENUITEM "Blue(&B)",                    ID_VIEW_APPLOOK_OFF_2007_BLUE
+                MENUITEM "Black(&L)",                   ID_VIEW_APPLOOK_OFF_2007_BLACK
+                MENUITEM "Silver(&S)",                  ID_VIEW_APPLOOK_OFF_2007_SILVER
+                MENUITEM "Aqua(&A)",                    ID_VIEW_APPLOOK_OFF_2007_AQUA
+            END
+        END
+        MENUITEM SEPARATOR
+    END
+    POPUP "&Window"
+    BEGIN
+        MENUITEM "New &Window",                 ID_WINDOW_NEW
+        MENUITEM "&Cascade",                    ID_WINDOW_CASCADE
+        MENUITEM "Tile &Horizontal",            ID_WINDOW_TILE_HORZ
+        MENUITEM "&Arrange Icons",              ID_WINDOW_ARRANGE
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About MyCAM2...",            ID_APP_ABOUT
+        MENUITEM "Remote Service",              ID_REMOTE_ONLINE
+        MENUITEM "Homepage",                    ID_EXPLODE
+        MENUITEM "Update",                      ID_DLL_UPDATE
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS
+BEGIN
+    "C",            ID_EDIT_COPY,           VIRTKEY, CONTROL, NOINVERT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY, CONTROL, NOINVERT
+    VK_DELETE,      ID_EDIT_CUT,            VIRTKEY, SHIFT, NOINVERT
+    "X",            ID_EDIT_CUT,            VIRTKEY, CONTROL, NOINVERT
+    "V",            ID_EDIT_PASTE,          VIRTKEY, CONTROL, NOINVERT
+    VK_INSERT,      ID_EDIT_PASTE,          VIRTKEY, SHIFT, NOINVERT
+    "Z",            ID_EDIT_UNDO,           VIRTKEY, CONTROL, NOINVERT
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL, NOINVERT
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL, NOINVERT
+    "P",            ID_FILE_PRINT,          VIRTKEY, CONTROL, NOINVERT
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL, NOINVERT
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY, NOINVERT
+    VK_F6,          ID_PREV_PANE,           VIRTKEY, SHIFT, NOINVERT
+    "S",            ID_ZOOM_EXT,            VIRTKEY, ALT, NOINVERT
+    "A",            ID_ZOOM_WINDOW,         VIRTKEY, ALT, NOINVERT
+    "Q",            ID_ZOOM_PRE,            VIRTKEY, ALT, NOINVERT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_TAB_EDIT DIALOGEX 0, 0, 560, 400
+STYLE DS_SETFONT | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Text Editor"
+FONT 9, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_TAB_EDIT,"SysTabControl32",WS_TABSTOP,6,6,548,18
+    CONTROL         "",IDC_EDIT_TEXT,"RichEdit20W",WS_VSCROLL | WS_HSCROLL | WS_TABSTOP | 0x1c4,6,28,548,330
+    PUSHBUTTON      "Open",IDC_BTN_OPEN,6,366,72,16
+    PUSHBUTTON      "Save",IDC_BTN_SAVE,340,366,72,16
+    PUSHBUTTON      "Save All",IDC_BTN_SAVEALL,416,366,72,16
+    PUSHBUTTON      "Close Tab",IDC_BTN_CLOSE,492,366,72,16
+END
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 170, 62
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About MyCAM2"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,7,7,18,18
+    LTEXT           "MyCAM2, Version 1.0",IDC_STATIC_VERSION,32,7,114,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2021",IDC_STATIC,32,19,63,8
+    LTEXT           "www.worldtek.co.kr",IDC_STATIC,32,31,70,8
+    LTEXT           "E-Mail: mycam2000@daum.net",IDC_STATIC,32,43,103,8
+    DEFPUSHBUTTON   "OK",IDOK,128,22,35,14,WS_GROUP
+END
+
+IDD_MY_LOG DIALOGEX 0, 0, 356, 119
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_VISIBLE | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_PRINT_COLOR DIALOGEX 0, 0, 286, 232
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Print Color Setup"
+FONT 9, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Screen Color -> Print Color",IDC_STATIC,7,7,120,9
+    LISTBOX         IDC_LIST_PRINTCOLOR,7,19,200,150,LBS_OWNERDRAWFIXED | LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Screen Color",IDC_STATIC,214,19,65,9
+    CONTROL         "",IDC_SCREEN_PICKER,"Button",BS_OWNERDRAW | WS_TABSTOP,214,30,65,18
+    LTEXT           "Print Color",IDC_STATIC,214,54,65,9
+    CONTROL         "",IDC_COLOR_PICKER,"Button",BS_OWNERDRAW | WS_TABSTOP,214,65,65,18
+    PUSHBUTTON      "Automatic",IDC_BTN_AUTO,214,90,65,16
+    PUSHBUTTON      "Restore Defaults",IDC_BTN_DEFAULT,214,110,65,16
+    CONTROL         "Print All in Monochrome",IDC_CHK_MONO,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,178,110,10
+    LTEXT           "Auto Brightness Correction Limit",IDC_STATIC_LUMA,7,194,80,9
+    EDITTEXT        IDC_EDIT_LUMA,92,192,34,13,ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "",IDC_SPIN_LUMA,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_ARROWKEYS,126,192,11,13
+    LTEXT           "(Smaller value = darker print)",IDC_STATIC,142,194,90,9
+    DEFPUSHBUTTON   "OK",IDOK,165,210,55,15
+    PUSHBUTTON      "Cancel",IDCANCEL,224,210,55,15
+END
+
+IDD_PRINTDLG DIALOGEX 0, 0, 272, 169
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Print Settings"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,234,135,33,14
+    PUSHBUTTON      "Cancel",IDCANCEL,234,150,33,14
+    CONTROL         "Window",IDC_PRINT_AREA_WINDOW,"Button",BS_AUTORADIOBUTTON | WS_GROUP,16,31,33,10
+    CONTROL         "Scale",IDC_PRINT_AREA_SCALE,"Button",BS_AUTORADIOBUTTON,16,42,33,10
+    EDITTEXT        IDC_PRT_SCALE,13,52,28,12,ES_RIGHT | ES_AUTOHSCROLL | WS_GROUP
+    LTEXT           " : 1",IDC_STATIC,45,53,14,11
+    GROUPBOX        "Element Sel.",IDC_STATIC,72,20,59,48
+    CONTROL         "All",IDC_ENTITY,"Button",BS_AUTORADIOBUTTON | WS_GROUP,79,30,35,13
+    CONTROL         "Shape",IDC_ENTITY_ENT,"Button",BS_AUTORADIOBUTTON,79,43,31,10
+    CONTROL         "Tool Path",IDC_ENTITY_PATH,"Button",BS_AUTORADIOBUTTON,79,54,48,12
+    GROUPBOX        "Print Dir.",1072,7,72,54,39,WS_GROUP
+    CONTROL         "Portrait",IDC_ORIENT_P,"Button",BS_AUTORADIOBUTTON | WS_GROUP | WS_TABSTOP,13,83,39,12
+    CONTROL         "Landscape(&a)",IDC_ORIENT_L,"Button",BS_AUTORADIOBUTTON,13,96,40,12
+    GROUPBOX        "Info",IDC_STATIC,72,68,121,46,WS_GROUP
+    CONTROL         "Cut Info",IDC_COMMENT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,77,79,46,8
+    CONTROL         "Cut Length",IDC_CUTLNG,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,77,90,45,8
+    CONTROL         "Start Point",IDC_START,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,77,102,38,8
+    GROUPBOX        "Color",IDC_STATIC,6,117,55,38,WS_GROUP
+    CONTROL         "Color Print",IDC_PRINTER_COLOR,"Button",BS_AUTORADIOBUTTON | WS_GROUP,12,129,44,13
+    CONTROL         "Mono Print",IDC_PRINTER_MONO,"Button",BS_AUTORADIOBUTTON,12,141,43,13
+    CONTROL         "Print No.",IDC_RPDNUM,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,128,77,45,11
+    CONTROL         "Rapid Move",IDC_RPDDRAW,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,128,88,46,11
+    CONTROL         "Offset",IDC_CHK_PRT_0,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,126,122,30,12
+    CONTROL         "Print Count",IDC_DIA_NO,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,207,86,55,11
+    LTEXT           "f",IDC_STATIC,201,99,12,10
+    EDITTEXT        IDC_PRT_SMALL_RAD,214,98,24,13,ES_AUTOHSCROLL
+    LTEXT           "to",IDC_STATIC,246,100,16,8
+    GROUPBOX        "Small Shape",IDC_STATIC,196,78,72,37,WS_GROUP
+    GROUPBOX        "Print Area",IDC_STATIC,8,20,54,48
+    COMBOBOX        IDC_PRINT_LIST,7,4,159,17,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_GROUP | WS_TABSTOP
+    CONTROL         "Next Page",IDC_NEXTPAGE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,128,99,56,11
+    GROUPBOX        "Cut Info",IDC_STATIC,73,117,159,49
+    CONTROL         "No Print",IDC_GRO_0,"Button",BS_AUTORADIOBUTTON | WS_GROUP,78,131,48,9
+    CONTROL         "Top Right",IDC_GRO_1,"Button",BS_AUTORADIOBUTTON,78,141,46,9
+    CONTROL         "Top Left",IDC_GRO_2,"Button",BS_AUTORADIOBUTTON,78,152,43,9
+    CONTROL         "Electrical",IDC_CHK_PRT_1,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,126,132,30,12
+    CONTROL         "Speed",IDC_CHK_PRT_2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,126,143,30,12
+    CONTROL         "Taper",IDC_CHK_PRT_3,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,126,153,30,12
+    LTEXT           "Company",IDC_STATIC,137,25,31,10
+    EDITTEXT        IDC_NAME_COM,170,21,92,12,ES_AUTOHSCROLL
+    LTEXT           "Drawing",IDC_STATIC,141,48,26,10
+    LTEXT           "Product",IDC_STATIC,139,36,28,10
+    LTEXT           "Thickness",IDC_STATIC,141,60,35,10
+    EDITTEXT        IDC_NAME_COM2,170,34,92,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_NAME_COM3,170,46,92,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_NAME_COM4,180,59,82,12,ES_AUTOHSCROLL
+    CONTROL         "CR",IDC_CHK_PRT_4,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,209,154,21,12
+    CONTROL         "Land",IDC_CHK_PRT_5,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,163,132,29,12
+    CONTROL         "File Name",IDC_CHK_PRT_6,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,163,143,45,12
+    CONTROL         "Comment",IDC_CHK_PRT_7,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,162,153,29,12
+    CONTROL         "Z1",IDC_CHK_PRT_8,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,209,132,22,12
+    CONTROL         "Z5",IDC_CHK_PRT_9,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,209,142,22,12
+    COMBOBOX        IDC_PRT_NAME_CMP,172,5,89,12,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Outline",IDC_OUTLINE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,156,38,8
+    CONTROL         "Cond. Name",IDC_CHK_PRT_10,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,163,122,50,12
+END
+
+IDD_FILEOPEN_CUSTOM DIALOGEX 0, 0, 300, 50
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD | WS_VISIBLE | WS_CLIPSIBLINGS
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CONTROL         "Use Options",IDC_CHK_OPTION,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,7,80,12
+    LTEXT           "Description:",IDC_STATIC,7,25,25,10
+    EDITTEXT        IDC_EDIT_DESC,35,23,120,14,ES_AUTOHSCROLL
+END
+
+IDD_FILEOPENPREVIEW DIALOGEX 0, 0, 255, 156
+STYLE DS_SETFONT | DS_3DLOOK | DS_NOFAILCREATE | DS_CONTROL | WS_CHILD | WS_VISIBLE | WS_CLIPSIBLINGS
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    CONTROL         "Preview",IDC_PREVIEW,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,105,119,50,10
+    CONTROL         "",IDC_IMAGE,"Static",SS_BITMAP | SS_CENTERIMAGE,91,9,155,98,WS_EX_NOPARENTNOTIFY | WS_EX_CLIENTEDGE
+    LTEXT           "",1119,5,9,68,132
+    CONTROL         "UV=SPM Type",IDC_LAY_SPLIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,175,135,62,10
+    CONTROL         "Use 4Axis",IDC_LAYER_ALL_VIEW,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,175,120,71,10
+    GROUPBOX        "4Axis",IDC_GROUP_4AXIS,168,107,78,42
+END
+
+IDD_INITSET DIALOGEX 0, 0, 333, 230
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Settings"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,205,209,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,276,209,50,14
+    CONTROL         "",IDC_INI_TAB,"SysTabControl32",0x0,7,7,319,197
+    CONTROL         "Save",IDC_INI_SAVE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,211,31,12
+END
+
+IDD_INITSET_WIRE DIALOGEX 0, 0, 316, 182
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Entry Angle",IDC_STATIC,218,119,40,8
+    EDITTEXT        IDC_INI_ANGLE_WIREAPP,266,116,40,12,ES_AUTOHSCROLL
+    LTEXT           "Connect Length",IDC_STATIC,122,87,34,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_LNG_CHAIN,159,84,35,12,ES_AUTOHSCROLL
+    LTEXT           "Approach Ratio",IDC_STATIC,122,24,35,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_RATE_APP_PULL,162,22,35,12,ES_AUTOHSCROLL
+    LTEXT           "Concave Max Angle",IDC_STATIC,216,16,42,8,0,WS_EX_RIGHT
+    LTEXT           "Convex Max Angle",IDC_STATIC,216,42,42,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_ACUTE_MAX,264,14,35,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_INI_OBTUSE_MAX,264,40,35,12,ES_AUTOHSCROLL
+    LTEXT           "Concave Min Angle",IDC_STATIC,217,29,42,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_ACUTE_MIN,263,27,35,12,ES_AUTOHSCROLL
+    LTEXT           "Convex Min Angle",IDC_STATIC,216,56,42,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_OBTUSE_MIN,264,53,35,12,ES_AUTOHSCROLL
+    GROUPBOX        "Corner Control",IDC_STATIC,212,7,97,102
+    LTEXT           "Connect Radius",IDC_STATIC,217,68,42,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_RAD_CORNER,264,66,35,12,ES_AUTOHSCROLL
+    GROUPBOX        "Approach Hole Ctrl",IDC_STATIC,113,6,91,58
+    EDITTEXT        IDC_INI_RATE_ACUTE,162,35,35,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_INI_RATE_OBTUSE,162,48,35,12,ES_AUTOHSCROLL
+    LTEXT           "Concave Ratio",IDC_STATIC,122,38,35,8,0,WS_EX_RIGHT
+    LTEXT           "Convex Ratio",IDC_STATIC,123,50,35,8,0,WS_EX_RIGHT
+    CONTROL         "Direction Arrow",IDC_INT_WIRE_ARROW,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,21,68,8
+    GROUPBOX        "Connect Length",IDC_STATIC,113,69,91,45
+    LTEXT           "4-Axis Tolerance",IDC_STATIC,122,102,34,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_LNG_ABS,159,99,35,12,ES_AUTOHSCROLL
+    CONTROL         "Approach=Main Cut",IDC_INT_WIRE_DEFAULT_LOAD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,10,79,8
+    EDITTEXT        IDC_INI_DEFAULT_FNAME,247,132,58,12,ES_AUTOHSCROLL
+    LTEXT           "File Name",IDC_STATIC,218,135,26,8
+    CONTROL         "Show Angle",IDC_INT_DRAW_TAPER,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,32,58,8
+    GROUPBOX        "Product Info",IDC_STATIC,115,118,91,39
+    LTEXT           "Product Height",IDC_STATIC,125,131,34,8,0,WS_EX_RIGHT
+    LTEXT           "Taper Height",IDC_STATIC,117,144,43,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_HT_PDT,167,127,35,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_INI_HT_TAPER,168,141,35,12,ES_AUTOHSCROLL
+    CONTROL         "Offset,Elec Same Cond.",IDC_AUTO_CHG_ADD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,43,95,8
+    CONTROL         "Lead,Return Same",IDC_AUTO_CHG_ADD2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,54,75,8
+    LTEXT           "Min Taper Angle",IDC_STATIC,115,160,59,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_HT_MIN,179,159,27,12,ES_AUTOHSCROLL
+    CONTROL         "Auto Move Origin",IDC_AUTO_CHG_ORG,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,65,75,8
+    CONTROL         "Show Info After NC",IDC_POSTANDINFOR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,76,88,8
+    CONTROL         "Land Height Global",IDC_LAND_GLOBAL_VAL,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,88,82,8
+    LTEXT           "Path Select Pixels",IDC_STATIC,218,149,59,13
+    EDITTEXT        IDC_ANG_JOIN_APP,280,146,21,12,ES_AUTOHSCROLL
+    CONTROL         "Use Angle Variable",IDC_USED_ANGLE_VAL,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,99,65,10
+    CONTROL         "Taper(Cyl) 4-Axis",IDC_TAPER_CYLINDER_4AXIS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,110,97,10
+    CONTROL         "Circle 1 Block Out",IDC_CIRCLE_ONEBLOCK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,122,65,10
+    CONTROL         "Draw Path Offset",IDC_DRAW_OFFSET_CL,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,133,73,10
+    RTEXT           "Number Height",IDC_STATIC,218,161,58,13
+    EDITTEXT        IDC_CL_NUM_HT,280,160,21,12,ES_AUTOHSCROLL
+    CONTROL         "Auto Correct Open Shape",IDC_WIRE_OPEN_COM_AUTO,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,144,94,10
+    LTEXT           "R Control Length",IDC_STATIC,217,81,42,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_RAD_CORNER_LNG,265,79,35,12,ES_AUTOHSCROLL
+    CONTROL         "Output Corner Cond.",IDC_IS_DRAW_TXT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,155,91,10
+    CONTROL         "Move User Coord Only",IDC_MOVE_BOTH,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,166,97,9
+    LTEXT           "Undercut Angle",IDC_STATIC,218,94,42,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_ANG_UNDERCUT,266,92,35,12,ES_AUTOHSCROLL
+END
+
+IDD_INI_DRAW DIALOGEX 0, 0, 316, 183
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Arc Tolerance",IDC_STATIC,7,40,52,8
+    EDITTEXT        IDC_INI_DRAW_ARC,68,36,35,12,ES_AUTOHSCROLL
+    LTEXT           "Spline Step",IDC_STATIC,9,54,52,8
+    RTEXT           "Point Size",IDC_STATIC,18,66,37,8
+    EDITTEXT        IDC_INI_SPLINE_STEP,68,49,35,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_INI_POINT_SIZE,68,62,35,12,ES_AUTOHSCROLL
+    RTEXT           "Text Height",IDC_STATIC,9,77,48,8
+    EDITTEXT        IDC_INI_HT_TEXT,68,75,35,12,ES_AUTOHSCROLL
+    CONTROL         "Right Button = Enter",IDC_INI_DRAW_RBTN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,114,4,85,15
+    CONTROL         "Hide Message Box",IDC_INI_SHOW_MSGBOX,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,114,17,85,15
+    RTEXT           "Print Text Height",IDC_STATIC,9,92,54,8
+    EDITTEXT        IDC_INI_SEL_PIXEL,68,103,35,12,ES_AUTOHSCROLL
+    LTEXT           "Min Element Length",IDC_STATIC,3,26,52,8
+    EDITTEXT        IDC_INI_DRAW_MIN_LNG,68,23,35,12,ES_AUTOHSCROLL
+    CONTROL         "Define as Rect Polygon",IDC_INI_RECT_POLYGON,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,114,30,85,15
+    RTEXT           "Text Height",IDC_STATIC,18,131,50,8
+    EDITTEXT        IDC_INI_HT_TEXT_PRT,68,89,35,12,ES_AUTOHSCROLL
+    RTEXT           "Selection Pixels",IDC_STATIC,10,104,52,8
+    EDITTEXT        IDC_INI_HT_TEXT_DIM,68,126,35,12,ES_AUTOHSCROLL
+    CONTROL         "Item Mask Reverse",IDC_MASK_RVS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,114,44,90,14
+    EDITTEXT        IDC_CUT_COLOR_0,252,105,18,12,ES_AUTOHSCROLL
+    GROUPBOX        "Color Cond.",IDC_STATIC,232,79,81,101
+    RTEXT           "2)",IDC_STATIC,236,122,11,10
+    LTEXT           "?",IDC_STATIC,239,107,11,10
+    RTEXT           "3)",IDC_STATIC,236,136,11,10
+    RTEXT           "?",IDC_STATIC,236,152,11,10
+    RTEXT           "?",IDC_STATIC,236,166,11,10
+    RTEXT           "?",IDC_STATIC,276,107,11,10
+    RTEXT           "?",IDC_STATIC,276,122,11,10
+    RTEXT           "?",IDC_STATIC,276,140,11,10
+    RTEXT           "?",IDC_STATIC,276,153,11,10
+    RTEXT           "?",IDC_STATIC,276,165,11,10
+    EDITTEXT        IDC_CUT_COLOR_1,252,120,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_2,252,135,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_3,252,148,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_4,252,164,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_5,292,104,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_6,292,119,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_7,292,134,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_8,292,149,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_9,292,164,18,12,ES_AUTOHSCROLL
+    RTEXT           "Select",IDC_STATIC,238,94,21,8
+    EDITTEXT        IDC_CUT_COLOR_10,261,91,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_INI_SAVE_TIME,68,9,25,12,ES_AUTOHSCROLL
+    LTEXT           "Auto Save Time",IDC_STATIC,9,12,52,8
+    RTEXT           "min",IDC_STATIC,95,12,9,8
+    GROUPBOX        "Snap",IDC_STATIC,173,72,55,108
+    CONTROL         "Endpoint",IDC_CHK_SNAP_0,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,86,32,10
+    CONTROL         "Midpoint",IDC_CHK_SNAP_1,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,97,40,10
+    CONTROL         "Center",IDC_CHK_SNAP_2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,109,40,10
+    CONTROL         "Tangent",IDC_CHK_SNAP_3,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,121,32,10
+    CONTROL         "Intersection",IDC_CHK_SNAP_4,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,134,32,10
+    CONTROL         "Perpendicular",IDC_CHK_SNAP_5,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,146,40,10
+    CONTROL         "Quadrant",IDC_CHK_SNAP_6,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,156,36,10
+    CONTROL         "Nearest",IDC_CHK_SNAP_7,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,167,40,10
+    GROUPBOX        "Dimension",IDC_STATIC,7,120,98,49
+    RTEXT           "Shape Gap",IDC_STATIC,17,144,50,8
+    RTEXT           "Arrow Size",IDC_STATIC,18,155,50,8
+    EDITTEXT        IDC_INI_DIM_GAP,68,139,35,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_INI_DIM_ASIZE,68,152,35,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Font",IDC_INI_SEL_FONT,114,60,56,12,WS_DISABLED
+END
+
+IDD_MESSAGEBOX DIALOGEX 0, 0, 639, 247
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "MyCAM Message Window"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_DLG_COLOR_PRT DIALOGEX 0, 0, 219, 217
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Printer Color"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,153,179,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,153,196,50,14
+    LISTBOX         IDC_LIST_OWNER_DRAW,7,7,132,203,LBS_OWNERDRAWVARIABLE | LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP,WS_EX_ACCEPTFILES | WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Shape Color",IDC_BT_DRAW_COR,145,20,44,15
+END
+
+IDD_INI_POST DIALOGEX 0, 0, 316, 182
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Output Format",IDC_STATIC,7,7,56,39
+    CONTROL         "Extension",IDC_INI_EXT_0,"Button",BS_AUTORADIOBUTTON | WS_GROUP,14,15,39,14
+    CONTROL         "File Name",IDC_INI_EXT_1,"Button",BS_AUTORADIOBUTTON,14,28,39,14
+    GROUPBOX        "Machine Settings",IDC_STATIC,159,23,145,101
+    PUSHBUTTON      "....",IDC_LOAD_POST_0,277,41,20,11
+    PUSHBUTTON      "....",IDC_LOAD_POST_1,277,59,20,11
+    PUSHBUTTON      "....",IDC_LOAD_POST_2,277,75,20,11
+    PUSHBUTTON      "....",IDC_LOAD_POST_3,277,92,20,11
+    PUSHBUTTON      "....",IDC_LOAD_POST_4,277,108,20,11
+    EDITTEXT        IDC_NAME_POST_0,161,39,109,15,ES_RIGHT | ES_AUTOHSCROLL,WS_EX_RTLREADING
+    EDITTEXT        IDC_NAME_POST_1,161,56,109,15,ES_RIGHT | ES_AUTOHSCROLL,WS_EX_RTLREADING
+    EDITTEXT        IDC_NAME_POST_2,161,73,109,15,ES_RIGHT | ES_AUTOHSCROLL,WS_EX_RTLREADING
+    EDITTEXT        IDC_NAME_POST_3,161,89,109,15,ES_RIGHT | ES_AUTOHSCROLL,WS_EX_RTLREADING
+    EDITTEXT        IDC_NAME_POST_4,161,107,109,15,ES_RIGHT | ES_AUTOHSCROLL,WS_EX_RTLREADING
+    EDITTEXT        IDC_NAME_POST_5,161,134,109,15,ES_RIGHT | ES_AUTOHSCROLL | ES_READONLY
+    LTEXT           "Copy Folder",IDC_STATIC,115,137,43,12
+    PUSHBUTTON      "....",IDC_LOAD_POST_5,276,136,20,11
+    LTEXT           "Wire Diameter",IDC_STATIC,7,150,48,12
+    EDITTEXT        IDC_NAME_POST_6,79,146,26,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_NAME_POST_7,79,161,27,12,ES_RIGHT | ES_AUTOHSCROLL
+    LTEXT           "Small Shape Length",IDC_STATIC,7,163,64,12
+    LTEXT           "Concave TXT",IDC_STATIC,13,61,32,10
+    LTEXT           "Concave R",IDC_STATIC,18,75,25,10
+    GROUPBOX        "Output Format",IDC_STATIC,7,50,92,67
+    EDITTEXT        IDC_NAME_POST_8,51,59,43,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_NAME_POST_9,51,73,43,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_NAME_POST_10,52,87,43,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_NAME_POST_11,52,101,43,12,ES_RIGHT | ES_AUTOHSCROLL
+    LTEXT           "Convex TXT",IDC_STATIC,15,89,32,10
+    LTEXT           "Convex R",IDC_STATIC,19,100,25,10
+END
+
+IDD_LANG_SELECT DIALOGEX 0, 0, 200, 80
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Language Selection"
+FONT 9, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    RTEXT           "Language",IDC_STATIC_LANG_LABEL,29,14,46,10
+    COMBOBOX        IDC_COMBO_LANG,82,12,110,60,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    DEFPUSHBUTTON   "OK",IDOK,90,58,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,144,58,50,14
+END
+
+IDD_INI_HOTKEY DIALOGEX 0, 0, 316, 182
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Custom1",IDC_HOTKEY_GRID,"MFCGridCtrl",WS_BORDER | WS_TABSTOP,7,7,309,168
+END
+
+IDD_LOCK_CHECK DIALOGEX 0, 0, 165, 53
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Lock"
+FONT 10, "Microsoft Sans Serif", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,24,32,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,82,32,50,14
+    EDITTEXT        IDC_ED_LOCK,51,14,81,12,ES_PASSWORD | ES_AUTOHSCROLL
+    RTEXT           "Serial No",IDC_STATIC,5,17,42,11
+END
+
+IDD_REMOTE_SUPPORT DIALOGEX 0, 0, 260, 214
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Remote Support"
+FONT 9, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Enter the 6-digit code from your support agent and click [Connect].",IDC_REMOTE_STATUS,7,7,246,16
+    LTEXT           "Connection Code:",IDC_STATIC,7,30,42,10
+    EDITTEXT        IDC_REMOTE_CODE,52,28,148,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Copy",IDC_REMOTE_COPY,204,28,49,14
+    CONTROL         "Allow Remote Control",IDC_REMOTE_ALLOW,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,50,120,10
+    PUSHBUTTON      "Connect",IDC_REMOTE_START,7,66,50,14
+    PUSHBUTTON      "Stop",IDC_REMOTE_STOP,61,66,50,14
+    PUSHBUTTON      "Send File",IDC_REMOTE_SENDFILE,143,66,60,14
+    PUSHBUTTON      "Close",IDC_REMOTE_CLOSE,204,66,49,14
+    LTEXT           "",IDC_REMOTE_PROGLABEL,7,86,246,10
+    CONTROL         "",IDC_REMOTE_PROGRESS,"msctls_progress32",WS_BORDER,7,98,246,12
+    LISTBOX         IDC_REMOTE_LOG,7,116,246,90,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_FLYOUTGRIDDLG DIALOG 0, 0, 320, 200
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog Box"
+FONT 9, "MS Shell Dlg"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,209,179,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,263,179,50,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_TAB_EDIT, DIALOG
+    BEGIN
+    END
+
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 163
+        VERTGUIDE, 32
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 55
+    END
+
+    IDD_MY_LOG, DIALOG
+    BEGIN
+    END
+
+    IDD_PRINT_COLOR, DIALOG
+    BEGIN
+    END
+
+    IDD_PRINTDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 265
+        VERTGUIDE, 65
+        VERTGUIDE, 72
+        VERTGUIDE, 170
+        VERTGUIDE, 208
+        VERTGUIDE, 262
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 162
+    END
+
+    IDD_FILEOPENPREVIEW, DIALOG
+    BEGIN
+        LEFTMARGIN, 5
+        RIGHTMARGIN, 246
+        TOPMARGIN, 9
+        BOTTOMMARGIN, 149
+    END
+
+    IDD_INITSET, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 326
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 223
+    END
+
+    IDD_INITSET_WIRE, DIALOG
+    BEGIN
+        LEFTMARGIN, 8
+        RIGHTMARGIN, 309
+        VERTGUIDE, 8
+        VERTGUIDE, 48
+        VERTGUIDE, 88
+        VERTGUIDE, 218
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 175
+    END
+
+    IDD_INI_DRAW, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 313
+        VERTGUIDE, 68
+        VERTGUIDE, 151
+        VERTGUIDE, 236
+        VERTGUIDE, 252
+        VERTGUIDE, 276
+        VERTGUIDE, 295
+        TOPMARGIN, 7
+    END
+
+    IDD_MESSAGEBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 632
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 240
+    END
+
+    IDD_DLG_COLOR_PRT, DIALOG
+    BEGIN
+    END
+
+    IDD_INI_POST, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 309
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 175
+    END
+
+    IDD_LANG_SELECT, DIALOG
+    BEGIN
+    END
+
+    IDD_INI_HOTKEY, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 309
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 175
+    END
+
+    IDD_LOCK_CHECK, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 158
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 46
+    END
+
+    IDD_FLYOUTGRIDDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 313
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 193
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDP_OLE_INIT_FAILED     "OLE initialization failed.  Make sure that the OLE libraries are the correct version."
+END
+
+STRINGTABLE
+BEGIN
+    IDR_MAINFRAME           "\nMyCAM2\nMyCAM2\nMyCAM2 Files (*.emt)\n.emt\nMyCAM2.Document\nMyCAM2.Document"
+    ID_WINDOW_MANAGER       "&Windows..."
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_APP_TITLE       "MyCAM2"
+    AFX_IDS_IDLEMESSAGE     "Ready"
+END
+
+STRINGTABLE
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_NEW             "Creates a new document.\nNew"
+    ID_FILE_OPEN            "Opens an existing document.\nOpen"
+    ID_FILE_CLOSE           "Closes the active document.\nClose"
+    ID_FILE_SAVE            "Saves the active document.\nSave"
+    ID_FILE_SAVE_AS         "Saves the active document with a new name.\nSave As"
+    ID_FILE_PAGE_SETUP      "Change the printing options\nPage Setup"
+    ID_FILE_PRINT_SETUP     "Changes printer and printing options.\nPrint Setup"
+    ID_FILE_PRINT           "Prints the active document.\nPrint"
+    ID_FILE_PRINT_DIRECT    "Print the active document using current options\nQuick Print"
+    ID_FILE_PRINT_PREVIEW   "Display full pages\nPrint Preview"
+END
+
+STRINGTABLE
+BEGIN
+    ID_APP_ABOUT            "Displays program information, version and copyright.\nAbout"
+    ID_APP_EXIT             "Quits the application; prompts to save documents.\nExit"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_MRU_FILE1       "Open this document"
+    ID_FILE_MRU_FILE2       "Open this document"
+    ID_FILE_MRU_FILE3       "Open this document"
+    ID_FILE_MRU_FILE4       "Open this document"
+    ID_FILE_MRU_FILE5       "Open this document"
+    ID_FILE_MRU_FILE6       "Open this document"
+    ID_FILE_MRU_FILE7       "Open this document"
+    ID_FILE_MRU_FILE8       "Open this document"
+    ID_FILE_MRU_FILE9       "Open this document"
+    ID_FILE_MRU_FILE10      "Open this document"
+    ID_FILE_MRU_FILE11      "Open this document"
+    ID_FILE_MRU_FILE12      "Open this document"
+    ID_FILE_MRU_FILE13      "Open this document"
+    ID_FILE_MRU_FILE14      "Open this document"
+    ID_FILE_MRU_FILE15      "Open this document"
+    ID_FILE_MRU_FILE16      "Open this document"
+END
+
+STRINGTABLE
+BEGIN
+    ID_NEXT_PANE            "Switch to the next window pane\nNext Pane"
+    ID_PREV_PANE            "Switch back to the previous window pane\nPrevious Pane"
+END
+
+STRINGTABLE
+BEGIN
+    ID_WINDOW_NEW           "Opens another window for the active document.\nNew Window"
+    ID_WINDOW_ARRANGE       "Arranges icons at the bottom of the window.\nArrange Icons"
+    ID_WINDOW_CASCADE       "Arranges windows so they overlap.\nCascade"
+    ID_WINDOW_TILE_HORZ     "Arranges windows as non-overlapping tiles.\nTile"
+    ID_WINDOW_TILE_VERT     "Arrange windows as non-overlapping tiles\nTile Windows"
+    ID_WINDOW_SPLIT         "Split the active window into panes\nSplit"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_CLEAR           "Erases the selection.\nDelete"
+    ID_EDIT_CLEAR_ALL       "Erase everything\nErase All"
+    ID_EDIT_COPY            "Copies the selection to the Clipboard.\nCopy"
+    ID_EDIT_CUT             "Cuts the selection to the Clipboard.\nCut"
+    ID_EDIT_FIND            "Find the specified text\nFind"
+    ID_EDIT_PASTE           "Inserts Clipboard contents.\nPaste"
+    ID_EDIT_REPEAT          "Repeat the last action\nRepeat"
+    ID_EDIT_REPLACE         "Replace specific text with different text\nReplace"
+    ID_EDIT_SELECT_ALL      "Select the entire document\nSelect All"
+    ID_EDIT_UNDO            "Undoes the last action.\nUndo"
+    ID_EDIT_REDO            "Redoes the previously undone action.\nRedo"
+END
+
+STRINGTABLE
+BEGIN
+    ID_VIEW_STATUS_BAR      "Shows or hides the status bar.\nToggle Status Bar"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_SCSIZE          "Change the window size"
+    AFX_IDS_SCMOVE          "Change the window position"
+    AFX_IDS_SCMINIMIZE      "Reduce the window to an icon"
+    AFX_IDS_SCMAXIMIZE      "Enlarge the window to full size"
+    AFX_IDS_SCNEXTWINDOW    "Switch to the next document window"
+    AFX_IDS_SCPREVWINDOW    "Switch to the previous document window"
+    AFX_IDS_SCCLOSE         "Close the active window and prompt to save the documents"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_SCRESTORE       "Restore the window to normal size"
+    AFX_IDS_SCTASKLIST      "Activate Task List"
+    AFX_IDS_MDICHILD        "Activate this window"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_COMMAND_PROMPT      "Command"
+    IDS_STATUS_PANE1        "Window 1"
+    IDS_STATUS_PANE2        "Window 2"
+    IDS_TOOLBAR_STANDARD    "Standard"
+    IDS_TOOLBAR_CUSTOMIZE   "Customize..."
+END
+
+STRINGTABLE
+BEGIN
+    IDS_FILE_VIEW           "File View"
+    IDS_CLASS_VIEW          "Class View"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_EXPLORER            "Explorer"
+    IDS_EDIT_MENU           "Edit"
+    IDS_EDIT_MENU2          "Edit"
+END
+
+STRINGTABLE
+BEGIN
+    ID_LINETYPE             "Set the line type\nLine Type"
+    ID_COLOR                "Set the color\nColor"
+    ID_LAYER                "Set the layer\nLayer"
+    ID_DUMMY_COMBO          "temp"
+    ID_DUMMY_LINEWIDTH      "Set the line weight"
+    ID_LAYER_SET            "Adds/removes layers.\nLayer Setup"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TOOLBAR_EDIT_FLY    "Edit"
+    IDS_TOOLBAR_DRAW_FLY    "Draw (Flyout)"
+    IDS_LAYER_LINE          "Line Type"
+    IDS_TOOLBAR_DRAW        "Draw"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TOOLBAR_EDIT        "Edit"
+    IDS_TOOLBAR_ARRAY       "Copy/Array"
+    IDS_TOOLBAR_SNAP        "Snap"
+    IDS_TOOLBAR_MISC        "Auxiliary"
+    IDS_TOOLBAR_WIRE        "Wire"
+    IDS_TOOLBAR_TRIM        "Edit"
+    IDS_TOOLBAR_WIREEDIT    "Path Edit"
+    IDS_TOOLBAR_WIREINS     "Path Insert"
+    IDS_TOOLBAR_WIREMODI    "Path Modify"
+    IDS_TOOLBAR_SELECT      "Select"
+    IDS_TOOLBAR_ITEMMASK    "Element Mask"
+    IDS_TOOLBAR_DIM         "Dimension"
+    IDS_TOOLBAR_TOOL        "Tools"
+    IDS_TOOLTRACE           "Trace"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_LTYPE_BYLAYER       "Layer"
+    IDS_LTYPE_CONTINOUS     "Solid"
+    IDS_LTYPE_CENTER        "Center"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_LTYPE_HIDDEN        "Hidden"
+    IDS_LTYPE_DASH          "Dashed"
+    IDS_LTYPEWIDTH_0        "0.1mm"
+    IDS_LTYPEWIDTH_1        "0.25mm"
+    IDS_LTYPEWIDTH_2        "0.5mm"
+    IDS_LTYPEWIDTH_3        "1.0mm"
+    IDS_LTYPEWIDTH_4        "1.25mm"
+    IDS_LTYPEWIDTH_5        "1.5mm"
+    IDS_LTYPEWIDTH_6        "1.75mm"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_PICTYPE_UNKNOWN "Close print preview mode\nCancel Preview"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_LTYPEWIDTH_7        "2.0mm"
+    IDS_LTYPECOLOR_0        "By Layer"
+    IDS_LTYPECOLOR_1        "By Block"
+    IDS_LTYPECOLOR_2        "White"
+    IDS_LTYPECOLOR_3        "Red"
+    IDS_LTYPECOLOR_4        "Yellow"
+    IDS_LTYPECOLOR_5        "Green"
+    IDS_LTYPECOLOR_6        "Cyan"
+    IDS_LTYPECOLOR_7        "Blue"
+    IDS_LTYPECOLOR_8        "Magenta"
+    IDS_LTYPECOLOR_9        "Other Colors.."
+    IDS_DXF_ERROR           "  file is not in DXF format."
+END
+
+STRINGTABLE
+BEGIN
+    ID_DRAW_POINT           "Defines a point.\nFree Point(P)"
+    ID_DRAW_POINT_INC       "Creates a point at a relative or angular offset.\nRel/Ang Point(PI)"
+    ID_DRAW_POINT_MID       "Creates a point at the midpoint of two elements.\nMidpoint(PM)"
+    ID_DRAW_POINT_PER       "Creates a perpendicular point at a given distance.\nPerp Point(PN)"
+    ID_DRAW_POINT_CEN       "Converts a circle to a point.\nCir->Point"
+    ID_DRAW_LINE            "Defines a line by two points.\nTwo Points(L)"
+    ID_DRAW_LINE_EXT        "Defines an extension line.\nExtension"
+    ID_DRAW_LINE_HORI       "Defines a horizontal line.\nHorizontal(LH)"
+    ID_DRAW_LINE_VERT       "Defines a vertical line.\nVertical(LV)"
+    ID_DRAW_LINE_ANGLE      "Defines an angled line.\nAngle(LA)"
+    ID_DRAW_LINE_PERPEN     "Defines a line perpendicular to an element.\nPerpendicular(LN)"
+    ID_DRAW_LINE_MIDDLE     "Defines a bisector line between two lines.\nMiddle Line"
+    ID_DRAW_LINE_ROTATE     "Defines a rotated line from a base line.\nRotate"
+    ID_DRAW_LINE_ANGLE_TAN  "Defines a tangent line to a circle at a given angle.\nAngle Tangent"
+    ID_DRAW_LINE_TAN2TAN    "Draw a line tangent to two circles/arcs\nLine Tangent to 2 (LTT)"
+    ID_DRAW_LINE_ANGLE_TAN_ST 
+                            "Line tangent to a circle at a given angle\nAngle Tangent Line (LN)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DRAW_LINE_PERPEN_FULL 
+                            "Draw a full-screen line perpendicular to an element\nPerpendicular Line, Extended (LNF)"
+    ID_DRAW_LINE_PT_TAN     "Line through a point, tangent to a circle\nPoint Tangent Line (LT)"
+    ID_DRAW_CIR_CEN         "Circle by center and diameter.\nCenter Dia(C)"
+    ID_DRAW_CIR_3P          "Circle through three points.\n3 Point(C3)"
+    ID_DRAW_CIR_3TAN        "Circle tangent to 3 elements.\n3 Tangent"
+    ID_DRAW_1P_TAN          "Circle through a point, tangent to an element\nPoint Tangent Circle (C1T)"
+    ID_DRAW_TAN_ON          "Circle on an element, tangent to another.\nOn Line Circle"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DRAW_ARC_CEN         "Arc by center point and radius.\nCenter R(A)"
+    ID_DRAW_ARC_3P          "Arc through three points.\nThree Pts(A3)"
+    ID_DRAW_ARC_2PR         "Arc through two points with a given radius.\nTwo Pts R"
+    ID_DRAW_ARC_PR_TAN      "Arc through one point, tangent to a line or circle.\nTangent Arc"
+    ID_SPLINE2ARC           "Converts a spline to arcs.\nSpline->Arc"
+    ID_DRAW_ARC_2PR_TAN     "Arc tangent to two elements with a given radius.\nTwo-Tan Arc"
+    ID_DRAW_RECT            "Rectangle by center and size.\nCenter Rect(RC)"
+    ID_DRAW_RECT2           "Rectangle by two corner points.\nTwo Pts Rect(RP)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_EXTEND2         "Extends an element to a boundary.\nExtend(ET)"
+    ID_EDIT_ARC2CIR         "Converts an arc to a circle.\nArc->Circle"
+    ID_EDIT_QUADRANT        "Creates an edge-path arc between two elements.\nEdge Arc"
+    ID_TRIM_OUT             "Keeps the nearest part of an element automatically.\nKeep Near(TI)"
+    ID_EDIT_PEDIT           "Connects elements to form a polyline.\nPolyline Edit"
+    ID_EDIT_TEXT            "Edits text size and angle.\nText Edit"
+    ID_EDIT_POLY2CIR        "Converts a polygon to a circle.\nPoly->Circle"
+    ID_EDIT_BREAK_2         "Splits one element into two at a point.\nBreak(int)"
+    ID_DIVIDE_N             "Divides an element into N equal parts.\nDivide N(DI)"
+    ID_DRAW_EXPLODE         "Explodes elements into components.\nExplode(EP)"
+    ID_TRIM_BOTH_CONTINUE   "Connect the two selected elements continuously\nContinuous Trim"
+    ID_OFFSET_POLY_REMOVE   "Offset a polyline while removing self-interference\nOffset, Remove Interference (OR)"
+    ID_EDIT_OFFSET_PT       "Create a parallel element through a point\nOffset by Point (OP)"
+    ID_EDIT_LOOPARC         "Add a loop rounding at the corner of two elements\nLoop Round (FL)"
+    ID_EDIT_JOIN            "Joins two lines or arcs.\nJoin(JN)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DRAW_TEXT            "Creates text.\nText"
+    ID_DRAW_ELLIPSE         "Ellipse by center and axes.\nEllipse"
+    ID_DRAW_JANG_TAN        "Slot by center and axes (tangent).\nSlot(Tan)"
+    ID_DRAW_JANG_INT        "Slot by circle diameter and height.\nSlot(Int)"
+    ID_DRAW_LIFT            "Defines a lift shape.\nLift"
+    ID_DRAW_PLOYGON         "Defines an inscribed/circumscribed polygon.\nPolygon"
+    ID_DRAW_EJECTE          "Defines a contour from a section curve.\nContour"
+    ID_DRAW_LINE_NOR        "Defines a full-screen perpendicular line.\nPerp Line 2"
+    ID_DRAW_SPLINE_FIT      "Draw a free curve through control points\nSpline_Fit"
+    ID_DRAW_SPLINE_CTRL     "Draw a NURBS free curve\nSpline_NURB"
+    ID_SUPER_GEAR           "Defines an involute gear.\nGear"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_FILLET          "Rounds the corner of two elements.\nFillet(F)"
+    ID_EDIT_OFFSET          "Creates a parallel offset element.\nOffset(O)"
+    ID_EDIT_CHAMFER         "Chamfers the corner of two elements.\nChamfer"
+    ID_EDIT_ROUND           "Creates a corner arc between two elements.\nCorner Arc"
+    ID_OFFSET_POLY          "Offsets a polygon with interference removal.\nNo-Overlap Offset"
+    ID_EDIT_FIL_ADJUST      "Re-rounds an arc.\nFillet2(FA)"
+    ID_TRIM_COPY            "Boundary-copies elements between two edges.\nBoundary Copy"
+    ID_TRIM_REMAIN          "Copies elements between two boundaries.\nNear Copy"
+    ID_TRIM_BOTH            "Trims/extends two elements to meet.\nBoth Trim(T)"
+    ID_TRIM_ONE             "Trims or extends with one boundary.\nTrim1(T1)"
+    ID_TRIM_TWO             "Trims or extends with two boundaries.\nTrim2(T2)"
+    ID_TRIM_IN              "Deletes the nearest part of an element automatically.\nDel Near(TO)"
+    ID_EDIT_BREAK           "Splits one element into two (free).\nBreak(BK)"
+    ID_EDIT_EXTEND          "Extends an element.\nExtend(EX)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PLANAR_FG_CONE       "Draws a cone development.\nCone"
+    ID_PLANAR_FG_ELLIPSE    "Draws an ellipse development.\nEllipse Dev"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PLANAR_FG_POLYGON    "Draws a polygon development.\nPolygon Dev"
+END
+
+STRINGTABLE
+BEGIN
+    ID_MISC_ORG             "Sets the user coordinate system.\nOrigin"
+    ID_MISC_INFO            "Checks element information.\nInfo(I)"
+    ID_SUM_LENGTH           "Calculates the total length of selected shapes.\nPath Length"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DIM_LINER            "Adds linear dimension between two points.\nLinear"
+    ID_DIM_HORI             "Adds horizontal/vertical dimension from origin.\nHoriz/Vert"
+    ID_DIM_RAD              "Adds radius dimension to circle/arc.\nRadius"
+    ID_DIM_ALIGNED          "Adds aligned dimension between two points.\nAligned"
+    ID_DIM_POINT            "Adds point coordinate dimension.\nPoint"
+    ID_DIM_ANGLE            "Adds angle dimension between two lines.\nAngle"
+    ID_DIM_ARCLENGTH        "Adds arc length dimension.\nArc Length"
+    ID_DIM_DIA              "Adds diameter dimension to a circle.\nDiameter"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DIVIDE               "Measures the distance between two points.\nDist 2Pts(ME)"
+    ID_MISC_DEL             "Deletes an element.\nDelete(E)"
+    ID_LENGTH               "Checks the distance/angle between two lines.\nDist 2Lines(LG)"
+    ID_SUM_LENGTH_CL        "Calculates the machining path length.\nMach Length"
+    ID_CHANGE_COLOR         "Changes the color of elements.\nColor Change"
+    ID_CHANGE_LTYPE         "Changes the line type of elements.\nLineType"
+    ID_CHANGE_LAYER         "Moves elements to another layer.\nLayer Move"
+    ID_CHANGE_DIA           "Changes the diameter of selected circles.\nDia Change"
+    ID_CHANGE_CIR_COL       "Changes the color of circles with the same diameter.\nCir Color"
+    ID_CHANGE_ELE_PRO       "Matches properties to a source element.\nMatch Props"
+    ID_ZOOM_EXT             "Fits all elements to the screen.\nZoom Extents"
+    ID_ZOOM_PRE             "Return to the previous view\nPrevious View (Alt+Q)"
+    ID_ZOOM_WINDOW          "Zooms in on a selected area.\nZoom Window"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DNC                  "Transfers NC data to/from machine.\nDNC Transfer"
+    ID_EDIT_DUPLICATE       "Copies selected elements.\nCopy(CO)"
+    ID_EDIT_MIRROR          "Mirrors/moves selected elements.\nMirror(MR)"
+    ID_EDIT_ROTATE          "Rotates/moves selected elements.\nRotate(RT)"
+    ID_EDIT_SCALE           "Scales selected elements.\nScale"
+    ID_EDIT_MOVE            "Moves selected elements.\nMove(M)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_ARR_RECT        "Creates a rectangular array of selected elements.\nRect Array"
+    ID_EDIT_MAGNETIC_COPY   "Copies polyline attached to elements.\nMagnetic Copy"
+    ID_EDIT_MAGNETIC_VERIFY "Verifies overlapping elements.\nOverlap Check"
+    ID_EDIT_ARR_ANGLE       "Creates an angular array of selected elements.\nAngle Array"
+    ID_EDIT_ARR_POLAR       "Creates a polar array of selected elements.\nPolar Array"
+    ID_CLIP_COPY            "Copies to the clipboard.\nClipboard Copy"
+    ID_CLIP_PASTE           "Pastes from the clipboard.\nClipboard Paste"
+    ID_BLOCK                "Create a block\nBlock"
+    ID_BLOCKINS             "Inserts a block.\nInsert Block"
+END
+
+STRINGTABLE
+BEGIN
+    ID_SEL_CLICK            "Selects elements with mouse click.\nSingle"
+    ID_SEL_COLOR            "Selects elements of a specific color in a window.\nColor"
+    ID_SEL_CHAIN            "Selects connected elements.\nChain"
+    ID_SEL_WINDOW           "Selects all elements in a window.\nWindow"
+    ID_SEL_OVERLAP          "Selects only duplicate elements.\nOverlap"
+    ID_MASK_LINE            "Lines cannot be selected.\nLine"
+    ID_MASK_CIRCLE          "Circles cannot be selected.\nCircle"
+    ID_MASK_ARC             "Arcs cannot be selected.\nArc"
+    ID_MASK_POINT           "Points cannot be selected.\nPoint"
+    ID_MASK_PLOYLINE        "Polylines cannot be selected.\nPolyline"
+    ID_MASK_DIM             "Dimensions cannot be selected.\nDimension"
+END
+
+STRINGTABLE
+BEGIN
+    ID_MASK_TEXT            "Text cannot be selected.\nText"
+    ID_MASK_SPLINE          "Splines cannot be selected.\nSpline"
+    ID_SNAP_END             "Snaps to element endpoint.\nEndpoint(S1)"
+    ID_SNAP_MID             "Snaps to element midpoint.\nMidpoint(S2)"
+    ID_SNAP_CEN             "Snaps to element center.\nCenter(S3)"
+    ID_SNAP_TAN             "Snaps to tangent point.\nTangent(S4)"
+    ID_SNAP_INT             "Snaps to intersection.\nIntersect(S5)"
+    ID_SNAP_PER             "Snaps to perpendicular point.\nPerp(S6)"
+    ID_SNAP_QRT             "Snaps to quadrant point.\nQuadrant(S7)"
+    ID_SNAP_NEAR            "Snaps to nearest point.\nNearest(S8)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_W_LINK_START         "Sets the initial start point.\nStart Pt(WS)"
+    ID_W_LINK_START_UCS     "Moves user coordinate and start point.\nUCS Move(WQ)"
+    ID_HARD2USB             "Copies NC data to USB.\nNC->USB"
+    ID_W_PROPERTY_LIST      "Outputs machining element information.\nElement Info"
+    ID_CUT_CLOSE            "Generates closed-contour tool path.\nClosed(W)"
+    ID_CUT_CLOSE_COPY       "Generates closed path with same conditions.\nClosed Copy(WC)"
+    ID_WIRE_OPEN            "Loads NC data.\nEdit NC(NL)"
+    ID_CUT_AUTO             "Generates tool paths for multiple contours.\nGroup Machining"
+    ID_COLOR_SET            "Sets color conditions.\nColor Cond(CS)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_MACRO_SIMULATE       "Traces the machining path.\nCL Trace"
+    ID_WIRE_INFOR_SUMMARY   "Outputs machining information.\nOffset Output"
+    ID_OFFSET_ON_OFF        "Toggles offset path display on/off.\nOffset On/Off(OO)"
+    ID_CUT_4AXIS_C          "4-axis cutting of a closed shape\nSimple 4-Axis Closed (4C)"
+    ID_CUT_4AXIS_O          "4-axis cutting of an open shape\nSimple 4-Axis Open (4O)"
+    ID_W_AUTOZOOM           "Zoom to / restore the selected path\nZoom Path (CW)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_CUT_CLOSE_COLOR      "Generates open-contour tool path.\nOpen(WW)"
+    ID_CUT_4AXIS            "Machines a shape with equal upper/lower elements.\n4-Axis(W4)"
+    ID_CUT_START            "Generates a drill machining path.\nDrill Start"
+    ID_W_MODI_PROPERTY      "Changes machining conditions.\nProperty(WP)"
+    ID_WIRE_MACH_SET        "Selects the machine.\nMachine Setup"
+    ID_SUPER_NC             "Converts circles/points to DXF.\nSuper DXF(SU)"
+    ID_WIRE_SAVE            "Converts tool paths to NC data.\nGenerate NC(PP)"
+    ID_DATABASE             "Generates an invoice from tool paths.\nInvoice"
+    ID_CUT_OPEN_PER         "Generates open-contour path, perpendicular.\nOpen Perp(WO)"
+    ID_REGEN_CL             "Redraws path labels at the current scale.\nPath Regen"
+    ID_REGEN_DRAW           "Repositions drawing elements.\nShape Regen"
+    ID_NC_TRACE             "Traces NC data.\nNC Trace"
+    ID_OFFSET_DATA          "Sets offset values.\nOffset Value"
+END
+
+STRINGTABLE
+BEGIN
+    ID_CUT_TRACE            "Generates a path by selecting elements one by one.\nTrace"
+    ID_W_INSERT_TRACE       "Copies and inserts part of a path at a pitch.\nPitch Insert"
+    ID_TRACE_INFOR          "Displays path attributes.\nConfirm"
+END
+
+STRINGTABLE
+BEGIN
+    ID_WATER_START          "Set the first start point\nFirst Start Point (WS)"
+    ID_WATER_NC_OPEN        "Load NC data\nLoad NC"
+    ID_WATER_SAVE           "Convert the cutting path to NC data\nGenerate NC (PP)"
+    ID_WATER_MACH_SET       "Set up the machine\nMachine Setup"
+    ID_WATER_CLOSE          "Create a cutting path on a closed contour or circle (same start and end element)\nClosed Contour (W)"
+    ID_WATER_OPEN           "Create a cutting path on an open shape (different start and end element)\nOpen Contour (WW)"
+    ID_WATER_CLOSE_OUT      "Create a cutting path outside a closed contour or circle\nClosed Contour, Outside (WO)"
+    ID_WATERT_AUTO_CLOSE    "Create cutting paths for several contours selected with a window\nGroup Cutting"
+    ID_WATER_INOUT          "Create a cutting path outside/inside a closed contour or circle\nClosed Contour, Out/In (WO)"
+    ID_WATER_MODI_PROPERTY  "Change the cutting conditions\nCutting Properties (WP)"
+    ID_WATER_TRACE          "Verify the NC data\nNC Trace"
+    ID_WATERT_AUTO_OPEN     "Create paths for open shapes\nGroup Cutting (Open)"
+    ID_WATER_REPOSITION     "Change the start position\nChange Position"
+END
+
+STRINGTABLE
+BEGIN
+    ID_WATER_POST_CUT       "Arrange the elements to cut\nArrange"
+    ID_WATER_CUT_CREAR      "Clear the arrangement\nDelete Arrangement"
+    ID_WATER_CHANGE         "Rearrange the paths\nRearrange"
+END
+
+STRINGTABLE
+BEGIN
+    ID_ELE_PROPERTY_CHANGE  "Changes element properties (taper, offset, etc.).\nProp(Taper..)"
+    ID_W_INS_TRY            "Modifies corners.\nCorner Ctrl"
+END
+
+STRINGTABLE
+BEGIN
+    ID_WIRE_CLEARALL        "Deletes all tool paths.\nDel All Paths(WA)"
+    ID_W_REMOVEAT           "Partially deletes a selected path.\nPartial Del"
+    ID_DELETE_CL            "Deletes a tool path.\nDel Path(WE)"
+    ID_SHOWNO_CLELEMENT     "Show the element numbers of the path\nShow Numbers (SN)"
+    ID_DEL_CL_ORIGIN        "Delete 4-axis elements\nDelete 4-Axis Element (4D)"
+    ID_DELETE_CL_ZOOM       "Deletes a tool path selected by window.\nWindow Del"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_SAVE_ALL        "Saves all documents.\nSave All"
+END
+
+STRINGTABLE
+BEGIN
+    ID_W_MODI_ARRAY         "Rectangular-array copies a tool path.\nArray Path"
+    ID_W_MODI_POLAR         "Polar-array copies a tool path.\nPolar Array"
+    ID_W_MODI_LINE2RAPID    "Converts linear feed to rapid.\nG01->G00"
+    ID_W_MODI_RAPID2LINE    "Connects separated cores.\nCore Link"
+    ID_W_MODI_ROTATE        "Rotates a tool path.\nPath Rotate"
+    ID_RESET_ST_POINT       "Sets the start point to a new location.\nStart Pt Reset"
+END
+
+STRINGTABLE
+BEGIN
+    ID_W_INSERT_PART        "Copies and inserts a portion of a path.\nCopy Path"
+END
+
+STRINGTABLE
+BEGIN
+    ID_INI_SET              "Sets initial conditions.\nSettings"
+    ID_HIDE_EMT             "Hides dimension and text elements.\nHide Dims"
+END
+
+STRINGTABLE
+BEGIN
+    ID_W_INSERT_BLOCK_CMD   "Inserts a code at a selected position.\nCode Insert"
+    ID_W_OFFSET             "Outputs machining path information.\nMach Info"
+    ID_W_SPLIT_PUNCH        "Adds a punch bridge.\nBridge"
+    ID_W_SQC_CHANGE_BRIDGE  "Reorders multiple punch bridges.\nBridge Order"
+    ID_W_INSERT_ELE         "Adds an element at a pick point.\nAdd Element"
+    ID_W_INSERT_BLOCK       "Inserts a block in the primary path only.\nBlock Insert"
+    ID_W_INSERT_MANUAL      "Inserts code at a selected position.\nManual Insert"
+    ID_W_CHANGE_BREAK       "Specifies the wire-break method.\nWire Break"
+    ID_W_INSERT_BLOCK_4AXIS "Add 4-axis elements\nAdd 4-Axis Element (4B)"
+    ID_W_INS_RAPID          "Inserts a rapid-traverse point.\nRapid Pt"
+    ID_W_MODI_LEAD          "Changes bridge position in punch-type machining.\nLead Pos"
+    ID_W_MODI_COPY          "Copies machining conditions.\nCopy Cond"
+    ID_W_MODI_SEQUENCE      "Changes the machining order.\nReorder"
+    ID_W_MODI_CHG           "Swaps two machining paths.\nSwap"
+    ID_W_MODI_END           "Move to the end of the cutting order\nTo End"
+    ID_W_MODI_INS           "Copies a tool path.\nCopy Path"
+END
+
+STRINGTABLE
+BEGIN
+    ID_W_MODI_REVERSE       "Reverses the machining direction.\nReverse Dir"
+END
+
+STRINGTABLE
+BEGIN
+    ID_INDICATOR_SNAP       "snap"
+    ID_INDICATOR_COORD      "Coord"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DIM_SET              "Dimension settings.\nDim Settings"
+    ID_DIM_UPDATE           "Modify existing dimension text height.\nDim Modify"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_OPEN_DXF        "Opens a DXF file.\nOpen DXF"
+    ID_EXPLODE              "Connects to the homepage.\nHomepage"
+    ID_REMOTE_ONLINE        "Connects to remote service.\nRemote Service"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DLL_UPDATE           "Update with the 2026-06-26 files\nUpdate"
+END
+
+STRINGTABLE
+BEGIN
+    ID_MODE_SNAP            "\nSnap(F3)"
+    ID_MODE_ORTHO           "\nOrtho(F8)"
+END
+
+STRINGTABLE
+BEGIN
+    IDR_EDIT_MAIN           "Edit"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PRINT_COLOR_SET      "Set the printer colors."
+END
+
+#endif    // 영어(미국) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#include "res\mycam2.rc2"
+#include "afxres.rc"
+#include "afxprint.rc"
+#if !defined(_AFXDLL)
+#include "afxribbon.rc"
+#endif
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

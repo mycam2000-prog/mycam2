@@ -1,0 +1,331 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{773125A8-33AD-4676-9767-AA402E184C00}</ProjectGuid>
+    <RootNamespace>MyDraw</RootNamespace>
+    <Keyword>MFCDLLProj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <LibraryPath>..\debug;$(LibraryPath)</LibraryPath>
+    <TargetName>$(ProjectName)d</TargetName>
+    <IncludePath>$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <LibraryPath>..\release;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;_AFXEXT;_USREXT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <DisableSpecificWarnings>4005;4099</DisableSpecificWarnings>
+      <AdditionalIncludeDirectories>../Interface/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <OmitFramePointers>false</OmitFramePointers>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <MinimalRebuild>false</MinimalRebuild>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ModuleDefinitionFile>.\MyDraw.def</ModuleDefinitionFile>
+      <StackReserveSize>10485760</StackReserveSize>
+      <IgnoreAllDefaultLibraries>false</IgnoreAllDefaultLibraries>
+      <AdditionalDependencies>%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <PreBuildEvent>
+      <Command>
+      </Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_AFXEXT;_USREXT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <AdditionalIncludeDirectories>../Interface/include</AdditionalIncludeDirectories>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <OmitFramePointers>true</OmitFramePointers>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ModuleDefinitionFile>.\MyDraw.def</ModuleDefinitionFile>
+      <AdditionalDependencies>
+      </AdditionalDependencies>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="bitmap1.bmp" />
+    <None Include="ClassDiagram1.cd" />
+    <None Include="ClassDiagram2.cd" />
+    <None Include="MyDraw.def" />
+    <None Include="ReadMe.txt" />
+    <None Include="res\bitmap5.bmp" />
+    <None Include="res\bmp00001.bmp" />
+    <None Include="res\bmp00002.bmp" />
+    <None Include="res\IMAGESEL.BMP" />
+    <None Include="res\MyDraw.rc2" />
+    <None Include="res\onoff.bmp" />
+    <None Include="res\wireapp.bmp" />
+    <None Include="res\wire_app.bmp" />
+    <None Include="res\wire_rct.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\GridCtrl_src\GridCell.cpp" />
+    <ClCompile Include="..\GridCtrl_src\GridCellBase.cpp" />
+    <ClCompile Include="..\GridCtrl_src\GridCtrl.cpp" />
+    <ClCompile Include="..\GridCtrl_src\GridDropTarget.cpp" />
+    <ClCompile Include="..\GridCtrl_src\InPlaceEdit.cpp" />
+    <ClCompile Include="..\GridCtrl_src\TitleTip.cpp" />
+    <ClCompile Include="..\NewCellTypes\CheckComboBox.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellCheck.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellCheckCombo.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellCombo.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellDateTime.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellNumeric.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridURLCell.cpp" />
+    <ClCompile Include="AddCompanyDlg.cpp" />
+    <ClCompile Include="Arc.cpp" />
+    <ClCompile Include="CAD_IO.cpp" />
+    <ClCompile Include="Circle.cpp" />
+    <ClCompile Include="ClArray.cpp" />
+    <ClCompile Include="ClLinkList.cpp" />
+    <ClCompile Include="Cl_Ele.cpp" />
+    <ClCompile Include="Cl_Group.cpp" />
+    <ClCompile Include="Company.cpp" />
+    <ClCompile Include="CompanyList.cpp" />
+    <ClCompile Include="DataBaseDlg.cpp" />
+    <ClCompile Include="DIB.CPP" />
+    <ClCompile Include="DIBPAL.CPP" />
+    <ClCompile Include="Dimension.cpp" />
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="Draw.cpp" />
+    <ClCompile Include="DrawLink.cpp" />
+    <ClCompile Include="DrawLinkArray.cpp" />
+    <ClCompile Include="DrawLinkProperty.cpp" />
+    <ClCompile Include="DrawPattern.cpp" />
+    <ClCompile Include="DxfSpline.cpp" />
+    <ClCompile Include="Ellipse.cpp" />
+    <ClCompile Include="font.cpp" />
+    <ClCompile Include="GlobalSet_draw.cpp" />
+    <ClCompile Include="GLTrihedron.cpp" />
+    <ClCompile Include="GridCompany.cpp" />
+    <ClCompile Include="ImageSelBar.cpp" />
+    <ClCompile Include="insert.cpp" />
+    <ClCompile Include="LayerComboBox.cpp" />
+    <ClCompile Include="LayerDialog.cpp" />
+    <ClCompile Include="LangManager.cpp" />
+    <ClCompile Include="LayerGridCtrl.cpp" />
+    <ClCompile Include="Line.cpp" />
+    <ClCompile Include="LWPolyLine.cpp" />
+    <ClCompile Include="MMath.cpp" />
+    <ClCompile Include="MyDraw.cpp" />
+    <ClCompile Include="MyMText.cpp" />
+    <ClCompile Include="MyText.cpp" />
+    <ClCompile Include="nc2emt.cpp" />
+    <ClCompile Include="Offset.cpp" />
+    <ClCompile Include="OffsetDataDlg.cpp" />
+    <ClCompile Include="Polyline.cpp" />
+    <ClCompile Include="PolyLineHoleSplit.cpp" />
+    <ClCompile Include="PolyLineOffset.cpp" />
+    <ClCompile Include="PolyLineOffsetChain.cpp" />
+    <ClCompile Include="PolyLineOffsetDebug.cpp" />
+    <ClCompile Include="PolyLineOffsetSeries.cpp" />
+    <ClCompile Include="PrintColor.cpp" />
+    <ClCompile Include="ProgDlg.cpp" />
+    <ClCompile Include="Progressbar.cpp" />
+    <ClCompile Include="readncdata.cpp" />
+    <ClCompile Include="SalesDlg.cpp" />
+    <ClCompile Include="SGLMatrix44.cpp" />
+    <ClCompile Include="Solid.cpp" />
+    <ClCompile Include="splinefit.cpp" />
+    <ClCompile Include="SplineIntersect.cpp" />
+    <ClCompile Include="SplineOffset.cpp" />
+    <ClCompile Include="SplineTrim.cpp" />
+    <ClCompile Include="Spline_NURBS.cpp" />
+    <ClCompile Include="StAccount.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Tree.cpp" />
+    <ClCompile Include="Undo.cpp" />
+    <ClCompile Include="uni2ansi.cpp" />
+    <ClCompile Include="WireData.cpp" />
+    <ClCompile Include="WireSetInfor.cpp" />
+    <ClCompile Include="XLAutomation.cpp" />
+    <ClCompile Include="XLEzAutomation.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\DXFFile\Base\SimpleList.h" />
+    <ClInclude Include="..\GridCtrl_src\CellRange.h" />
+    <ClInclude Include="..\GridCtrl_src\GridCell.h" />
+    <ClInclude Include="..\GridCtrl_src\GridCellBase.h" />
+    <ClInclude Include="..\GridCtrl_src\GridCtrl.h" />
+    <ClInclude Include="..\GridCtrl_src\GridDropTarget.h" />
+    <ClInclude Include="..\GridCtrl_src\InPlaceEdit.h" />
+    <ClInclude Include="..\GridCtrl_src\TitleTip.h" />
+    <ClInclude Include="..\NewCellTypes\CheckComboBox.h" />
+    <ClInclude Include="..\NewCellTypes\GridCellCheck.h" />
+    <ClInclude Include="..\NewCellTypes\GridCellCheckCombo.h" />
+    <ClInclude Include="..\NewCellTypes\GridCellDateTime.h" />
+    <ClInclude Include="..\NewCellTypes\GridCellNumeric.h" />
+    <ClInclude Include="..\NewCellTypes\GridURLCell.h" />
+    <ClInclude Include="AddCompanyDlg.h" />
+    <ClInclude Include="Arc.h" />
+    <ClInclude Include="CAD_IO.h" />
+    <ClInclude Include="Circle.h" />
+    <ClInclude Include="ClArray.h" />
+    <ClInclude Include="ClLinkList.h" />
+    <ClInclude Include="Cl_Ele.h" />
+    <ClInclude Include="Cl_Group.h" />
+    <ClInclude Include="Company.h" />
+    <ClInclude Include="CompanyList.h" />
+    <ClInclude Include="DataBaseDlg.h" />
+    <ClInclude Include="DIB.H" />
+    <ClInclude Include="DIBPAL.H" />
+    <ClInclude Include="Dimension.h" />
+    <ClInclude Include="dll.h" />
+    <ClInclude Include="Draw.h" />
+    <ClInclude Include="DrawLink.h" />
+    <ClInclude Include="DrawLinkArray.h" />
+    <ClInclude Include="DrawLinkProperty.h" />
+    <ClInclude Include="DrawPattern.h" />
+    <ClInclude Include="DxfSpline.h" />
+    <ClInclude Include="elitee.h" />
+    <ClInclude Include="Ellipse.h" />
+    <ClInclude Include="font.h" />
+    <ClInclude Include="GlobalSet_draw.h" />
+    <ClInclude Include="Global_draw.h" />
+    <ClInclude Include="GLTrihedron.h" />
+    <ClInclude Include="GLTypeEnums.h" />
+    <ClInclude Include="GridCompany.h" />
+    <ClInclude Include="ImageSelBar.h" />
+    <ClInclude Include="insert.h" />
+    <ClInclude Include="LayerComboBox.h" />
+    <ClInclude Include="LayerDialog.h" />
+    <ClInclude Include="LangManager.h" />
+    <ClInclude Include="LayerGridCtrl.h" />
+    <ClInclude Include="LC.h" />
+    <ClInclude Include="Line.h" />
+    <ClInclude Include="LWPolyLine.h" />
+    <ClInclude Include="MemDC.h" />
+    <ClInclude Include="MMath.h" />
+    <ClInclude Include="MyMText.h" />
+    <ClInclude Include="MyText.h" />
+    <ClInclude Include="nc2emt.h" />
+    <ClInclude Include="OcsToWcs.h" />
+    <ClInclude Include="Offset.h" />
+    <ClInclude Include="OffsetDataDlg.h" />
+    <ClInclude Include="Polyline.h" />
+    <ClInclude Include="PolyLineHoleSplit.h" />
+    <ClInclude Include="PolyLineOffset.h" />
+    <ClInclude Include="PolyLineOffsetChain.h" />
+    <ClInclude Include="PolyLineOffsetSeries.h" />
+    <ClInclude Include="PrintColor.h" />
+    <ClInclude Include="ProgDlg.h" />
+    <ClInclude Include="Progressbar.h" />
+    <ClInclude Include="readncdata.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="SalesDlg.h" />
+    <ClInclude Include="SGLMatrix44.h" />
+    <ClInclude Include="Solid.h" />
+    <ClInclude Include="spline.h" />
+    <ClInclude Include="Spline_NURBS.h" />
+    <ClInclude Include="StAccount.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="TConvert.h" />
+    <ClInclude Include="Tree.h" />
+    <ClInclude Include="Undo.h" />
+    <ClInclude Include="uni2ansi.h" />
+    <ClInclude Include="WireData.h" />
+    <ClInclude Include="WireSetInfor.h" />
+    <ClInclude Include="XLAutomation.h" />
+    <ClInclude Include="XLEzAutomation.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="MyDraw.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="MyDraw.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

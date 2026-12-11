@@ -1,0 +1,5 @@
+claude --dangerously-skip-permissions  mycam2.md 파일을 읽고, 거기 적힌 작업 순서대로 진행해줘.
+
+이 파일을 한글 처리 할려고 폰트를 만들은건데 한글이 너무 이상하게 출력되서 안되고 한글 만들려고 시도 하기전 파일로 줘
+
+CMyTextSimple에 settext를 단선으로 만들어서 출력해줘

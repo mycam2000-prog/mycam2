@@ -1,0 +1,46 @@
+// MFCToolBarEx.cpp : implementation file
+//
+
+#include "stdafx.h"
+#include "MainFrm.h"
+#include "MFCToolBarEx.h"
+
+
+// CMFCToolBarEx
+
+IMPLEMENT_DYNAMIC(CMFCToolBarEx, CMFCToolBar)
+
+CMFCToolBarEx::CMFCToolBarEx()
+{
+
+}
+
+CMFCToolBarEx::~CMFCToolBarEx()
+{
+}
+
+
+BEGIN_MESSAGE_MAP(CMFCToolBarEx, CMFCToolBar)
+END_MESSAGE_MAP()
+
+
+
+// CMFCToolBarEx message handlers
+
+
+// Overrides
+
+void CMFCToolBarEx::OnAfterChangeParent(CWnd* pWndOldParent)
+{
+	//const CString csSrc("MFCToolBarEx::OnAfterChangeParent");
+	//ATLTRACE(csSrc + _T("\n"));
+
+	CMainFrame* pFrame = (CMainFrame*) AfxGetMainWnd();
+	if (pFrame)
+	{
+		CRect rect;
+		pFrame->GetClientRect(rect);
+		pFrame->InvalidateRect(rect);
+	}
+	CMFCToolBar::OnAfterChangeParent(pWndOldParent);
+}

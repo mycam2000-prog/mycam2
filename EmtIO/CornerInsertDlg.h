@@ -1,0 +1,56 @@
+#pragma once
+
+#define DIG_ROUND  1
+#define DIG_RECT  2
+#define DIG_RECT45  3
+#define DIG_TRY  4
+#define DIG_TEXT  5
+#define DIG_FILLET 6
+#define DIG_OFFSET 7
+#define DIG_PERPENDI 8
+#define DIG_STRIP 9
+
+#define NO_MAX_ARR 10
+#include "resource.h"
+// CCornerInsertDlg 대화 상자입니다.
+#include "../interface/customradio/CRadioGroup.h"
+#include "../interface/customradio/CCustomIconButton.h"
+
+class CCornerInsertDlg : public CDialogEx
+{
+	DECLARE_DYNAMIC(CCornerInsertDlg)
+
+public:
+	CCornerInsertDlg(int no,CWnd* pParent = NULL);   // 표준 생성자입니다.
+	CToolTipCtrl m_Tooltips;
+	virtual ~CCornerInsertDlg();
+
+// 대화 상자 데이터입니다.
+	enum { IDD = IDD_CORNER_CTRL };
+
+	CRadioGroup m_Group;
+	CCustomIconButton m_Radio1;
+	CCustomIconButton m_Radio2;
+	CCustomIconButton m_Radio3;
+	CCustomIconButton m_Radio4;
+	CCustomIconButton m_Radio5;
+	CCustomIconButton m_Radio6;
+	CCustomIconButton m_Radio7;
+	CCustomIconButton m_Radio8;
+	CCustomIconButton m_Radio9;
+	short int m_noType;
+	BOOL m_bSplit;
+	int m_no;
+	CString m_strArr[NO_MAX_ARR];
+protected:
+	HICON m_hIcon;
+	virtual void DoDataExchange(CDataExchange* pDX);    // DDX/DDV 지원입니다.
+
+	DECLARE_MESSAGE_MAP()
+public:
+	virtual BOOL OnInitDialog();
+	virtual BOOL PreTranslateMessage(MSG* pMsg);
+	afx_msg void OnGroup();
+	afx_msg void OnBnClickedOk();
+	afx_msg void OnBnClickedAllOff();
+};

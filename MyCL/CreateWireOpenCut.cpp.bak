@@ -1,0 +1,611 @@
+#include "StdAfx.h"
+#include "CreateWireOpenCut.h"
+
+#include "../mydraw/globalset_draw.h"
+#include "../mydraw/polyline.h"
+#include "../mydraw/insert.h"
+
+#include "wiresetdlg.h"
+#include "Global_wire.h"
+
+#include "Resource.h"
+
+#define NO_1st_NONE 0 // 처음 요소가 선,원호
+#define NO_1st_PNT 1  // 첫 요소 점
+#define NO_1st_DIR 2
+
+#define NO_FIRST_SEL 0
+#define NO_DIR_PATH 1
+#define NO_2nd_ELE 2
+#define NO_1st_ELE 3
+#define NO_LAST_PT 4
+#define NO_FIN_PCS 5
+CCreateWireOpenCut::CCreateWireOpenCut()
+{
+	CString str= _T("**CCreaterWireOpenCut-Start");
+ 	SendMessageCommand(MSG_COMMAND_STR,MSG_INFO_MINUS_PROMPT,(PVOID)&str);
+	m_iLBtnCount = 0;
+	InitSetCreateMessage();
+	if(LoadParameter() == FALSE)
+		g_SendMessage_VIEW(WIRE_DONE_BREAK,NULL);
+}
+
+CCreateWireOpenCut::~CCreateWireOpenCut(void)
+{
+	if(m_pFind1st)
+	{
+		m_pFind1st->ClearSelect();
+		m_pFind1st->PlotEntity(m_pView,GetViewHDC(),m_pFind1st->GetColor());
+	}
+//	if(m_pPtEnd)
+//	{
+//		m_pPtEnd->SetSelected(false);
+//    m_pPtEnd->glPlotEntity(GetViewHDC(),GetViewHGLRC(),m_pView,m_pPtEnd->GetColorRGB());
+//	}
+	if(m_pGroup)
+	{
+		delete m_pGroup;
+		m_pGroup = NULL;
+	}
+	CString str = _T("**CreateWire-End");
+	SendMessageCommand(MSG_COMMAND_STR,MSG_INFO_ADD_PROMPT,(PVOID)&str);
+	//LogWrite(_T("CCreateWireOpen"),_T("End"));
+}
+
+void CCreateWireOpenCut::InitSetCreateMessage()
+{
+	SetCreateMessage(NO_FIRST_SEL,IDS_MESSAGE_CL_15);
+	SetCreateMessage(1,IDS_MESSAGE_CL_19);
+	SetCreateMessage(2,IDS_MESSAGE_CL_180);
+	SetCreateMessage(3,IDS_MESSAGE_CL_265);
+	SetCreateMessage(4,IDS_MESSAGE_CL_83);
+	SetCreateMessage(5,IDS_MESSAGE_CL_64);
+	m_pGroup = NULL;
+	m_pPtst = NULL;
+	m_pPtend = NULL;
+	m_b1stpt = false;
+}
+
+BOOL CCreateWireOpenCut::LoadParameter()
+{
+	BOOL rt = FALSE;
+	if(m_pInforOrg == NULL)
+	{
+		m_pInforOrg = new CWireSetInfor();
+	}
+	CWireSetDlg dlg(m_pInforOrg,NULL,m_sName,0,OPEN_CUT);
+	if(dlg.DoModal() == IDOK)
+	{
+		m_z1 = dlg.m_Ht_Z1;
+		m_z2 = dlg.m_Ht_Z2;
+		m_z5 = dlg.m_Ht_Z5;
+		m_htPd = dlg.m_dHt_PD;
+		SendMessageCommand(MSG_COMMAND,GetCreateMessage(0));
+		rt = TRUE;
+	}
+	else
+		g_SendMessage_VIEW(EMT_DONE_BREAK,NULL);
+	return rt;
+}
+
+
+void CCreateWireOpenCut::OnLButtonDown(UINT nFlags, CPoint pt)
+{ 
+	int cnt;
+	CDPoint ptPick;
+	switch(m_iLBtnCount)
+	{
+		case NO_FIRST_SEL:
+		{
+			m_pFind1st =  FindItem(FIND_NEAR,pt,ptPick,cnt,SEL_ENT_CL_OPEN | MY_POINT);
+			if(m_pFind1st)
+			{
+				if(m_pFind1st->GetShapeType() == ENT_POINT)
+				{
+					m_iLBtnCount = NO_1st_ELE;
+					m_pt1st = m_pFind1st->GetPoint();
+					m_ptStart = m_pt1st;
+					m_ptEnd = m_pt1st;
+					m_pFind1st->glDefineBlinked(GetViewHDC(),GetViewHGLRC());
+					Sleep(100);
+					m_b1stpt = true;
+					m_pPtst = &m_ptStart;
+					m_ptStart.glPlotEntity(GetViewHDC(),GetViewHGLRC(),m_pView,RGB(255,0,0));
+				}
+				else
+				{
+					m_iLBtnCount = NO_DIR_PATH;
+					m_pFind1st->glDefineBlinked(GetViewHDC(),GetViewHGLRC());
+					m_pt1st = m_pFind1st->GetNear_Point_StorEnd(ptPick);
+					m_ptPick = ptPick;
+					m_pt2nd = m_pt1st;
+					m_ptStart = m_pt1st;
+					m_ptEnd = m_pt1st;
+					m_pFind1st->SetSelected();
+					if(m_pFind1st->IsNear_Point_StorEnd(m_pt1st) == NEAR_END)
+						m_pFind1st->SwapData();
+
+					DrawDirectionArrow(m_pFind1st,m_ptPick);
+				}
+				SendMessageCommand(MSG_COMMAND,GetCreateMessage(m_iLBtnCount));
+			}
+			else
+				SendMessageCommand(MSG_ERROR,IDS_MESSAGE_CL_ERR_NOTFOUND);
+		}break;
+		case NO_DIR_PATH:
+		{
+			if((nFlags & MK_CONTROL) > 0)
+			{
+				int diroff;
+				RemoveDrawDirectionArrow(m_pFind1st,m_ptPick);
+				m_ptPick = pt;
+				m_ptPick = m_ptPick.Screen2Real(m_pView);
+//				m_ptPick.glPlotEntity(GetViewHDC(),GetViewHGLRC(),m_pView,RGB(0,63,255));
+				diroff = SetDiaCompensation(m_ptPick,m_pFind1st);
+				GetCondition()->AdjustOFfsetDir_Taper(diroff);
+				DrawDirectionArrow(m_pFind1st,m_ptPick);
+			}
+			else
+			{
+				m_pFind2nd =  FindItem(FIND_NEAR,pt,ptPick,cnt,SEL_ENT_CL_OPEN | MY_POINT);
+				if(m_pFind2nd)
+				{
+					m_pFind2nd->glDefineBlinked(GetViewHDC(),GetViewHGLRC());
+					m_pt2nd = m_pFind2nd->GetNear_Point_StorEnd(ptPick,TRUE);
+					if(m_pFind2nd->IsNear_Point_StorEnd(m_pt2nd) == NEAR_END)
+						m_pFind2nd->SwapData();
+					m_iLBtnCount = NO_FIN_PCS;
+					SendMessageCommand(MSG_COMMAND,GetCreateMessage(m_iLBtnCount));
+				}
+			}
+		}break;
+		case NO_1st_ELE:
+		{
+			m_pFind1st =  FindItem(FIND_NEAR,pt,ptPick,cnt,SEL_ENT_CL_OPEN);
+			if(m_pFind1st)
+			{
+				m_pFind1st->glDefineBlinked(GetViewHDC(),GetViewHGLRC());
+				m_pt1st = m_pFind1st->GetNear_Point_StorEnd(ptPick);
+				if(m_pFind1st->IsNear_Point_StorEnd(m_pt1st) == NEAR_END)
+					m_pFind1st->SwapData();
+				DrawDirectionArrow(m_pFind1st,m_pt1st);
+
+				m_iLBtnCount = NO_DIR_PATH;
+				SendMessageCommand(MSG_COMMAND,GetCreateMessage(m_iLBtnCount));
+			}
+			else
+				SendMessageCommand(MSG_ERROR,IDS_MESSAGE_CL_ERR_NOTFOUND);
+		}break;
+		case NO_2nd_ELE:
+		{
+			int rt;
+			m_pFind2nd =  FindItem(FIND_NEAR,pt,ptPick,cnt,SEL_ENT_CL_OPEN);
+			if(m_pFind2nd)
+			{
+				m_pt2nd = m_pFind2nd->GetNear_Point_StorEnd(ptPick,TRUE);
+				if(m_pFind2nd->IsNear_Point_StorEnd(m_pt2nd) == NEAR_END)
+					m_pFind2nd->SwapData();
+				m_ptEnd = m_pt2nd;
+				m_ptEnd.glPlotEntity(GetViewHDC(),GetViewHGLRC(),m_pView,RGB(0,63,255));
+ 				rt = MakeToolPath(0,m_ptPick);
+				if(rt == 1)
+				{
+					m_iLBtnCount = 0;
+					SendMessageCommand(MSG_COMMAND,GetCreateMessage(m_iLBtnCount));
+					m_pFind2nd = m_pFind1st = NULL;
+					m_pGroup = NULL;
+				}
+			}
+			else
+				SendMessageCommand(MSG_ERROR,IDS_MESSAGE_CL_ERR_NOTFOUND);
+		}break;
+		case NO_LAST_PT:
+		{
+			m_pFind2nd =  FindItem(FIND_NEAR,pt,ptPick,cnt,SEL_ENT_CL_OPEN);
+			if(m_pFind2nd)
+			{
+				m_pFind2nd->glDefineBlinked(GetViewHDC(),GetViewHGLRC());
+				if(ptPick.Length(m_pFind2nd->GetPoint()) < ptPick.Length(m_pFind2nd->GetPoint(FALSE)))
+					m_pt3rd = m_pFind2nd->GetPoint();
+				else
+					m_pt3rd = m_pFind2nd->GetPoint(FALSE);
+
+				m_pt3rd.glPlotEntity(GetViewHDC(),GetViewHGLRC(),m_pView,RGB(0,63,255));
+				m_iLBtnCount = NO_FIN_PCS;
+				SendMessageCommand(MSG_COMMAND,GetCreateMessage(m_iLBtnCount));
+			}
+			else
+				SendMessageCommand(MSG_ERROR,IDS_MESSAGE_CL_ERR_NOTFOUND);
+		}break;
+		case NO_FIN_PCS:
+		{
+			int rt;
+			m_pFind3rd =  FindItem(FIND_NEAR,pt,ptPick,cnt,MY_POINT);
+			if(m_pFind3rd)
+			{
+				if(m_pFind2nd->IsNear_Point_StorEnd(ptPick) == NEAR_START)
+					m_pFind2nd->SwapData();
+
+				m_ptEnd = ptPick;
+				m_pPtend = &m_ptEnd;
+				m_ptEnd.glPlotEntity(GetViewHDC(),GetViewHGLRC(),m_pView,RGB(0,63,255));
+				m_pFind3rd = NULL;
+ 				rt = MakeToolPath(1,m_ptStart);
+				if(rt == TRUE)
+				{
+					m_iLBtnCount = NO_FIRST_SEL;
+					SendMessageCommand(MSG_COMMAND,GetCreateMessage(m_iLBtnCount));
+					m_pFind2nd = m_pFind1st = NULL;
+					m_pGroup = NULL;
+				}
+			}
+			else
+				SendMessageCommand(MSG_ERROR,IDS_MESSAGE_CL_ERR_NOTFOUND);
+		}break;
+		case ELEMENT_OVERLAP:
+		{
+			int cnt;
+			CDPoint ptReal;
+			ptReal = pt;
+			if(FindArray(&m_ArrSel,ptReal,cnt))
+				m_NoSel = cnt;
+			else
+				m_NoSel = NextVal(m_NoSel);
+			DrawChainElement(m_pGroup,NULL);
+			m_pFind2nd = (CDraw*)m_ArrSel.GetAt(m_NoSel);
+			SendMessageCommand(MSG_COMMAND,IDS_MESSAGE_CL_275);
+		}break;
+	}
+/*	CDrawLinkGroup * pClGrp; 
+	m_pFind1st = pDraw;
+	m_pFind1st->SetFirst();
+	m_pFind1st->SetSelected();
+	pClGrp = Chain(WIRE_CLOSE,m_pFind1st,pt,NULL,pt);
+	pClGrp->PlotEntity(m_pView,GetViewHDC(),pClGrp->GetColor());
+	ClConvert(pClGrp);
+	m_iLBtnCount = 0;
+	SendMessageCommand(MSG_COMMAND,GetCreateMessage(m_iLBtnCount));
+*/
+	return;
+}
+
+void CCreateWireOpenCut::OnMouseMove(UINT nFlags, CPoint point)
+{
+	if((nFlags & MK_MBUTTON) > 0)
+	{ 
+		DrawChainElement(m_pGroup,NULL);
+	}
+	if(m_b1stpt == true)
+		m_ptStart.glPlotEntity(GetViewHDC(),GetViewHGLRC(),m_pView,RGB(255,0,0));
+
+}
+
+BOOL CCreateWireOpenCut::OnMouseWheel(UINT nFlags, short zDelta, CPoint pt)
+{
+	DrawChainElement(m_pGroup,NULL);
+	if(m_b1stpt == true)
+		m_ptStart.glPlotEntity(GetViewHDC(),GetViewHGLRC(),m_pView,RGB(255,0,0));
+	return TRUE;
+}
+
+BOOL CCreateWireOpenCut::ReStartChain(CCl_Group ** pGrp,CDraw * pEle_end)
+{
+	BOOL rt;
+	rt = Chain(pGrp[0]->GetColor(),pGrp[0],m_pt1st,pEle_end);
+	if(rt == TRUE)
+	{
+		FinishProcess(pGrp[0],0);
+		g_SendMessage_VIEW(RULER_ON,NULL);
+		m_iLBtnCount = 0;
+		SendMessageCommand(MSG_COMMAND,GetCreateMessage(m_iLBtnCount));
+	}
+	else if(rt == FALSE)
+	{
+/*		m_iLBtnCount = 0;
+		CDPoint pt;
+		pt = pGrp[0]->GetTail()->GetXYPoint();
+		g_SendMessage_VIEW(EMT_ZOOM_WINDOW_CEN,&pt);
+		SendMessageCommand(MSG_ERROR,IDS_MESSAGE_CL_NOT_JOIN);
+		SendMessageCommand(MSG_COMMAND,GetCreateMessage(m_iLBtnCount+1));
+		g_SendMessage_VIEW(RULER_ON,NULL);
+		rt = FALSE;
+*/
+	}
+	return rt;
+}
+
+void CCreateWireOpenCut::OnRButtonDown(UINT nFlags, CPoint pt)
+{
+	int rt;
+	CDraw * pDraw=NULL;
+	if(FindMultiEntities(MK_RBUTTON,&m_Arrmulti,&pDraw) == FALSE)
+	{
+/*		if(m_iLBtnCount == 0)
+		{
+			if(m_nCutMode == COPY_CUT)
+			{
+				if(m_bSel == true)
+				{
+					m_bSel = false;
+					m_pGroup = NULL;
+					SendMessageCommand(MSG_COMMAND,GetCreateMessage(0));
+				}
+				else
+				 	g_SendMessageGL_VIEW(EMT_DONE_BREAK,NULL);
+			}
+			else
+			 	g_SendMessageGL_VIEW(EMT_DONE_BREAK,NULL);
+		}
+		else
+			NextProcess(m_pt1st);
+*/
+		switch(m_iLBtnCount)
+		{
+			case ELEMENT_OVERLAP:
+			{
+//				pEle = (CDraw*)m_ArrSel.GetAt(m_NoSel);
+				ReStartChain(&m_pGroup,m_pFind2nd);
+			}break;
+			case NO_DIR_PATH:
+				rt = MakeToolPath(NO_1st_DIR,m_ptPick);
+				break;
+			case NO_2nd_ELE:
+				rt = MakeToolPath(NO_1st_NONE,m_ptPick);
+				break;
+			case NO_LAST_PT:
+			case NO_FIN_PCS:
+			{
+				rt = MakeToolPath(NO_1st_PNT,m_pt1st);
+			}break;
+			default:
+				g_SendMessage_VIEW(WIRE_DONE_BREAK,NULL);
+			break;
+		}
+	}
+}
+
+int CCreateWireOpenCut::MakeToolPath(int nfix,CDPoint ptDir)
+{
+	int rt;
+	SetParamOpen(nfix,m_pt1st,m_pt2nd,ptDir,m_pFind1st,NULL);
+	rt = CreateCLDataOpen(m_pGroup,m_pt1st,m_pt2nd,m_pFind1st,m_pFind2nd,TRUE);
+	if(rt == TRUE)
+	{
+		FinishProcess(m_pGroup,nfix);
+		m_iLBtnCount = NO_FIRST_SEL;
+		SendMessageCommand(MSG_COMMAND,GetCreateMessage(m_iLBtnCount));
+	}
+	else if(rt == CL_JOIN_TWO_MORE) // 두요소 이상 연결 되어 있을때
+	{
+		m_iLBtnCount = ELEMENT_OVERLAP;
+		DrawChainElement(m_pGroup,NULL);
+	}
+	else
+	{
+		SendMessageCommand(MSG_ERROR,IDS_MESSAGE_CL_ERR_NOTFOUND);
+		CDPoint pt;
+		pt = m_pGroup->GetTail()->GetXYPoint();
+		g_SendMessage_VIEW(EMT_ZOOM_WINDOW_CEN,&pt);
+ 		g_SendMessage_VIEW(WIRE_DONE_BREAK,NULL);
+	}
+	return rt;
+}
+
+bool CCreateWireOpenCut::Escape(int mode)
+{
+	bool rt=true;
+	switch(mode)
+	{
+		case RT_ESC:
+		{
+			if(m_iLBtnCount == ELEMENT_OVERLAP)
+			{
+				m_iLBtnCount = 0;
+				ClearAllSelected(&m_ArrSel);
+				RemoveAll_PointData(&m_Arr);
+			}
+			else if(m_iLBtnCount == NO_DIR_PATH)
+			{
+				RemoveDrawDirectionArrow(m_pFind1st,m_ptPick);
+				m_iLBtnCount = 0;
+				SendMessageCommand(MSG_COMMAND,GetCreateMessage(m_iLBtnCount));
+			}
+			else
+				rt = false;
+		}break;
+		case RT_WHILL:
+		{
+			OnMouseWheel(0,0,CPoint(0,0));
+		}break;
+	}
+	return rt;
+}
+
+bool CCreateWireOpenCut::ReDraw(int mode)
+{
+	if(m_iLBtnCount == NO_DIR_PATH)
+		DrawDirectionArrow(m_pFind1st,m_ptPick);
+	if(m_iLBtnCount == ELEMENT_OVERLAP)
+		DrawChainElement(m_pGroup,NULL);
+	return false;
+}
+
+
+int CCreateWireOpenCut::SetDiaCompensation(CDPoint ptBase,CDraw * pDraw1st)
+{
+	int diroff = OFFSET_ON;
+	switch(pDraw1st->GetShapeType())
+	{
+		case ENT_LINE:
+		{
+			double ang = pDraw1st->GetAngle();
+			CDPoint pl,pr;
+			pl = pDraw1st->GetPoint().Rotate(ang + PI_HARF,1.);
+			pr = pDraw1st->GetPoint().Rotate(ang - PI_HARF,1.);
+			if(ptBase.Length(pl) < ptBase.Length(pr))
+				diroff = OFFSET_LEFT;
+			else
+				diroff = OFFSET_RIGHT;
+		}break;
+		case ENT_ARC:
+		{
+			BOOL more_small;
+			if(((CArc*)pDraw1st)->GetCenterPoint().Length(ptBase) < ((CArc*)pDraw1st)->GetRadius())
+				more_small = TRUE; else more_small = FALSE;
+			if(((CArc*)pDraw1st)->GetDir() == DIR_CCW)
+			{
+				if(more_small == TRUE)
+					diroff = OFFSET_LEFT;
+				else
+				diroff = OFFSET_RIGHT;
+			}
+			else
+			{
+				if(more_small == TRUE)
+					diroff = OFFSET_RIGHT;
+				else
+					diroff = OFFSET_LEFT;
+			}
+		}break;
+	}
+	return diroff;
+}
+
+void CCreateWireOpenCut::SetParamOpen(int dir,CDPoint ptStart,CDPoint ptApp,CDPoint ptDir,CDraw * pDraw1st,CDraw * pDraw2nd,BOOL bChain)
+{
+	int diroff = OFFSET_ON;
+	double lngoff;
+	double lng;
+
+	CDPoint ptFar;
+	int mode;
+
+	CGlobalSet_Draw clcreate;
+	m_pGroup = clcreate.CreateCl_Group();
+	m_pGroup->GetCondition()->SetData(m_pInforOrg);
+	pDraw1st->SetSelected(true);
+}
+
+BOOL CCreateWireOpenCut::CreateCLDataOpen(CCl_Group * pClGrp,CDPoint ptStart,CDPoint ptEnd,CDraw * pEntFirst,CDraw * pEntEnd,BOOL bChain)
+{
+	BOOL rt = FALSE;
+	CDPoint ptMove,pt,ptScale,ptNear;
+	double RotateAng = 0;
+	int mode;
+	pClGrp->GetCondition()->SetAppCode_to_MainCnd(g_IsFirstCnd_Approach());
+	ptNear = pEntFirst->GetPoint(FALSE);
+	if(bChain == TRUE)
+ 	{
+		switch(pEntFirst->GetShapeTypeBits())
+		{
+			case MY_POLYLINE:
+			{
+				if(((CPolyLine*)pEntFirst)->IsClosed() == TRUE)
+					rt = ((CPolyLine*)pEntFirst)->Chain(pClGrp,m_pt1st,ptNear);
+				else
+				{
+					rt = ((CPolyLine*)pEntFirst)->ChainOpen(pClGrp,m_pt1st,ptStart);
+	/*				if(((CPolyLine*)pEntFirst)->IsCloseElement() == TRUE)
+						rt = ((CPolyLine*)pEntFirst)->Chain(pClGrp,m_pt1st,ptNear);
+					else
+						rt = Chain(pClGrp->GetColor(),pClGrp,m_pt1st,pEntFirst);break;
+	*/
+				}
+
+			}break;
+			case MY_INSERT:
+				rt = ((CInsert*)pEntFirst)->Chain(pClGrp,m_pView,pEntFirst,m_pt1st,ptNear,&m_ArrSel);break;
+			default:
+				rt = ChainOpen(pClGrp->GetColor(),pClGrp,ptNear,ptStart,ptEnd,pEntFirst,pEntEnd);break;
+		}
+	}
+	else
+	{
+//		int mode;
+// 		pEntFirst->FarPoint(&ptStart,mode);
+//		if(mode == 0)
+//			pEntFirst->SwapData();
+
+
+		CCl_Ele * pDrawAdd;
+		pDrawAdd = new CCl_Ele(pEntFirst);
+		pDrawAdd->SetDiaCompensation(pClGrp->GetCondition()->GetPathType(),TYPE_APPROACH);
+		pDrawAdd->SetColor(pClGrp->GetColor());
+		pDrawAdd->SetMoveType();
+		pClGrp->Add(pDrawAdd);
+		rt = TRUE;
+	}
+	return rt;
+}
+
+
+void CCreateWireOpenCut::FinishProcess(CCl_Group * pGrp,int nfix)
+{
+	BOOL rt;
+	if(m_pPtst == NULL)
+	{
+		pGrp->SetHomeStartPoint(pGrp->GetHead()->GetXYPoint(FALSE));
+		pGrp->SetCutType(OPEN_CUT_NONE_START);
+	}
+	else
+	{
+		pGrp->SetHomeStartPoint(*m_pPtst);
+		pGrp->SetCutType(OPEN_CUT);
+	}
+	// 끝점
+	if(m_pPtend == NULL)
+		pGrp->SetHomeEndPoint(pGrp->GetTail()->GetXYPoint());
+	else
+		pGrp->SetHomeEndPoint(*m_pPtend);
+	////////////////////////
+
+	pGrp->GetCondition()->SetAppCode_to_MainCnd(g_IsFirstCnd_Approach());
+	rt = pGrp->CreateAll_Condition();
+	if(m_pDArray->GetAtCL(GetLayer())->GetSize() == 0)
+	{
+		if(g_isAutoChange_Origin() == TRUE)
+		{
+			CDPoint pt;
+			pt = pGrp->GetHomeStartPoint();
+			m_pView->Origin_X = pt.x;
+			m_pView->Origin_Y = pt.y;
+			m_pDArray->GetAt(m_pView->layer)->SetOriginPoint(pt);
+			m_pDArray->GetAtCL(m_pView->layer)->MoveLinkHomeStartPoint(pt);
+			SendMessageCommand(MSG_COMMAND_DEFAULT_PNT,GetCreateMessage(0),(PVOID)&pt);
+			g_SendMessage_VIEW(EMT_REDRAW,NULL);
+		}
+	}
+	m_pDArray->GetAtCL(GetLayer())->Add(pGrp,m_modeAdd);
+	if(m_pDArray->GetAtCL(GetLayer())->GetSize() == 1)
+		m_pDArray->GetAtCL(GetLayer())->SetLinkHomeStartPoint(pGrp->GetHomeStartPoint());
+	pGrp->glPlotEntity(GetViewHDC(),GetViewHGLRC(),m_pView,pGrp->GetColorRGB());
+	DisplayCL_Offset(pGrp);
+	ClearAllSelected(&m_ArrSel);
+	m_NoSel = 0;
+	m_iLBtnCount = 0;
+	m_b1stpt = false;
+	m_pFind1st->ClearSelect();
+	if(m_pFind2nd)
+		m_pFind1st->ClearSelect();
+	m_pGroup = NULL;
+	m_pPtst = NULL;
+	m_pPtend = NULL;
+	SendMessageCommand(MSG_COMMAND,GetCreateMessage(m_iLBtnCount+1));
+	if(rt == FALSE)
+	{
+		CDPoint pt;
+		pt = pGrp->GetLastErrorPoint();
+		g_SendMessage_VIEW(EMT_ZOOM_WINDOW_CEN,&pt);
+	}
+}
+
+BOOL CCreateWireOpenCut::SetInput(UINT nChar,LPCTSTR str)
+{
+	if((str == NULL) || (wcscmp(str,_T("w")) == 0) || (wcscmp(str,_T("W")) == 0))
+	{
+		SendMessageCommand(MSG_COMMAND,GetCreateMessage(1));
+		m_bZoom = TRUE;
+	}
+	return TRUE;
+}
+

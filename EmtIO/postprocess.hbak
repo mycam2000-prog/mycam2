@@ -1,0 +1,145 @@
+#ifndef __POSTPROCESSOR__
+#define __POSTPROCESSOR__
+
+#pragma once
+
+#include "createdraw.h"
+#include "../mydraw/WireSetInfor.h"
+
+
+#define NOPRECMT 44
+#define NO_ARR_2 20
+#define AXIS4SHIFT 27
+#define APP_FST_ABS 15
+#define APP_FST_INC 16
+#define APP_2ND_ABS 11
+#define APP_2ND_INC 12
+#define MOVE_ABS_RAPID 3
+#define MOVE_INC_RAPID 4
+#define MOVE_ABS_LINE 5
+#define MOVE_INC_LINE 6
+#define MOVE_ABS_CCW 7
+#define MOVE_INC_CCW 8
+#define MOVE_ABS_CW 9
+#define MOVE_INC_CW 10
+#define TOOL_CHANGE 19
+#define CYCLE_ABS_FST 28
+#define CYCLE_INC_FST 29
+#define CYCLE_ABS 26
+#define CYCLE_INC 27
+#define MOVE_ABS_LINE_4 32
+#define MOVE_INC_LINE_4 33
+#define MOVE_ABS_CCW_4 34
+#define MOVE_INC_CCW_4 35
+#define MOVE_ABS_CW_4 36
+#define MOVE_INC_CW_4 37
+
+#define OFFSET_OFF_ABS 13
+#define OFFSET_OFF_INC 14
+
+
+#define DIR_LEFT 1
+#define DIR_RIGHT 2
+
+#define POST_MODE_WIRE 1
+#define POST_MODE_PCB 4
+#define POST_MODE_MISING 5
+#define POST_MODE_WATERJET 6
+#define POST_MODE_DRILL 7
+#define POST_MODE_ROUTDRILL 8
+#define POST_MODE_MILL 9
+
+#define MODE_WIRE_CHARMILL 1
+#define MODE_WIRE_AGIE 2
+#define MODE_WIRE_ROUTER 4
+
+#define POST_HEAD 0
+#define POST_TAIL 1
+#define POST_SET 2
+#define POST_DIAOFF 13
+#define POST_MAX_LIB_NO 11
+
+#define AXIS_2  2
+
+
+class CWirePostListSetup;
+
+class EMTIO_EXPORT CPostProcess : CObject
+{ 
+public:
+	CPostProcess(int mode);
+	~CPostProcess();
+
+private:
+	CString m_strNULL;
+	CString m_postfile;
+//	CString m_strInit[NOPRECMT+1];
+	int m_noPcbTool;
+	int m_nMachType;
+	bool m_b4Axis;
+
+protected:
+	CDPoint m_ptOld, m_pt4Old;
+	CCl_Ele * m_pClCur, * m_pClOld;
+  CCl_Group * m_pGrpCur;
+	FILE * m_file;
+	CString strWrite;
+	int m_nCutGrpNo,m_nCutCLNo;
+	unsigned int m_numberSqc;
+	int m_GCodeOld;
+	CWirePostListSetup * postdlg;
+	double m_dDistWork,m_dDistUpper,m_dDistLower;
+  int m_noSqc;
+	BOOL m_bLockFound,m_bRvsCut,m_bRestCut;;
+	int m_nAgieSplit;  // 아지포맷에서 Append에 :문자를 삽입한다.
+
+
+protected:
+	int GetPcbDrillToolNo(){return m_noPcbTool;}
+ 
+
+
+protected:
+	void SequanceInitial();
+	BOOL ResetPostFile(CString strf = _T(""));
+	void ConvertPost(int nNo, CDPoint pt, int GCodeCur, BOOL bIsModal, CCl_Ele * pClEle,BOOL bColess = FALSE);
+	void WriteCL2NC(short int axis, CCl_Ele * pEle, int mode = 0);
+	void WriteFile(CString cmtOrg, CString num2str, BOOL bApp = FALSE,BOOL bSpace = TRUE,BOOL bRapid = FALSE);
+	void WireApproachCut(short int nNo);
+	void	WireRetractCut(); // 공구 보정 취소 루틴
+	void WriteZigZagApproach();
+	void WriteZigZagRetract();
+	void ConvertGeo2CL();
+	void AllGeo2CL();
+	void StopGeo2CL();
+	void GetPause(CCl_Ele * pCl, double lngPause,CDPoint ptxyold, CDPoint ptuvold,BOOL bmode = TRUE);
+	void ZigzagRestCut();
+	void AutoRestCut();
+	void LineArcSplit31(int nMode, CDPoint ptOld, CDPoint pt4Old, CCl_Ele * pEle, double dTol);
+	void LineArcSplit13(int nMode, CDPoint ptOld, CDPoint pt4Old, CCl_Ele * pEle, double dTol);
+	void LineArcSplit33(int nMode, CDPoint ptOld, CDPoint pt4Old, CCl_Ele * pEle, double dTol);
+	void WriteCharMill();  //샤밀 포스트 프로세서
+	void WriteAgie();  //아지 포스트 프로세서
+	void WriteMising();  //아지 포스트 프로세서
+	CString ConvertAgieFormat(CString strPre, CString strformat,double coordi);
+	void WriteCommon(int machtype = 0);
+	void CorelessCut();
+
+	void WaterRetractCut();
+	void WaterFirst();
+	void WaterMiddle();
+	void FeedStepDecrease(int n);
+	void FeedStepIncrease(int n);
+
+  void WriteDrill_PCB();
+  void WriteDrill();
+	void WriteWaterJet();
+	BOOL SetMachine();
+	void PostExec();
+	void TubeG186();
+	void TubePartition();
+	void WriteDrill_ROUTDRILL();
+};
+
+
+#endif __POSTPROCESSOR__

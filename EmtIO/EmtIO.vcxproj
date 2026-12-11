@@ -1,0 +1,381 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{98863096-3C6A-48E0-98E3-4293C8E063F3}</ProjectGuid>
+    <RootNamespace>EmtIO</RootNamespace>
+    <Keyword>MFCDLLProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <TargetName>$(ProjectName)d</TargetName>
+    <LibraryPath>..\debug;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <LibraryPath>..\release;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;_AFXEXT;_USREXT;_WIRE_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <DisableSpecificWarnings>4005</DisableSpecificWarnings>
+      <AdditionalIncludeDirectories>../Interface/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ModuleDefinitionFile>.\EmtIO.def</ModuleDefinitionFile>
+      <EntryPointSymbol>
+      </EntryPointSymbol>
+      <AdditionalDependencies>%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_AFXEXT;_USREXT;_WIRE_;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <AdditionalIncludeDirectories>../Interface/include</AdditionalIncludeDirectories>
+    <DebugInformationFormat></DebugInformationFormat></ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ModuleDefinitionFile>.\EmtIO.def</ModuleDefinitionFile>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="bitmap1.bmp" />
+    <None Include="cornerCtrl.bmp" />
+    <None Include="EmtIO.def" />
+    <None Include="GearSpecs.rc2" />
+    <None Include="ReadMe.txt" />
+    <None Include="res\basecolor.bmp" />
+    <None Include="res\bitmap1.bmp" />
+    <None Include="res\bitmap2.bmp" />
+    <None Include="res\bitmap5.bmp" />
+    <None Include="res\bmp00001.bmp" />
+    <None Include="res\bmp00002.bmp" />
+    <None Include="res\cornerCtrl.bmp" />
+    <None Include="res\EmtIO.rc2" />
+    <None Include="res\kmt.bmp" />
+    <None Include="res\kmt1.bmp" />
+    <None Include="res\kmt2.bmp" />
+    <None Include="res\kmt3.bmp" />
+    <None Include="res\kmt4.bmp" />
+    <None Include="res\kmt5.bmp" />
+    <None Include="res\kmt_share.bmp" />
+    <None Include="res\onoff.bmp" />
+    <None Include="res\wire_app.bmp" />
+    <None Include="res\wire_rct.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\GridCtrl_src\GridCell.cpp" />
+    <ClCompile Include="..\GridCtrl_src\GridCellBase.cpp" />
+    <ClCompile Include="..\GridCtrl_src\GridCtrl.cpp" />
+    <ClCompile Include="..\GridCtrl_src\GridDropTarget.cpp" />
+    <ClCompile Include="..\GridCtrl_src\InPlaceEdit.cpp" />
+    <ClCompile Include="..\GridCtrl_src\TitleTip.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CAnimatingButton.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CCustomButton.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CCustomIconButton.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CCustomTextButton.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CRadioGroup.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CRadioHelpers.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CRoundButton.cpp" />
+    <ClCompile Include="..\MyDraw\PolyLineOffsetDebug.cpp" />
+    <ClCompile Include="..\NewCellTypes\CheckComboBox.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellCheck.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellCheckCombo.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellCombo.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellDateTime.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellNumeric.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridURLCell.cpp" />
+    <ClCompile Include="BlockDlg.cpp" />
+    <ClCompile Include="BlockDraw.cpp" />
+    <ClCompile Include="BlockInsertDlg.cpp" />
+    <ClCompile Include="Calculator.cpp" />
+    <ClCompile Include="ChangeCircle_Property.cpp" />
+    <ClCompile Include="ChangeColor.cpp" />
+    <ClCompile Include="ChangeDrawPropertyDlg.cpp" />
+    <ClCompile Include="ChangeLayer.cpp" />
+    <ClCompile Include="ChangeLayerDlg.cpp" />
+    <ClCompile Include="ChangeLineTypeDlg.cpp" />
+    <ClCompile Include="ChangeProperty_Entity.cpp" />
+    <ClCompile Include="COLORBTN.CPP" />
+    <ClCompile Include="ColorChange.cpp" />
+    <ClCompile Include="ColorChooser.cpp" />
+    <ClCompile Include="ComboBlockName.cpp" />
+    <ClCompile Include="CreateArc.cpp" />
+    <ClCompile Include="CreateArc_Point_Rad_Tan.cpp" />
+    <ClCompile Include="CreateBlock.cpp" />
+    <ClCompile Include="CreateChamfer.cpp" />
+    <ClCompile Include="CreateCircle.cpp" />
+    <ClCompile Include="CreateCircle_Tagent.cpp" />
+    <ClCompile Include="CreateDim.cpp" />
+    <ClCompile Include="CreateDimAngle.cpp" />
+    <ClCompile Include="CreateDraw.cpp" />
+    <ClCompile Include="CreateEditArray.cpp" />
+    <ClCompile Include="CreateEdit_Clip.cpp" />
+    <ClCompile Include="CreateEdit_Copy.cpp" />
+    <ClCompile Include="CreateEdit_Mirror.cpp" />
+    <ClCompile Include="CreateEdit_Scale.cpp" />
+    <ClCompile Include="CreateFillett.cpp" />
+    <ClCompile Include="CreateLoopArc.cpp" />
+    <ClCompile Include="CreateOffset_byPoint.cpp" />
+    <ClCompile Include="FilletApply.cpp" />
+    <ClCompile Include="CreateGear.cpp" />
+    <ClCompile Include="CreateLine.cpp" />
+    <ClCompile Include="CreateLine_Tan2Tan.cpp" />
+    <ClCompile Include="CreateOffset.cpp" />
+    <ClCompile Include="CreatePerpendicular.cpp" />
+    <ClCompile Include="CreatePolygon.cpp" />
+    <ClCompile Include="CreateRectangle.cpp" />
+    <ClCompile Include="CreateSelect.cpp" />
+    <ClCompile Include="CreateSpline.cpp" />
+    <ClCompile Include="CreateText.cpp" />
+    <ClCompile Include="CreateTrim.cpp" />
+    <ClCompile Include="CreateTrimMulty.cpp" />
+    <ClCompile Include="CustomView.cpp" />
+    <ClCompile Include="DefaultColourPicker.cpp" />
+    <ClCompile Include="DeleteElement.cpp" />
+    <ClCompile Include="DIB.CPP" />
+    <ClCompile Include="DIBPAL.CPP" />
+    <ClCompile Include="DimSet.cpp" />
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="DNCComm.cpp" />
+    <ClCompile Include="EditDivide.cpp" />
+    <ClCompile Include="Edit_Explode.cpp" />
+    <ClCompile Include="ElementInfo.cpp" />
+    <ClCompile Include="EmtIO.cpp" />
+    <ClCompile Include="ExChangeProperty.cpp" />
+    <ClCompile Include="FileTreeCtrl.cpp" />
+    <ClCompile Include="GearDlg.cpp" />
+    <ClCompile Include="GearDrawer.cpp" />
+    <ClCompile Include="GearSpecsDlg.cpp" />
+    <ClCompile Include="GenericPicker.cpp" />
+    <ClCompile Include="GlobalSet.cpp" />
+    <ClCompile Include="ImageSelBar.cpp" />
+    <ClCompile Include="IniProDuct.cpp" />
+    <ClCompile Include="InputTextDlg.cpp" />
+    <ClCompile Include="InvGearBuilder.cpp" />
+    <ClCompile Include="jxglTracker.cpp" />
+    <ClCompile Include="KMDGeneralDlg.cpp" />
+    <ClCompile Include="KMDSpecial_1.cpp" />
+    <ClCompile Include="KMDSpecial_2.cpp" />
+    <ClCompile Include="KMT_Dlg.cpp" />
+    <ClCompile Include="MachineArray.cpp" />
+    <ClCompile Include="MagneticCopy.cpp" />
+    <ClCompile Include="MagneticThread.cpp" />
+    <ClCompile Include="Matrix44.cpp" />
+    <ClCompile Include="NC2DXF.cpp" />
+    <ClCompile Include="PaletteWnd.cpp" />
+    <ClCompile Include="PLineBySection.cpp" />
+    <ClCompile Include="SerialDlg.cpp" />
+    <ClCompile Include="SerialPort.cpp" />
+    <ClCompile Include="serialport_wrapper.cpp" />
+    <ClCompile Include="settingsdlg.cpp" />
+    <ClCompile Include="ShellTree.cpp" />
+    <ClCompile Include="SnapCursor.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="TextProgressCtrl.cpp" />
+    <ClCompile Include="TrackerLine.cpp" />
+    <ClCompile Include="uni2ansi.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\GridCtrl_src\GridCell.h" />
+    <ClInclude Include="..\GridCtrl_src\GridCellBase.h" />
+    <ClInclude Include="..\GridCtrl_src\GridCtrl.h" />
+    <ClInclude Include="..\GridCtrl_src\GridDropTarget.h" />
+    <ClInclude Include="..\GridCtrl_src\InPlaceEdit.h" />
+    <ClInclude Include="..\GridCtrl_src\TitleTip.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CAnimatingButton.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CAnimationTimer.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CCustomButton.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CCustomIconButton.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CCustomTextButton.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CRadioGroup.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CRadioHelpers.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CRoundButton.h" />
+    <ClInclude Include="..\NewCellTypes\CheckComboBox.h" />
+    <ClInclude Include="..\NewCellTypes\GridCellCheck.h" />
+    <ClInclude Include="..\NewCellTypes\GridCellCheckCombo.h" />
+    <ClInclude Include="..\NewCellTypes\GridCellDateTime.h" />
+    <ClInclude Include="..\NewCellTypes\GridCellNumeric.h" />
+    <ClInclude Include="..\NewCellTypes\GridURLCell.h" />
+    <ClInclude Include="BlockDlg.h" />
+    <ClInclude Include="BlockDraw.h" />
+    <ClInclude Include="BlockInsertDlg.h" />
+    <ClInclude Include="C:\freetype\ftgl-2.1.3\src\FTGL\ftgl.h" />
+    <ClInclude Include="Calculator.h" />
+    <ClInclude Include="ChangeCircle_Property.h" />
+    <ClInclude Include="ChangeColor.h" />
+    <ClInclude Include="ChangeDrawPropertyDlg.h" />
+    <ClInclude Include="ChangeLayer.h" />
+    <ClInclude Include="ChangeLayerDlg.h" />
+    <ClInclude Include="ChangeLineTypeDlg.h" />
+    <ClInclude Include="ChangeProperty_Entity.h" />
+    <ClInclude Include="COLORBTN.H" />
+    <ClInclude Include="ColorChange.h" />
+    <ClInclude Include="ColorChooser.h" />
+    <ClInclude Include="ComboBlockName.h" />
+    <ClInclude Include="CreateArc.h" />
+    <ClInclude Include="CreateArc_Point_Rad_Tan.h" />
+    <ClInclude Include="CreateBlock.h" />
+    <ClInclude Include="CreateChamfer.h" />
+    <ClInclude Include="CreateCircle.h" />
+    <ClInclude Include="CreateCircle_Tagent.h" />
+    <ClInclude Include="CreateDim.h" />
+    <ClInclude Include="CreateDimAngle.h" />
+    <ClInclude Include="CreateDraw.h" />
+    <ClInclude Include="CreateEditArray.h" />
+    <ClInclude Include="CreateEdit_Clip.h" />
+    <ClInclude Include="CreateEdit_Copy.h" />
+    <ClInclude Include="CreateEdit_Mirror.h" />
+    <ClInclude Include="CreateEdit_Scale.h" />
+    <ClInclude Include="CreateFillet.h" />
+    <ClInclude Include="CreateLoopArc.h" />
+    <ClInclude Include="CreateOffset_byPoint.h" />
+    <ClInclude Include="FilletApply.h" />
+    <ClInclude Include="CreateGear.h" />
+    <ClInclude Include="CreateLine.h" />
+    <ClInclude Include="CreateLine_Tan2Tan.h" />
+    <ClInclude Include="CreateOffset.h" />
+    <ClInclude Include="CreatePerpendicular.h" />
+    <ClInclude Include="CreatePolygon.h" />
+    <ClInclude Include="CreateRectangle.h" />
+    <ClInclude Include="CreateSelect.h" />
+    <ClInclude Include="CreateSpline.h" />
+    <ClInclude Include="CreateText.h" />
+    <ClInclude Include="CreateTrim.h" />
+    <ClInclude Include="CreateTrimMulty.h" />
+    <ClInclude Include="CustomView.h" />
+    <ClInclude Include="DefaultColourPicker.h" />
+    <ClInclude Include="DeleteElement.h" />
+    <ClInclude Include="DIB.H" />
+    <ClInclude Include="DIBPAL.H" />
+    <ClInclude Include="DimSet.h" />
+    <ClInclude Include="DNCComm.h" />
+    <ClInclude Include="EditDivide.h" />
+    <ClInclude Include="Edit_Explode.h" />
+    <ClInclude Include="ElementInfo.h" />
+    <ClInclude Include="ExChangeProperty.h" />
+    <ClInclude Include="FileTreeCtrl.h" />
+    <ClInclude Include="GearDlg.h" />
+    <ClInclude Include="GearDrawer.h" />
+    <ClInclude Include="GearSpecsDlg.h" />
+    <ClInclude Include="GenericPicker.h" />
+    <ClInclude Include="Global.h" />
+    <ClInclude Include="GlobalSet.h" />
+    <ClInclude Include="GlueDlg.h" />
+    <ClInclude Include="ImageSelBar.h" />
+    <ClInclude Include="IniProDuct.h" />
+    <ClInclude Include="InputTextDlg.h" />
+    <ClInclude Include="InvGearBuilder.h" />
+    <ClInclude Include="jxglTracker.h" />
+    <ClInclude Include="KMDGeneralDlg.h" />
+    <ClInclude Include="KMDSpecial_1.h" />
+    <ClInclude Include="KMDSpecial_2.h" />
+    <ClInclude Include="KMT_Dlg.h" />
+    <ClInclude Include="LangApply.h" />
+    <ClInclude Include="MachineArray.h" />
+    <ClInclude Include="MagneticCopy.h" />
+    <ClInclude Include="MagneticThread.h" />
+    <ClInclude Include="Matrix44.h" />
+    <ClInclude Include="memorydc.h" />
+    <ClInclude Include="NC2DXF.h" />
+    <ClInclude Include="PaletteWnd.h" />
+    <ClInclude Include="PLineBySection.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="SerialDlg.h" />
+    <ClInclude Include="SerialPort.h" />
+    <ClInclude Include="serialport_wrapper.h" />
+    <ClInclude Include="SetEMTInit.h" />
+    <ClInclude Include="settingsdlg.h" />
+    <ClInclude Include="ShellTree.h" />
+    <ClInclude Include="SnapCursor.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="TextProgressCtrl.h" />
+    <ClInclude Include="TrackerLine.h" />
+    <ClInclude Include="uni2ansi.h" />
+    <ClInclude Include="versioninfo.h" />
+    <ClInclude Include="wiredef.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="EmtIO.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="EmtIO.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

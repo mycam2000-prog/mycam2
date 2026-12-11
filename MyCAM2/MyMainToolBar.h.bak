@@ -1,0 +1,105 @@
+#pragma once
+
+// MyMainToolBar.h
+//
+// A compact "main" drawing toolbar that inherits from CMyToolBar.
+// It shows only three anchor buttons - Line, Circle and Text.
+// The Line and Circle buttons are AutoCAD-style flyout buttons: clicking the
+// drop-down arrow pops up a sub-toolbar that contains all commands of that
+// group, while a plain click runs the default command of the group.
+// The Text button has no flyout.
+//
+// Each flyout uses its own dedicated (packed) toolbar resource with a UNIQUE
+// resource id (IDR_DRAW_LINE_SUB / IDR_DRAW_CIR_SUB).  A unique id is required
+// so MFC can reconnect a drop-down button to the right flyout when it restores
+// persisted toolbar state, and a packed bitmap makes the collapsed image line
+// up with the default command without any manual image fix-ups.
+
+#include "MyToolBar.h"
+#include <afxdropdowntoolbar.h>
+
+
+// CMyFlyoutButton
+//
+// A drop-down (flyout) toolbar button with a restore-safe Serialize.
+// The stock CMFCDropDownToolbarButton::Serialize calls SetDefaultCommand()
+// unconditionally while loading persisted state; if the flyout toolbar cannot
+// be resolved or does not (yet) contain the command, it asserts
+// (afxdropdowntoolbar.cpp line 614).  This override guards that call.
+class CMyFlyoutButton : public CMFCDropDownToolbarButton
+{
+	DECLARE_SERIAL(CMyFlyoutButton)
+
+public:
+	CMyFlyoutButton() {}
+	CMyFlyoutButton(LPCTSTR lpszName, CMFCDropDownToolBar* pToolBar)
+		: CMFCDropDownToolbarButton(lpszName, pToolBar) {}
+
+	virtual void Serialize(CArchive& ar);
+};
+
+
+// CMyMainToolBar
+
+class CMyMainToolBar : public CMyToolBar
+{
+	DECLARE_DYNAMIC(CMyMainToolBar)
+
+public:
+	CMyMainToolBar();
+	virtual ~CMyMainToolBar();
+
+	// Build the Line/Circle flyouts and reduce the main toolbar to the three
+	// anchor buttons.  Call this after the toolbar has been created and
+	// IDR_DRAW_256 has been loaded into it.  pParentFrame owns the flyout
+	// sub-toolbars.
+	void InitDrawFlyouts(CWnd* pParentFrame, UINT uiLineBarId[10]);
+
+	// Wire "main" toolbar: two flyouts (IDR_WIRE_SUB = insert, IDR_WIRE_MOD_SUB
+	// = modify).  Call after the toolbar was created and IDR_WIRE_MAIN loaded.
+	void InitWireFlyouts(CWnd* pParentFrame,  UINT uiBarId[10],  UINT uiToolbarId[10]);
+	void InitEditFlyouts(CWnd* pParentFrame, UINT uiLineBarId[10]);
+
+	// Re-apply the flyout buttons after MFC has reset the toolbar to its
+	// resource default (Customize -> "Reset All").  The flyout sub-toolbars are
+	// NOT recreated - only the anchor buttons are turned back into drop-downs.
+	void ReapplyFlyouts();
+
+protected:
+	// Two generic flyout sub-toolbars (reused for whichever main toolbar this
+	// instance represents - draw: line/circle, wire: insert/modify).
+	CMFCDropDownToolBar m_wndPointFlyout;
+	CMFCDropDownToolBar m_wndLineFlyout;
+	CMFCDropDownToolBar m_wndCircleFlyout;
+	CMFCDropDownToolBar m_wndArcFlyout;
+	CMFCDropDownToolBar m_wndPolygonFlyout;
+	CMFCDropDownToolBar m_wndDimensionFlyout;
+
+	CMFCDropDownToolBar m_wndFilletFlyout;
+	CMFCDropDownToolBar m_wndTrimFlyout;
+	CMFCDropDownToolBar m_wndExtendFlyout;
+	CMFCDropDownToolBar m_wndCopyFlyout;
+
+	CMFCDropDownToolBar m_wnd_Wire_make_Flyout;
+	CMFCDropDownToolBar m_wnd_Wire_Ins_Flyout;
+	CMFCDropDownToolBar m_wnd_Wire_Modi_Flyout;
+
+	// Flyout configuration captured by InitDrawFlyouts/InitWireFlyouts and
+	// replayed by ReapplyFlyouts().
+	UINT                 m_keepCmds[10];      // commands to keep after a reset
+	int                  m_nKeep;
+	UINT                 m_anchorCmds[8];    // commands turned into drop-downs
+	CMFCDropDownToolBar* m_anchorFlyouts[8];
+	int                  m_nAnchors;
+
+	// Create pFlyout (as a locked drop-down toolbar) and load its dedicated
+	// packed toolbar resource uiToolbarResID.
+	static void BuildFlyout(CMFCDropDownToolBar* pFlyout, CWnd* pParentFrame,
+		UINT uiBarId, UINT uiToolbarResID);
+
+	// Replace the button that currently carries command uiCmd on this toolbar
+	// with a drop-down button that opens pFlyout.
+	void MakeFlyoutButton(UINT uiCmd, CMFCDropDownToolBar* pFlyout);
+
+	DECLARE_MESSAGE_MAP()
+};

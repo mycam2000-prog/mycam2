@@ -1,0 +1,321 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{21F8C2A9-E3CD-4940-8566-BE25A1715FD7}</ProjectGuid>
+    <RootNamespace>MyCL</RootNamespace>
+    <Keyword>MFCDLLProj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <TargetName>$(ProjectName)d</TargetName>
+    <LibraryPath>..\debug;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <LibraryPath>..\release;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;_AFXEXT;_USREXT;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>../Interface/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4005</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ModuleDefinitionFile>.\MyCL.def</ModuleDefinitionFile>
+      <AdditionalDependencies>%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_AFXEXT;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>../Interface/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    <DebugInformationFormat></DebugInformationFormat></ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ModuleDefinitionFile>.\MyCL.def</ModuleDefinitionFile>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="bitmap1.bmp" />
+    <None Include="MyCL.def" />
+    <None Include="ReadMe.txt" />
+    <None Include="res\bitmap5.bmp" />
+    <None Include="res\bmp00001.bmp" />
+    <None Include="res\bmp00002.bmp" />
+    <None Include="res\cornerCtrl.bmp" />
+    <None Include="res\MyCL.rc2" />
+    <None Include="res\wire_app.bmp" />
+    <None Include="res\wire_rct.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\GridCtrl_src\GridCell.cpp" />
+    <ClCompile Include="..\GridCtrl_src\GridCellBase.cpp" />
+    <ClCompile Include="..\GridCtrl_src\GridCtrl.cpp" />
+    <ClCompile Include="..\GridCtrl_src\GridDropTarget.cpp" />
+    <ClCompile Include="..\GridCtrl_src\InPlaceEdit.cpp" />
+    <ClCompile Include="..\GridCtrl_src\TitleTip.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CAnimatingButton.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CCustomButton.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CCustomIconButton.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CCustomTextButton.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CRadioGroup.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CRadioHelpers.cpp" />
+    <ClCompile Include="..\Interface\CustomRadio\CRoundButton.cpp" />
+    <ClCompile Include="..\NewCellTypes\CheckComboBox.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellCheck.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellCheckCombo.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellCombo.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellDateTime.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridCellNumeric.cpp" />
+    <ClCompile Include="..\NewCellTypes\GridURLCell.cpp" />
+    <ClCompile Include="4AXISDLG.CPP" />
+    <ClCompile Include="autocutdlg.cpp" />
+    <ClCompile Include="LangManager.cpp" />
+    <ClCompile Include="Calculator.cpp" />
+    <ClCompile Include="ChangePropertyRapid.cpp" />
+    <ClCompile Include="ClAddPunchLead.cpp" />
+    <ClCompile Include="CLGroupBase.cpp" />
+    <ClCompile Include="ClInsert_Delete.cpp" />
+    <ClCompile Include="ClModifyProperty.cpp" />
+    <ClCompile Include="ClTraceInformation.cpp" />
+    <ClCompile Include="Cl_Copy.cpp" />
+    <ClCompile Include="Cl_InsertRapidPoint.cpp" />
+    <ClCompile Include="COLORBTN.CPP" />
+    <ClCompile Include="ConditionDlg.cpp" />
+    <ClCompile Include="CornerInsertDlg.cpp" />
+    <ClCompile Include="CreateCLGroup_Wire.cpp" />
+    <ClCompile Include="CreateSelect.cpp" />
+    <ClCompile Include="CreateToolMultyCopy.cpp" />
+    <ClCompile Include="CreateWire.cpp" />
+    <ClCompile Include="CreateWireAuto.cpp" />
+    <ClCompile Include="CreateWireClose.cpp" />
+    <ClCompile Include="CreateWireOpenCut.cpp" />
+    <ClCompile Include="CreateWireTrace.cpp" />
+    <ClCompile Include="CutPropertyChange.cpp" />
+    <ClCompile Include="DefaultColourPickerWire.cpp" />
+    <ClCompile Include="DIB.CPP" />
+    <ClCompile Include="DIB2.CPP" />
+    <ClCompile Include="DIBPAL.CPP" />
+    <ClCompile Include="DIBStatic.cpp" />
+    <ClCompile Include="dllmain.cpp">
+      <CompileAsManaged Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</CompileAsManaged>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+      </PrecompiledHeader>
+      <CompileAsManaged Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</CompileAsManaged>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+      </PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="EditableListBox.cpp" />
+    <ClCompile Include="EditHelper.cpp" />
+    <ClCompile Include="EjectPinDlg.cpp" />
+    <ClCompile Include="GenericPickerWire.cpp" />
+    <ClCompile Include="ImageSelBar.cpp" />
+    <ClCompile Include="InforsumGrid.cpp" />
+    <ClCompile Include="InforWireSummaryDlg.cpp" />
+    <ClCompile Include="InsertCommand.cpp" />
+    <ClCompile Include="MjbFile.cpp" />
+    <ClCompile Include="MjbFile_Usage.cpp" />
+    <ClCompile Include="MyCL.cpp" />
+    <ClCompile Include="PlotCutStartPoints.cpp" />
+    <ClCompile Include="Point_Circle2DXF.cpp" />
+    <ClCompile Include="PostHeaderDlg.cpp" />
+    <ClCompile Include="PostProcessor.cpp" />
+    <ClCompile Include="PropertyRapidDlg.cpp" />
+    <ClCompile Include="PunchInsDlg.cpp" />
+    <ClCompile Include="Rapid2Line.cpp" />
+    <ClCompile Include="Rapid2LineDlg.cpp" />
+    <ClCompile Include="SetLinkOriginPoint.cpp" />
+    <ClCompile Include="Simulator.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="tinyxml2.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="ToolModify.cpp" />
+    <ClCompile Include="TraceInsert_Part.cpp" />
+    <ClCompile Include="WireChangeBreak.cpp" />
+    <ClCompile Include="WireChildDlg.cpp" />
+    <ClCompile Include="WireColorCnd.cpp" />
+    <ClCompile Include="WireColorGridCtrl.cpp" />
+    <ClCompile Include="WireGridCtrl.cpp" />
+    <ClCompile Include="WireInforSummary.cpp" />
+    <ClCompile Include="wirepostdlg.cpp" />
+    <ClCompile Include="WirePostListSetup.cpp" />
+    <ClCompile Include="WirePostMCodePage.cpp" />
+    <ClCompile Include="WirePostPage1.cpp" />
+    <ClCompile Include="WirepostParamPage.cpp" />
+    <ClCompile Include="WireSetDlg.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\GridCtrl_src\GridCell.h" />
+    <ClInclude Include="..\GridCtrl_src\GridCellBase.h" />
+    <ClInclude Include="..\GridCtrl_src\GridCtrl.h" />
+    <ClInclude Include="..\GridCtrl_src\GridDropTarget.h" />
+    <ClInclude Include="..\GridCtrl_src\InPlaceEdit.h" />
+    <ClInclude Include="..\GridCtrl_src\TitleTip.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CAnimatingButton.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CAnimationTimer.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CCustomButton.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CCustomIconButton.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CCustomTextButton.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CRadioGroup.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CRadioHelpers.h" />
+    <ClInclude Include="..\Interface\CustomRadio\CRoundButton.h" />
+    <ClInclude Include="..\NewCellTypes\CheckComboBox.h" />
+    <ClInclude Include="..\NewCellTypes\GridCellCheck.h" />
+    <ClInclude Include="..\NewCellTypes\GridCellCheckCombo.h" />
+    <ClInclude Include="..\NewCellTypes\GridCellDateTime.h" />
+    <ClInclude Include="..\NewCellTypes\GridCellNumeric.h" />
+    <ClInclude Include="..\NewCellTypes\GridURLCell.h" />
+    <ClInclude Include="4AXISDLG.H" />
+    <ClInclude Include="autocutdlg.h" />
+    <ClInclude Include="LangManager.h" />
+    <ClInclude Include="Calculator.h" />
+    <ClInclude Include="ChangePropertyRapid.h" />
+    <ClInclude Include="ClAddPunchLead.h" />
+    <ClInclude Include="CLGroupBase.h" />
+    <ClInclude Include="ClInsert_Delete.h" />
+    <ClInclude Include="ClModifyProperty.h" />
+    <ClInclude Include="ClTraceInformation.h" />
+    <ClInclude Include="Cl_Copy.h" />
+    <ClInclude Include="Cl_InsertRapidPoint.h" />
+    <ClInclude Include="COLORBTN.H" />
+    <ClInclude Include="ConditionDlg.h" />
+    <ClInclude Include="CornerInsertDlg.h" />
+    <ClInclude Include="CreateCLGroup_Wire.h" />
+    <ClInclude Include="CreateSelect.h" />
+    <ClInclude Include="CreateToolMultyCopy.h" />
+    <ClInclude Include="CreateWire.h" />
+    <ClInclude Include="CreateWireAuto.h" />
+    <ClInclude Include="CreateWireClose.h" />
+    <ClInclude Include="CreateWireOpenCut.h" />
+    <ClInclude Include="CreateWireTrace.h" />
+    <ClInclude Include="CutPropertyChange.h" />
+    <ClInclude Include="DefaultColourPickerWire.h" />
+    <ClInclude Include="DIB.H" />
+    <ClInclude Include="DIB2.H" />
+    <ClInclude Include="DIBPAL.H" />
+    <ClInclude Include="DIBStatic.h" />
+    <ClInclude Include="EditableListBox.h" />
+    <ClInclude Include="EditHelper.h" />
+    <ClInclude Include="EjectPinDlg.h" />
+    <ClInclude Include="GenericPickerWire.h" />
+    <ClInclude Include="Global_wire.h" />
+    <ClInclude Include="ImageSelBar.h" />
+    <ClInclude Include="InforsumGrid.h" />
+    <ClInclude Include="InforWireSummaryDlg.h" />
+    <ClInclude Include="InsertCommand.h" />
+    <ClInclude Include="MemDC.h" />
+    <ClInclude Include="MjbFile.h" />
+    <ClInclude Include="PlotCutStartPoints.h" />
+    <ClInclude Include="Point_Circle2DXF.h" />
+    <ClInclude Include="PostHeaderDlg.h" />
+    <ClInclude Include="PostProcessor.h" />
+    <ClInclude Include="PropertyRapidDlg.h" />
+    <ClInclude Include="PunchInsDlg.h" />
+    <ClInclude Include="Rapid2Line.h" />
+    <ClInclude Include="Rapid2LineDlg.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="SetLinkOriginPoint.h" />
+    <ClInclude Include="Simulator.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="tinyxml2.h" />
+    <ClInclude Include="ToolModify.h" />
+    <ClInclude Include="TraceInsert_Part.h" />
+    <ClInclude Include="WireChangeBreak.h" />
+    <ClInclude Include="WireChildDlg.h" />
+    <ClInclude Include="WireColorCnd.h" />
+    <ClInclude Include="WireColorGridCtrl.h" />
+    <ClInclude Include="wiredef.h" />
+    <ClInclude Include="WireGridCtrl.h" />
+    <ClInclude Include="WireInforSummary.h" />
+    <ClInclude Include="wirepostdlg.h" />
+    <ClInclude Include="WirePostListSetup.h" />
+    <ClInclude Include="WirePostMCodePage.h" />
+    <ClInclude Include="WirePostPage1.h" />
+    <ClInclude Include="WirepostParamPage.h" />
+    <ClInclude Include="WireSetDlg.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="MyCL.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="MyCL.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

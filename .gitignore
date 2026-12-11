@@ -1,0 +1,29 @@
+# VS2010 build outputs
+Debug/
+Release/
+x64/
+
+# Visual Studio internals
+.vs/
+*.suo
+*.opensdf
+*.sdf
+ipch/
+*.ncb
+*.aps
+*.user
+
+# Precompiled headers
+*.pch
+*.idb
+*.pdb
+
+# Log / temp files
+*.log
+*.tmp
+
+# Archives (소스 외 파일)
+*.zip
+
+# 대용량 재배포 파일
+setup/redist/

@@ -1,0 +1,2183 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+#include "verrsrc.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어(대한민국) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "#include ""verrsrc.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#include ""res\\mycam2.rc2""  // Microsoft Visual C++ 이외의 다른 도구에서 편집한 리소스입니다.\r\n"
+    "#include ""l.KOR\\afxres.rc""      // 표준 구성 요소\r\n"
+    "#include ""l.KOR\\afxprint.rc""    // 인쇄 미리 보기 리소스\r\n"
+    "#if !defined(_AFXDLL)\r\n"
+    "#include ""l.KOR\\afxribbon.rc""        // MFC 리본 및 컨트롤 막대 리소스\r\n"
+    "#endif\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\MyCAM2.ico"
+IDI_FILE_VIEW           ICON                    "res\\file_view.ico"
+IDI_FILE_VIEW_HC        ICON                    "res\\file_view_hc.ico"
+IDI_CLASS_VIEW          ICON                    "res\\class_view.ico"
+IDI_CLASS_VIEW_HC       ICON                    "res\\class_view_hc.ico"
+IDI_RED                 ICON                    "res\\icon1.ico"
+IDI_MONITOR             ICON                    "res\\monitor.ico"
+IDI_GREEN               ICON                    "res\\green.ico"
+IDI_SKY                 ICON                    "res\\sky.ico"
+IDI_BLUE                ICON                    "res\\blue.ico"
+IDI_PINK                ICON                    "res\\pink.ico"
+IDI_BLACK               ICON                    "res\\black.ico"
+IDI_GRAY                ICON                    "res\\gray.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_MAINFRAME           BITMAP                  "res\\Toolbar.bmp"
+IDR_MAINFRAME_256       BITMAP                  "res\\Toolbar256.bmp"
+IDR_SORT                BITMAP                  "res\\sort.bmp"
+IDB_SORT_24             BITMAP                  "res\\sort_hc.bmp"
+IDB_FILE_VIEW           BITMAP                  "res\\fileview.bmp"
+IDB_FILE_VIEW_24        BITMAP                  "res\\fileview_hc.bmp"
+IDB_CLASS_VIEW          BITMAP                  "res\\classview.bmp"
+IDB_CLASS_VIEW_24       BITMAP                  "res\\classview_hc.bmp"
+IDR_EXPLORER            BITMAP                  "res\\explorer.bmp"
+IDB_EXPLORER_24         BITMAP                  "res\\explorer_hc.bmp"
+IDR_MENU_IMAGES         BITMAP                  "res\\menuimages.bmp"
+IDB_MENU_IMAGES_24      BITMAP                  "res\\menuimages_hc.bmp"
+IDR_LAYERLINETYPE       BITMAP                  "res\\layerlinetype.bmp"
+IDB_LINETYPE            BITMAP                  "res\\linetype_hc.bmp"
+IDB_LINEWIDTH           BITMAP                  "res\\linewidth.bmp"
+IDB_LINECOLOR           BITMAP                  "res\\linecolor.bmp"
+IDR_DRAW_256            BITMAP                  "res\\tooldraw.bmp"
+IDR_DRAW_LINE_SUB       BITMAP                  "res\\draw_line_sub.bmp"
+IDR_DRAW_CIR_SUB        BITMAP                  "res\\draw_cir_sub.bmp"
+IDR_EDIT_TRIM           BITMAP                  "res\\edittrim.bmp"
+IDR_EDIT_TRIM_SUB       BITMAP                  "res\\edittrim_sub.bmp"
+IDR_EDIT_EXTEND_SUB     BITMAP                  "res\\edit_extend_sub.bmp"
+IDR_EDIT_FILLET_SUB     BITMAP                  "res\\edit_fillet_sub.bmp"
+IDR_EDIT_COPY_SUB       BITMAP                  "res\\edit_copy_sub.bmp"
+IDR_TOOL_MISC           BITMAP                  "res\\tool_misc.bmp"
+IDR_TOOL_SNAP           BITMAP                  "res\\tool_snap.bmp"
+IDR_TOOL_WIRE           BITMAP                  "res\\tool_wire.bmp"
+IDR_ARRAY_256           BITMAP                  "res\\array_256.bmp"
+IDR_WIRE_EDIT           BITMAP                  "res\\wireeidt.bmp"
+IDB_LOGO                BITMAP                  "res\\biglogoGray.bmp"
+IDB_IMAGESEL            BITMAP                  "res\\IMAGESEL.BMP"
+IDR_WIRE_INSERT         BITMAP                  "res\\toolwire_ins.bmp"
+IDR_WIRE_MODIFY         BITMAP                  "res\\wire_modify.bmp"
+IDR_TOOL_SEL            BITMAP                  "res\\tool_sel.bmp"
+IDR_ITEM_MASK           BITMAP                  "res\\itemmask.bmp"
+IDR_TOOL_DIM            BITMAP                  "res\\dimension.bmp"
+IDR_TOOL_DIM_SUB        BITMAP                  "res\\draw_dim_sub.bmp"
+IDB_WORK_AREA           BITMAP                  "res\\WORK_AREA.bmp"
+IDR_TOOL_TOOL           BITMAP                  "res\\tool_tool.bmp"
+IDR_TOOLTRACE           BITMAP                  "res\\toolTrace.bmp"
+IDR_WIRE_SUB            BITMAP                  "res\\toolwire_ins.bmp"
+IDR_WIRE_MOD_SUB        BITMAP                  "res\\wire_modify.bmp"
+IDR_WIRE_MAIN           BITMAP                  "res\\wire_main.bmp"
+IDR_EDIT_MAIN           BITMAP                  "res\\edit_main.bmp"
+IDR_DRAW_POINT_SUB      BITMAP                  "res\\draw_point_sub.bmp"
+IDR_DRAW_ARC_SUB        BITMAP                  "res\\draw_arc_sub.bmp"
+IDR_DRAW_POLYGON_SUB    BITMAP                  "res\\draw_polygon_sub.bmp"
+IDR_WIRE_MAKE_SUB       BITMAP                  "res\\wire_make_sub.bmp"
+IDR_DRAW_MAIN           BITMAP                  "res\\drawmain.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_MAINFRAME TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_FILE_NEW
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE
+    SEPARATOR
+    BUTTON      ID_BUTTON32781
+    BUTTON      ID_BUTTON32782
+    SEPARATOR
+    BUTTON      ID_FILE_PRINT
+    BUTTON      ID_APP_ABOUT
+END
+
+IDR_MAINFRAME_256 TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_FILE_NEW
+    SEPARATOR
+    BUTTON      ID_FILE_OPEN_DXF
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE_AS
+    BUTTON      ID_FILE_SAVE_ALL
+    SEPARATOR
+    BUTTON      ID_EDIT_UNDO
+    BUTTON      ID_EDIT_REDO
+    SEPARATOR
+    BUTTON      ID_FILE_PRINT
+    SEPARATOR
+    BUTTON      ID_FILE_SAVE
+END
+
+IDR_SORT TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_SORT_MENU
+    BUTTON      ID_NEW_FOLDER
+END
+
+IDR_EXPLORER TOOLBAR 16, 15
+BEGIN
+    BUTTON      ID_PROPERTIES
+END
+
+IDR_MENU_IMAGES TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_WINDOW_MANAGER
+    SEPARATOR
+    BUTTON      ID_WINDOW_CASCADE
+    BUTTON      ID_WINDOW_TILE_HORZ
+    BUTTON      ID_TOOLS_MACRO
+    BUTTON      ID_SORTING_SORTALPHABETIC
+    BUTTON      ID_SORTING_SORTBYTYPE
+    BUTTON      ID_SORTING_SORTBYACCESS
+    BUTTON      ID_SORTING_GROUPBYTYPE
+END
+
+IDR_LAYERLINETYPE TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DUMMY_LINETYPE
+    BUTTON      ID_DUMMY_LINEWIDTH
+    BUTTON      ID_DUMMY_LAYER
+    SEPARATOR
+    BUTTON      ID_LAYER_SET
+    BUTTON      ID_DUMMY_COLOR
+    BUTTON      ID_DUMMY_COLOR_TEMP
+END
+
+IDR_DRAW_256 TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_POINT
+    BUTTON      ID_DRAW_POINT_INC
+    SEPARATOR
+    BUTTON      ID_DRAW_LINE
+    BUTTON      ID_DRAW_LINE_HORI
+    SEPARATOR
+    BUTTON      ID_DRAW_CIR_CEN
+    BUTTON      ID_DRAW_CIR_3P
+    SEPARATOR
+    BUTTON      ID_DRAW_ARC_3P
+    SEPARATOR
+    BUTTON      ID_DRAW_RECT
+    BUTTON      ID_DRAW_RECT2
+    SEPARATOR
+    BUTTON      ID_DIM_LINER
+    SEPARATOR
+    BUTTON      ID_DRAW_TEXT
+END
+
+IDR_DRAW_LINE_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_LINE
+    BUTTON      ID_DRAW_LINE_HORI
+    BUTTON      ID_DRAW_LINE_VERT
+    SEPARATOR
+    BUTTON      ID_DRAW_LINE_MIDDLE
+    BUTTON      ID_DRAW_LINE_ROTATE
+    BUTTON      ID_DRAW_LINE_ANGLE_TAN
+    BUTTON      ID_DRAW_LINE_ANGLE
+    BUTTON      ID_DRAW_LINE_ANGLE_TAN_ST
+    BUTTON      ID_DRAW_LINE_TAN2TAN
+    BUTTON      ID_DRAW_LINE_PT_TAN
+    BUTTON      ID_DRAW_LINE_PERPEN_FULL
+    BUTTON      ID_DRAW_LINE_PERPEN
+    BUTTON      ID_DRAW_LINE_EXT
+END
+
+IDR_DRAW_CIR_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_CIR_CEN
+    BUTTON      ID_DRAW_CIR_3P
+    BUTTON      ID_DRAW_CIR_3TAN
+    BUTTON      ID_EDIT_ARC2CIR
+    BUTTON      ID_DRAW_1P_TAN
+    BUTTON      ID_DRAW_TAN_ON
+END
+
+IDR_EDIT_TRIM TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_EDIT_FILLET
+    BUTTON      ID_EDIT_OFFSET
+    BUTTON      ID_OFFSET_POLY
+    SEPARATOR
+    BUTTON      ID_TRIM_ONE
+    BUTTON      ID_TRIM_OUT
+    BUTTON      ID_TRIM_IN
+END
+
+IDR_EDIT_FILLET_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_EDIT_FILLET
+    BUTTON      ID_EDIT_FIL_ADJUST
+    BUTTON      ID_EDIT_ROUND
+    BUTTON      ID_EDIT_CHAMFER
+    BUTTON      ID_EDIT_OFFSET
+    BUTTON      ID_EDIT_OFFSET_PT
+    BUTTON      ID_OFFSET_POLY
+    BUTTON      ID_OFFSET_POLY_REMOVE
+    BUTTON      ID_EDIT_LOOPARC
+END
+
+IDR_EDIT_EXTEND_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_EDIT_EXTEND
+    BUTTON      ID_EDIT_EXTEND2
+    BUTTON      ID_EDIT_PEDIT
+    BUTTON      ID_EDIT_BREAK
+    BUTTON      ID_EDIT_BREAK_2
+    SEPARATOR
+    BUTTON      ID_DIVIDE_N
+    SEPARATOR
+    BUTTON      ID_DRAW_EXPLODE
+    BUTTON      ID_EDIT_TEXT
+END
+
+IDR_EDIT_COPY_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_EDIT_DUPLICATE
+    BUTTON      ID_EDIT_MIRROR
+    BUTTON      ID_EDIT_ROTATE
+    BUTTON      ID_EDIT_SCALE
+    BUTTON      ID_EDIT_MOVE
+    BUTTON      ID_EDIT_ARR_RECT
+    BUTTON      ID_EDIT_ARR_POLAR
+    BUTTON      ID_EDIT_ARR_ANGLE
+    BUTTON      ID_BLOCKINS
+    BUTTON      ID_BLOCK
+END
+
+IDR_EDIT_TRIM_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_TRIM_BOTH
+    BUTTON      ID_TRIM_TWO
+    BUTTON      ID_TRIM_ONE
+    BUTTON      ID_EDIT_JOIN
+    BUTTON      ID_TRIM_BOTH_CONTINUE
+END
+
+IDR_TOOL_MISC TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_MISC_ORG
+    BUTTON      ID_MISC_INFO
+    BUTTON      ID_CHANGE_COLOR
+    BUTTON      ID_MISC_DEL
+    BUTTON      ID_ZOOM_WINDOW
+    BUTTON      ID_ZOOM_EXT
+    BUTTON      ID_ZOOM_PRE
+    BUTTON      ID_LENGTH
+    BUTTON      ID_DIVIDE
+    SEPARATOR
+    BUTTON      ID_SUM_LENGTH
+    SEPARATOR
+    BUTTON      ID_CHANGE_LTYPE
+    BUTTON      ID_CHANGE_LAYER
+    BUTTON      ID_CHANGE_CIR_COL
+    BUTTON      ID_CHANGE_DIA
+    BUTTON      ID_CHANGE_ELE_PRO
+END
+
+IDR_TOOL_SNAP TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_SNAP_END
+    BUTTON      ID_SNAP_MID
+    BUTTON      ID_SNAP_CEN
+    BUTTON      ID_SNAP_TAN
+    BUTTON      ID_SNAP_QRT
+    BUTTON      ID_SNAP_INT
+    BUTTON      ID_SNAP_PER
+    BUTTON      ID_SNAP_NEAR
+    SEPARATOR
+    BUTTON      ID_MODE_ORTHO
+    BUTTON      ID_MODE_SNAP
+END
+
+IDR_TOOL_WIRE TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_W_LINK_START_UCS
+    BUTTON      ID_W_LINK_START
+    SEPARATOR
+    BUTTON      ID_WIRE_SAVE
+    BUTTON      ID_CUT_CLOSE
+    BUTTON      ID_CUT_CLOSE_COLOR
+    SEPARATOR
+    BUTTON      ID_W_MODI_PROPERTY
+    BUTTON      ID_NC_TRACE
+    BUTTON      ID_W_MODI_END
+    SEPARATOR
+    BUTTON      ID_W_MODI_SEQUENCE
+    BUTTON      ID_W_AUTOZOOM
+END
+
+IDR_ARRAY_256 TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_EDIT_DUPLICATE
+    BUTTON      ID_EDIT_MOVE
+    SEPARATOR
+    BUTTON      ID_CLIP_PASTE
+    BUTTON      ID_CLIP_COPY
+    BUTTON      ID_EDIT_MAGNETIC_COPY
+    BUTTON      ID_EDIT_MAGNETIC_VERIFY
+END
+
+IDR_WIRE_EDIT TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_WIRE_CLEARALL
+    BUTTON      ID_W_REMOVEAT
+    SEPARATOR
+    BUTTON      ID_DELETE_CL
+    BUTTON      ID_DELETE_CL_ZOOM
+    BUTTON      ID_SHOWNO_CLELEMENT
+    BUTTON      ID_DEL_CL_ORIGIN
+END
+
+IDR_WIRE_INSERT TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_W_INS_TRY
+    BUTTON      ID_W_OFFSET
+    BUTTON      ID_W_INS_RAPID
+    BUTTON      ID_W_SPLIT_PUNCH
+    BUTTON      ID_W_INSERT_ELE
+    BUTTON      ID_W_INSERT_BLOCK
+    BUTTON      ID_W_INSERT_MANUAL
+    BUTTON      ID_W_CHANGE_BREAK
+    BUTTON      ID_W_INSERT_BLOCK_CMD
+END
+
+IDR_WIRE_MODIFY TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_W_MODI_REVERSE
+    BUTTON      ID_W_MODI_LEAD
+    SEPARATOR
+    BUTTON      ID_RESET_ST_POINT
+    BUTTON      ID_W_MODI_COPY
+    BUTTON      ID_W_MODI_LINE2RAPID
+    SEPARATOR
+    BUTTON      ID_W_MODI_SEQUENCE
+    BUTTON      ID_W_MODI_CHG
+    BUTTON      ID_W_MODI_END
+    SEPARATOR
+    BUTTON      ID_W_SQC_CHANGE_BRIDGE
+    BUTTON      ID_W_MODI_INS
+    BUTTON      ID_W_MODI_ROTATE
+    BUTTON      ID_W_MODI_ARRAY
+    BUTTON      ID_W_MODI_POLAR
+END
+
+IDR_TOOL_SEL TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_SEL_CLICK
+    BUTTON      ID_SEL_COLOR
+    BUTTON      ID_SEL_CHAIN
+    BUTTON      ID_SEL_WINDOW
+    SEPARATOR
+    BUTTON      ID_SEL_OVERLAP
+END
+
+IDR_ITEM_MASK TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_MASK_LINE
+    BUTTON      ID_MASK_CIRCLE
+    BUTTON      ID_MASK_ARC
+    BUTTON      ID_MASK_POINT
+    BUTTON      ID_MASK_PLOYLINE
+    BUTTON      ID_MASK_TEXT
+    BUTTON      ID_MASK_DIM
+    SEPARATOR
+    BUTTON      ID_MASK_SPLINE
+END
+
+IDR_TOOL_DIM TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DIM_LINER
+    BUTTON      ID_DIM_DIA
+    BUTTON      ID_DIM_HORI
+    BUTTON      ID_DIM_RAD
+    BUTTON      ID_DIM_ALIGNED
+    BUTTON      ID_DIM_POINT
+    BUTTON      ID_DIM_ANGLE
+    BUTTON      ID_DIM_ARCLENGTH
+    BUTTON      ID_DIM_UPDATE
+    BUTTON      ID_DIM_SET
+END
+
+IDR_TOOL_DIM_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DIM_LINER
+    BUTTON      ID_DIM_DIA
+    BUTTON      ID_DIM_HORI
+    BUTTON      ID_DIM_RAD
+    BUTTON      ID_DIM_ALIGNED
+    BUTTON      ID_DIM_POINT
+    BUTTON      ID_DIM_ANGLE
+    BUTTON      ID_DIM_UPDATE
+    BUTTON      ID_DIM_SET
+END
+
+IDR_TOOL_TOOL TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_INI_SET
+    BUTTON      ID_HIDE_EMT
+    BUTTON      ID_DRAW_KMT
+END
+
+IDR_TOOLTRACE TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_CUT_TRACE
+    BUTTON      ID_TRACE_INFOR
+    BUTTON      ID_DRAW_EJECTE
+END
+
+IDR_WIRE_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_W_INS_TRY
+    BUTTON      ID_W_INS_RAPID
+    BUTTON      ID_W_INSERT_ELE
+    BUTTON      ID_W_INSERT_BLOCK
+    BUTTON      ID_W_INSERT_MANUAL
+    BUTTON      ID_W_INSERT_BLOCK_CMD
+    BUTTON      ID_W_CHANGE_BREAK
+    SEPARATOR
+    BUTTON      ID_WIRE_INFOR_SUMMARY
+    BUTTON      ID_W_PROPERTY_LIST
+    BUTTON      ID_W_INSERT_BLOCK_4AXIS
+END
+
+IDR_WIRE_MOD_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_W_MODI_REVERSE
+    BUTTON      ID_W_MODI_LEAD
+    SEPARATOR
+    BUTTON      ID_RESET_ST_POINT
+    BUTTON      ID_W_MODI_COPY
+    BUTTON      ID_W_MODI_LINE2RAPID
+    SEPARATOR
+    BUTTON      ID_W_MODI_SEQUENCE
+    BUTTON      ID_W_MODI_CHG
+    SEPARATOR
+    BUTTON      ID_W_MODI_END
+    BUTTON      ID_W_SQC_CHANGE_BRIDGE
+    BUTTON      ID_W_MODI_INS
+    BUTTON      ID_W_MODI_ROTATE
+    BUTTON      ID_W_MODI_ARRAY
+    BUTTON      ID_W_MODI_POLAR
+END
+
+IDR_WIRE_MAIN TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_WIRE_MACH_SET
+    BUTTON      ID_W_INS_TRY
+    BUTTON      ID_W_MODI_REVERSE
+END
+
+IDR_EDIT_MAIN TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_EDIT_FILLET
+    BUTTON      ID_TRIM_BOTH
+    BUTTON      ID_EDIT_EXTEND
+    BUTTON      ID_EDIT_DUPLICATE
+END
+
+IDR_DRAW_POINT_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_POINT
+    BUTTON      ID_DRAW_POINT_INC
+    BUTTON      ID_DRAW_POINT_MID
+    BUTTON      ID_DRAW_POINT_PER
+    BUTTON      ID_DRAW_POINT_CEN
+END
+
+IDR_DRAW_ARC_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_ARC_CEN
+    BUTTON      ID_DRAW_ARC_3P
+    BUTTON      ID_DRAW_ARC_2PR_TAN
+    BUTTON      ID_DRAW_ARC_2PR
+    BUTTON      ID_SPLINE2ARC
+    BUTTON      ID_DRAW_ARC_PR_TAN
+    BUTTON      ID_EDIT_ROUND
+    BUTTON      ID_EDIT_QUADRANT
+END
+
+IDR_DRAW_POLYGON_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_RECT
+    BUTTON      ID_DRAW_RECT2
+    BUTTON      ID_DRAW_ELLIPSE
+    BUTTON      ID_DRAW_JANG_TAN
+    BUTTON      ID_DRAW_JANG_INT
+    BUTTON      ID_DRAW_LIFT
+    BUTTON      ID_DRAW_PLOYGON
+    BUTTON      ID_SUPER_GEAR
+    BUTTON      ID_DRAW_SPLINE_CTRL
+    BUTTON      ID_DRAW_SPLINE_FIT
+END
+
+IDR_WIRE_MAKE_SUB TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_WIRE_MACH_SET
+    BUTTON      ID_WIRE_OPEN
+    BUTTON      ID_CUT_OPEN_PER
+    BUTTON      ID_CUT_CLOSE_COPY
+    BUTTON      ID_CUT_AUTO
+    BUTTON      ID_CUT_4AXIS
+    BUTTON      ID_CUT_4AXIS_C
+    BUTTON      ID_CUT_4AXIS_O
+    BUTTON      ID_CUT_TRACE
+    SEPARATOR
+    BUTTON      ID_ELE_PROPERTY_CHANGE
+    SEPARATOR
+    BUTTON      ID_W_SPLIT_PUNCH
+    BUTTON      ID_W_MODI_LEAD
+    SEPARATOR
+    BUTTON      ID_SUPER_NC
+    BUTTON      ID_COLOR_SET
+END
+
+IDR_DRAW_MAIN TOOLBAR 24, 24
+BEGIN
+    BUTTON      ID_DRAW_POINT
+    BUTTON      ID_DRAW_LINE
+    BUTTON      ID_DRAW_CIR_CEN
+    BUTTON      ID_DRAW_ARC_CEN
+    BUTTON      ID_DRAW_RECT
+    BUTTON      ID_DIM_LINER
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_POPUP_EDIT MENU
+BEGIN
+    POPUP "편집"
+    BEGIN
+        MENUITEM "잘라내기(&T)\tCtrl+X",            ID_EDIT_CUT
+        MENUITEM "복사(&C)\tCtrl+C",              ID_EDIT_COPY
+        MENUITEM "붙여넣기(&P)\tCtrl+V",            ID_EDIT_PASTE
+    END
+END
+
+IDR_POPUP_SORT MENU
+BEGIN
+    POPUP "정렬"
+    BEGIN
+        MENUITEM "사전순 정렬(&S)",                  ID_SORTING_SORTALPHABETIC
+        MENUITEM "형식별 정렬(&T)",                  ID_SORTING_SORTBYTYPE
+        MENUITEM "액세스별 정렬(&E)",                 ID_SORTING_SORTBYACCESS
+        MENUITEM "형식별 그룹화(&Y)",                 ID_SORTING_GROUPBYTYPE
+    END
+END
+
+IDR_POPUP_EXPLORER MENU
+BEGIN
+    POPUP "탐색기"
+    BEGIN
+        MENUITEM "열기(&O)",                      ID_OPEN
+        MENUITEM "연결 프로그램(&W)....",             ID_OPEN_WITH
+        MENUITEM SEPARATOR
+        MENUITEM "컴파일(&C)",                     ID_DUMMY_COMPILE
+        MENUITEM SEPARATOR
+        MENUITEM "잘라내기(&T)\tCtrl+X",            ID_EDIT_CUT
+        MENUITEM "복사(&C)\tCtrl+C",              ID_EDIT_COPY
+        MENUITEM "제거(&R)",                      ID_EDIT_CLEAR
+        MENUITEM SEPARATOR
+        MENUITEM "속성(&P)...",                   ID_PROPERTIES
+    END
+END
+
+IDR_THEME_MENU MENU
+BEGIN
+    MENUITEM "Office 2007(파랑 스타일)(&B)",     ID_VIEW_APPLOOK_OFF_2007_BLUE
+    MENUITEM "Office 2007(검정 스타일)(&L)",     ID_VIEW_APPLOOK_OFF_2007_BLACK
+    MENUITEM "Office 2007(은색 스타일)(&S)",     ID_VIEW_APPLOOK_OFF_2007_SILVER
+    MENUITEM "Office 2007(바다색 스타일)(&A)",    ID_VIEW_APPLOOK_OFF_2007_AQUA
+    MENUITEM "Windows 7(&D)",               ID_VIEW_APPLOOK_WINDOWS_7
+END
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "파일(&F)"
+    BEGIN
+        MENUITEM "새로 만들기(&N)\tCtrl+N",          ID_FILE_NEW
+        MENUITEM "열기(&O)...\tCtrl+O",           ID_FILE_OPEN
+        MENUITEM "DXF열기",                       ID_FILE_OPEN_DXF
+        MENUITEM "저장(&S)\tCtrl+S",              ID_FILE_SAVE
+        MENUITEM "다른 이름으로 저장(&A)...",           ID_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "인쇄(&P)...\tCtrl+P",           ID_FILE_PRINT
+        MENUITEM "인쇄 설정(&R)...",                ID_FILE_PRINT_SETUP
+        MENUITEM "인쇄 색상 지정(&C)....",            ID_PRINT_COLOR_SET
+        MENUITEM SEPARATOR
+        MENUITEM "최근에 사용한 파일",                  ID_FILE_MRU_FILE1
+        MENUITEM SEPARATOR
+        MENUITEM "끝내기(&X)",                     ID_APP_EXIT
+    END
+    POPUP "그리기(&D)"
+    BEGIN
+        MENUITEM "원점",                          ID_MISC_ORG
+        POPUP "점"
+        BEGIN
+            MENUITEM "임의점(P)",                      ID_DRAW_POINT
+            MENUITEM "상대/각도점(PI)",                  ID_DRAW_POINT_INC
+            MENUITEM "중간점(PM)",                     ID_DRAW_POINT_MID
+            MENUITEM "수직점(PN)",                     ID_DRAW_POINT_PER
+            MENUITEM "원->점",                        ID_DRAW_POINT_CEN
+        END
+        POPUP "직선"
+        BEGIN
+            MENUITEM "두점(L)",                       ID_DRAW_LINE
+            MENUITEM "수평(LH)",                      ID_DRAW_LINE_HORI
+            MENUITEM "수직(LV)",                      ID_DRAW_LINE_VERT
+            MENUITEM "각도(LG)",                      ID_DRAW_LINE_ANGLE
+            MENUITEM "직각(LN)",                      ID_DRAW_LINE_PERPEN
+            MENUITEM "중간",                          ID_DRAW_LINE_MIDDLE
+            MENUITEM "회전",                          ID_DRAW_LINE_ROTATE
+            MENUITEM "확장선",                         ID_DRAW_LINE_EXT
+            MENUITEM "각도접원",                        ID_DRAW_LINE_ANGLE_TAN
+            MENUITEM "두접원",                         ID_DRAW_LINE_TAN2TAN
+            MENUITEM "한접원",                         ID_DRAW_LINE_PT_TAN
+        END
+        POPUP "원"
+        BEGIN
+            MENUITEM "중심 지름(C)",                    ID_DRAW_CIR_CEN
+            MENUITEM "3점 원(C3)",                    ID_DRAW_CIR_3P
+            MENUITEM "원호->원",                       ID_EDIT_ARC2CIR
+            MENUITEM "3 접원",                        ID_DRAW_CIR_3TAN
+            MENUITEM "직선위 원",                       ID_DRAW_TAN_ON
+            MENUITEM "한점,접하는원",                     ID_DRAW_1P_TAN
+            MENUITEM "스프라인->원",                     ID_SPLINE2ARC
+        END
+        POPUP "원호"
+        BEGIN
+            MENUITEM "중심 R(A)",                     ID_DRAW_ARC_CEN
+            MENUITEM "세점(A3)",                      ID_DRAW_ARC_3P
+            MENUITEM "두점R",                         ID_DRAW_ARC_2PR
+            MENUITEM "접원호",                         ID_DRAW_ARC_PR_TAN
+            MENUITEM "코너원호",                        ID_EDIT_ROUND
+            MENUITEM "엣지원호",                        ID_EDIT_QUADRANT
+            MENUITEM "고리라운드(FL)",                   ID_EDIT_LOOPARC
+        END
+        POPUP "다각"
+        BEGIN
+            MENUITEM "중심사각(RC)",                    ID_DRAW_RECT
+            MENUITEM "두점사각(RP)",                    ID_DRAW_RECT2
+            MENUITEM "다각형",                         ID_DRAW_PLOYGON
+            MENUITEM "타원",                          ID_DRAW_ELLIPSE
+            MENUITEM "징공(접원)",                      ID_DRAW_JANG_TAN
+            MENUITEM "장공(교점)",                      ID_DRAW_JANG_INT
+            MENUITEM "리프트",                         ID_DRAW_LIFT
+        END
+        POPUP "스플라인"
+        BEGIN
+            MENUITEM "스플라인",                        ID_DRAW_SPLINE_CTRL
+            MENUITEM "스플라인(Fit)",                   ID_DRAW_SPLINE_FIT
+        END
+        MENUITEM SEPARATOR
+        MENUITEM "기    어",                      ID_SUPER_GEAR
+        POPUP "문자"
+        BEGIN
+            MENUITEM "문자",                          ID_DRAW_TEXT
+            MENUITEM "설정",                          ID_DIM_SET
+        END
+        MENUITEM "삽입",                          ID_BLOCKINS
+        MENUITEM SEPARATOR
+        POPUP "배         열"
+        BEGIN
+            MENUITEM "사각",                          ID_EDIT_ARR_RECT
+            MENUITEM "원형",                          ID_EDIT_ARR_POLAR
+            MENUITEM "각도",                          ID_EDIT_ARR_ANGLE
+        END
+        POPUP "이         동"
+        BEGIN
+            MENUITEM "복사(CO)",                      ID_EDIT_DUPLICATE
+            MENUITEM "회전",                          ID_EDIT_ROTATE
+            MENUITEM "대칭",                          ID_EDIT_MIRROR
+            MENUITEM "배율",                          ID_EDIT_SCALE
+            MENUITEM "이동(M)",                       ID_EDIT_MOVE
+        END
+    END
+    POPUP "편집(&E)"
+    BEGIN
+        MENUITEM "실행 취소(&U)\tCtrl+Z",           ID_EDIT_UNDO
+        MENUITEM "다시 실행(&Y)\tCtrl+Y",           ID_EDIT_REDO
+        MENUITEM SEPARATOR
+        POPUP "라운딩(F)"
+        BEGIN
+            MENUITEM "라운딩(F)",                      ID_EDIT_FILLET
+            MENUITEM "라운딩2(FA)",                    ID_EDIT_FIL_ADJUST
+            MENUITEM "코너원호(FO)",                    ID_EDIT_ROUND, CHECKED
+        END
+        MENUITEM "모따기",                         ID_EDIT_CHAMFER
+        POPUP "옵   셑"
+        BEGIN
+            MENUITEM "일반(O)",                       ID_EDIT_OFFSET
+            MENUITEM "옵셑점",                         ID_EDIT_OFFSET_PT
+            MENUITEM "옵셑독립(OI)",                    ID_OFFSET_POLY
+            MENUITEM "옵셑_간섭제거(OR)",                 ID_OFFSET_POLY_REMOVE
+        END
+        POPUP "재   단"
+        BEGIN
+            MENUITEM "양쪽자르기(T)",                    ID_TRIM_BOTH
+            MENUITEM "재단(1)(T1)",                   ID_TRIM_ONE
+            MENUITEM "재단(2)(T2)",                   ID_TRIM_TWO
+            MENUITEM "근접남기기(TI)",                   ID_TRIM_OUT
+            MENUITEM "근접삭제(TO)",                    ID_TRIM_IN
+            MENUITEM "근접복사",                        ID_TRIM_REMAIN
+            MENUITEM "경계복사",                        ID_TRIM_COPY
+            MENUITEM "연장(EX)",                      ID_EDIT_EXTEND
+            MENUITEM "연장(ET)",                      ID_EDIT_EXTEND2
+        END
+        POPUP "자르기"
+        BEGIN
+            MENUITEM "자르기(임의)",                     ID_EDIT_BREAK
+            MENUITEM "자르기(교점)",                     ID_EDIT_BREAK_2
+            MENUITEM "n등분(DI)",                     ID_DIVIDE_N
+        END
+        MENUITEM "폴리라인",                        ID_EDIT_PEDIT
+        MENUITEM "분         해(EP)",             ID_DRAW_EXPLODE
+        MENUITEM SEPARATOR
+        POPUP "측정"
+        BEGIN
+            MENUITEM "정보(I)",                       ID_MISC_INFO
+            MENUITEM "두점거리(LE)",                    ID_DIVIDE
+            MENUITEM "두직선거리(ME)",                   ID_LENGTH
+            MENUITEM "도형길이계산",                      ID_SUM_LENGTH
+        END
+        POPUP "속성"
+        BEGIN
+            MENUITEM "색깔빠꾸기",                       ID_CHANGE_COLOR
+            MENUITEM "라인타잎",                        ID_CHANGE_LTYPE
+            MENUITEM "층이동",                         ID_CHANGE_LAYER
+            MENUITEM "문자편집",                        ID_EDIT_TEXT
+            MENUITEM "지름바꾸기",                       ID_CHANGE_DIA
+            MENUITEM "원색깔",                         ID_CHANGE_CIR_COL
+            MENUITEM "속성복사",                        ID_CHANGE_ELE_PRO
+        END
+        MENUITEM "문자수정",                        ID_EDIT_TEXT
+        MENUITEM SEPARATOR
+        MENUITEM "클립복사",                        ID_CLIP_COPY
+        MENUITEM "붙여넣기",                        ID_CLIP_PASTE
+    END
+    POPUP "치수(&I)"
+    BEGIN
+        MENUITEM "선형",                          ID_DIM_LINER
+        MENUITEM "정열",                          ID_DIM_ALIGNED
+        MENUITEM "각도",                          ID_DIM_ANGLE
+        MENUITEM "수평수직",                        ID_DIM_HORI
+        MENUITEM SEPARATOR
+        MENUITEM "반지름",                         ID_DIM_RAD
+        MENUITEM "지름",                          ID_DIM_DIA
+        MENUITEM "치수수정",                        ID_DIM_UPDATE
+    END
+    POPUP "가공(&C)"
+    BEGIN
+        MENUITEM "처음출발점(WS)",                   ID_W_LINK_START
+        MENUITEM "원점이동",                        ID_W_LINK_START_UCS
+        POPUP "생      성"
+        BEGIN
+            MENUITEM "폐곡선(W)",                      ID_CUT_CLOSE
+            MENUITEM "개곡선(WW)",                     ID_CUT_CLOSE_COLOR
+            MENUITEM "폐곡선복사(WC)",                   ID_CUT_CLOSE_COPY
+            MENUITEM "개곡선수직(WO)",                   ID_CUT_OPEN_PER
+            MENUITEM "그룹가공",                        ID_CUT_AUTO
+            MENUITEM "슈퍼DXF(SU)",                   ID_SUPER_NC
+            MENUITEM SEPARATOR
+            MENUITEM "4축가공(W4)",                    ID_CUT_4AXIS
+            MENUITEM "간편4축 닫힘(4C)",                 ID_CUT_4AXIS_C
+            MENUITEM "간편4축 열림(4O)",                 ID_CUT_4AXIS_O
+            MENUITEM SEPARATOR
+            MENUITEM "시작점좌표",                       ID_CUT_START
+            MENUITEM SEPARATOR
+            MENUITEM "트레이스(WT)",                    ID_CUT_TRACE
+        END
+        MENUITEM SEPARATOR
+        MENUITEM "컬러조건",                        ID_COLOR_SET
+        MENUITEM "옵셑경로보기",                      ID_OFFSET_ON_OFF
+        MENUITEM SEPARATOR
+        MENUITEM "기계설정",                        ID_WIRE_MACH_SET
+        MENUITEM "NC데이타생성(PP)",                 ID_WIRE_SAVE
+        MENUITEM "NC데이터편집",                     ID_WIRE_OPEN
+        MENUITEM "NC->USB복사",                   ID_HARD2USB
+    END
+    POPUP "경로편집(&P)"
+    BEGIN
+        POPUP "삽      입"
+        BEGIN
+            MENUITEM "코너제어",                        ID_W_INS_TRY
+            MENUITEM "급속이동점",                       ID_W_INS_RAPID
+            MENUITEM "펀치리드",                        ID_W_SPLIT_PUNCH
+            MENUITEM "추가",                          ID_W_INSERT_ELE
+            MENUITEM "블록삽입",                        ID_W_INSERT_BLOCK
+            MENUITEM "수동삽입",                        ID_W_INSERT_MANUAL
+            MENUITEM "코드삽입",                        ID_W_INSERT_BLOCK_CMD
+            MENUITEM "4축블록삽입",                      ID_W_INSERT_BLOCK_4AXIS
+        END
+        POPUP "삭      제"
+        BEGIN
+            MENUITEM "모두지우기",                       ID_WIRE_CLEARALL
+            MENUITEM "삭      제(WE)",                ID_DELETE_CL
+            MENUITEM "부분삭제",                        ID_W_REMOVEAT
+            MENUITEM "창틀삭제",                        ID_DELETE_CL_ZOOM
+            MENUITEM "4축블록삭제",                      ID_DEL_CL_ORIGIN
+        END
+        POPUP "수      정"
+        BEGIN
+            MENUITEM "속성(테이퍼..)",                   ID_ELE_PROPERTY_CHANGE
+            MENUITEM "시작점",                         ID_RESET_ST_POINT
+            MENUITEM "리드위치",                        ID_W_MODI_LEAD
+            MENUITEM "방향바꾸기",                       ID_W_MODI_REVERSE
+            MENUITEM "속성수정(WP)",                    ID_W_MODI_PROPERTY
+            MENUITEM "속성복사",                        ID_W_MODI_COPY
+            MENUITEM "G01->G00",                    ID_W_MODI_LINE2RAPID
+        END
+        POPUP "이      동"
+        BEGIN
+            MENUITEM "복사",                          ID_W_MODI_INS
+            MENUITEM "회전",                          ID_W_MODI_ROTATE
+            MENUITEM "사각배열",                        ID_W_MODI_ARRAY
+            MENUITEM "원형배열",                        ID_W_MODI_POLAR
+        END
+        POPUP "순     서"
+        BEGIN
+            MENUITEM "재지정",                         ID_W_MODI_SEQUENCE
+            MENUITEM "서로바꾸기",                       ID_W_MODI_CHG
+            MENUITEM "끝으로 이동",                      ID_W_MODI_END
+            MENUITEM SEPARATOR
+            MENUITEM "브릿지순서지정",                     ID_W_SQC_CHANGE_BRIDGE
+        END
+        MENUITEM SEPARATOR
+        MENUITEM "NC추적",                        ID_NC_TRACE
+        MENUITEM SEPARATOR
+        MENUITEM "옵셑출력",                        ID_WIRE_INFOR_SUMMARY
+        MENUITEM "가공요소정보",                      ID_W_PROPERTY_LIST
+        MENUITEM "번호보기",                        ID_SHOWNO_CLELEMENT
+    END
+    POPUP "도구(&T)"
+    BEGIN
+        MENUITEM "초기설정",                        ID_INI_SET
+        MENUITEM "가공경로 Regen",                  ID_REGEN_CL
+        MENUITEM SEPARATOR
+        MENUITEM "언어 선택(&L)...",                ID_LANG_SELECT
+    END
+    POPUP "보조(M)"
+    BEGIN
+        MENUITEM "삭제(E)",                       ID_MISC_DEL
+        MENUITEM "옵셑값저장",                       ID_OFFSET_DATA
+        POPUP "스넵"
+        BEGIN
+            MENUITEM "끝점",                          ID_SNAP_END
+            MENUITEM "중간점",                         ID_SNAP_MID
+            MENUITEM "중심점",                         ID_SNAP_CEN
+            MENUITEM "접점",                          ID_SNAP_TAN
+            MENUITEM "교점",                          ID_SNAP_INT
+            MENUITEM "직교점",                         ID_SNAP_PER
+            MENUITEM "4분점",                         ID_SNAP_QRT
+            MENUITEM "근접점",                         ID_SNAP_NEAR
+        END
+        MENUITEM "스넵모드 On/Off",                 ID_MODE_SNAP
+        MENUITEM "직교모드 On/Off",                 ID_MODE_ORTHO
+        POPUP "선택"
+        BEGIN
+            MENUITEM "한요소",                         ID_SEL_CLICK
+            MENUITEM "색깔",                          ID_SEL_COLOR
+            MENUITEM "체인",                          ID_SEL_CHAIN
+            MENUITEM "창문",                          ID_SEL_WINDOW
+            MENUITEM "증복",                          ID_SEL_OVERLAP
+        END
+    END
+    POPUP "보기(&V)"
+    BEGIN
+        POPUP "도구 모음 및 도킹 창(&T)"
+        BEGIN
+            MENUITEM "<자리 표시자>",                    ID_VIEW_TOOLBAR
+        END
+        MENUITEM "상태 표시줄(&S)",                  ID_VIEW_STATUS_BAR
+        POPUP "응용 프로그램 모양(&A)"
+        BEGIN
+            MENUITEM "Windows 2000(&2)",            ID_VIEW_APPLOOK_WIN_2000
+            MENUITEM "Office XP(&X)",               ID_VIEW_APPLOOK_OFF_XP
+            MENUITEM "Windows XP(&W)",              ID_VIEW_APPLOOK_WIN_XP
+            MENUITEM "Office 2003(&3)",             ID_VIEW_APPLOOK_OFF_2003
+            MENUITEM "Visual Studio 200&5",         ID_VIEW_APPLOOK_VS_2005
+            MENUITEM "Visual Studio 200&8",         ID_VIEW_APPLOOK_VS_2008
+            POPUP "Office 2007(&7)"
+            BEGIN
+                MENUITEM "파랑 스타일(&B)",                  ID_VIEW_APPLOOK_OFF_2007_BLUE
+                MENUITEM "검정 스타일(&L)",                  ID_VIEW_APPLOOK_OFF_2007_BLACK
+                MENUITEM "은색 스타일(&S)",                  ID_VIEW_APPLOOK_OFF_2007_SILVER
+                MENUITEM "바다색 스타일(&A)",                 ID_VIEW_APPLOOK_OFF_2007_AQUA
+            END
+        END
+        MENUITEM SEPARATOR
+    END
+    POPUP "창(&W)"
+    BEGIN
+        MENUITEM "계단식 배열(&C)",                  ID_WINDOW_CASCADE
+        MENUITEM "바둑판식 배열(&T)",                 ID_WINDOW_TILE_HORZ
+        MENUITEM "아이콘 정렬(&A)",                  ID_WINDOW_ARRANGE
+    END
+    POPUP "도움말(&H)"
+    BEGIN
+        MENUITEM "MyCAM2 정보(&A)...",            ID_APP_ABOUT
+        MENUITEM "원격지원",                        ID_REMOTE_ONLINE
+        MENUITEM "홈페이지",                        ID_EXPLODE
+        MENUITEM "업데이트",                        ID_DLL_UPDATE
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS
+BEGIN
+    "C",            ID_EDIT_COPY,           VIRTKEY, CONTROL, NOINVERT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY, CONTROL, NOINVERT
+    VK_DELETE,      ID_EDIT_CUT,            VIRTKEY, SHIFT, NOINVERT
+    "X",            ID_EDIT_CUT,            VIRTKEY, CONTROL, NOINVERT
+    "V",            ID_EDIT_PASTE,          VIRTKEY, CONTROL, NOINVERT
+    VK_INSERT,      ID_EDIT_PASTE,          VIRTKEY, SHIFT, NOINVERT
+    "Z",            ID_EDIT_UNDO,           VIRTKEY, CONTROL, NOINVERT
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL, NOINVERT
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL, NOINVERT
+    "P",            ID_FILE_PRINT,          VIRTKEY, CONTROL, NOINVERT
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL, NOINVERT
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY, NOINVERT
+    VK_F6,          ID_PREV_PANE,           VIRTKEY, SHIFT, NOINVERT
+    "S",            ID_ZOOM_EXT,            VIRTKEY, ALT, NOINVERT
+    "A",            ID_ZOOM_WINDOW,         VIRTKEY, ALT, NOINVERT
+    "Q",            ID_ZOOM_PRE,            VIRTKEY, ALT, NOINVERT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_TAB_EDIT DIALOGEX 0, 0, 560, 400
+STYLE DS_SETFONT | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "텍스트 에디터"
+FONT 9, "굴림", 400, 0, 0x81
+BEGIN
+    CONTROL         "",IDC_TAB_EDIT,"SysTabControl32",WS_TABSTOP,6,6,548,18
+    CONTROL         "",IDC_EDIT_TEXT,"RichEdit20W",WS_VSCROLL | WS_HSCROLL | WS_TABSTOP | 0x1c4,6,28,548,330
+    PUSHBUTTON      "열기",IDC_BTN_OPEN,6,366,72,16
+    PUSHBUTTON      "저장",IDC_BTN_SAVE,340,366,72,16
+    PUSHBUTTON      "모두 저장",IDC_BTN_SAVEALL,416,366,72,16
+    PUSHBUTTON      "탭 닫기",IDC_BTN_CLOSE,492,366,72,16
+END
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 170, 62
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "MyCAM2 정보"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,7,7,18,18
+    LTEXT           "MyCAM2, 버전 1.0",IDC_STATIC_VERSION,32,7,114,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2021",IDC_STATIC,32,19,63,8
+    LTEXT           "www.worldtek.co.kr",IDC_STATIC,32,31,70,8
+    LTEXT           "E-Mail: mycam2000@daum.net",IDC_STATIC,32,43,103,8
+    DEFPUSHBUTTON   "확인",IDOK,128,22,35,14,WS_GROUP
+END
+
+IDD_MY_LOG DIALOGEX 0, 0, 356, 119
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_VISIBLE | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_PRINT_COLOR DIALOGEX 0, 0, 286, 232
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "인쇄 색상 지정"
+FONT 9, "굴림", 400, 0, 0x81
+BEGIN
+    LTEXT           "화면 색 -> 인쇄 색",IDC_STATIC,7,7,120,9
+    LISTBOX         IDC_LIST_PRINTCOLOR,7,19,200,150,LBS_OWNERDRAWFIXED | LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "화면 색",IDC_STATIC,214,19,65,9
+    CONTROL         "",IDC_SCREEN_PICKER,"Button",BS_OWNERDRAW | WS_TABSTOP,214,30,65,18
+    LTEXT           "인쇄 색",IDC_STATIC,214,54,65,9
+    CONTROL         "",IDC_COLOR_PICKER,"Button",BS_OWNERDRAW | WS_TABSTOP,214,65,65,18
+    PUSHBUTTON      "자동으로",IDC_BTN_AUTO,214,90,65,16
+    PUSHBUTTON      "기본값 복원",IDC_BTN_DEFAULT,214,110,65,16
+    CONTROL         "전체를 흑백으로 인쇄",IDC_CHK_MONO,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,178,110,10
+    LTEXT           "자동 보정 밝기 한계",IDC_STATIC_LUMA,7,194,80,9
+    EDITTEXT        IDC_EDIT_LUMA,92,192,34,13,ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "",IDC_SPIN_LUMA,"msctls_updown32",UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_ARROWKEYS,126,192,11,13
+    LTEXT           "(작을수록 진하게 인쇄)",IDC_STATIC,142,194,90,9
+    DEFPUSHBUTTON   "확인",IDOK,165,210,55,15
+    PUSHBUTTON      "취소",IDCANCEL,224,210,55,15
+END
+
+IDD_PRINTDLG DIALOGEX 0, 0, 272, 169
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "프린터 설정"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,234,135,33,14
+    PUSHBUTTON      "취소",IDCANCEL,234,150,33,14
+    CONTROL         "창틀",IDC_PRINT_AREA_WINDOW,"Button",BS_AUTORADIOBUTTON | WS_GROUP,16,31,33,10
+    CONTROL         "비율",IDC_PRINT_AREA_SCALE,"Button",BS_AUTORADIOBUTTON,16,42,33,10
+    EDITTEXT        IDC_PRT_SCALE,13,52,28,12,ES_RIGHT | ES_AUTOHSCROLL | WS_GROUP
+    LTEXT           " : 1",IDC_STATIC,45,53,14,11
+    GROUPBOX        "요소선택",IDC_STATIC,72,20,59,48
+    CONTROL         "모두",IDC_ENTITY,"Button",BS_AUTORADIOBUTTON | WS_GROUP,79,30,35,13
+    CONTROL         "도형",IDC_ENTITY_ENT,"Button",BS_AUTORADIOBUTTON,79,43,31,10
+    CONTROL         "가공경로",IDC_ENTITY_PATH,"Button",BS_AUTORADIOBUTTON,79,54,48,12
+    GROUPBOX        "인쇄방향",1072,7,72,54,39,WS_GROUP
+    CONTROL         "세로(&o)",IDC_ORIENT_P,"Button",BS_AUTORADIOBUTTON | WS_GROUP | WS_TABSTOP,13,83,39,12
+    CONTROL         "가로(&a)",IDC_ORIENT_L,"Button",BS_AUTORADIOBUTTON,13,96,40,12
+    GROUPBOX        "정보",IDC_STATIC,72,68,121,46,WS_GROUP
+    CONTROL         "가공정보",IDC_COMMENT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,77,79,46,8
+    CONTROL         "가공길이",IDC_CUTLNG,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,77,90,45,8
+    CONTROL         "시작점",IDC_START,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,77,102,38,8
+    GROUPBOX        "Color",IDC_STATIC,6,117,55,38,WS_GROUP
+    CONTROL         "컬러인쇄",IDC_PRINTER_COLOR,"Button",BS_AUTORADIOBUTTON | WS_GROUP,12,129,44,13
+    CONTROL         "흑백인쇄",IDC_PRINTER_MONO,"Button",BS_AUTORADIOBUTTON,12,141,43,13
+    CONTROL         "번호출력",IDC_RPDNUM,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,128,77,45,11
+    CONTROL         "급속이동",IDC_RPDDRAW,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,128,88,46,11
+    CONTROL         "옵셋",IDC_CHK_PRT_0,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,131,122,30,12
+    CONTROL         "갯수로 출력",IDC_DIA_NO,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,207,86,55,11
+    LTEXT           "φ",IDC_STATIC,203,99,9,10
+    EDITTEXT        IDC_PRT_SMALL_RAD,214,98,24,13,ES_AUTOHSCROLL
+    LTEXT           "까지",IDC_STATIC,246,100,16,8
+    GROUPBOX        "작은형상",IDC_STATIC,196,78,72,37,WS_GROUP
+    GROUPBOX        "프린터 영역",IDC_STATIC,8,20,54,48
+    COMBOBOX        IDC_PRINT_LIST,7,4,159,17,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_GROUP | WS_TABSTOP
+    CONTROL         "다음페이지",IDC_NEXTPAGE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,128,99,56,11
+    GROUPBOX        "가공정보",IDC_STATIC,73,117,156,49
+    CONTROL         "출력안함",IDC_GRO_0,"Button",BS_AUTORADIOBUTTON | WS_GROUP,78,131,48,9
+    CONTROL         "오른쪽 위",IDC_GRO_1,"Button",BS_AUTORADIOBUTTON,78,141,50,9
+    CONTROL         "왼쪽 위",IDC_GRO_2,"Button",BS_AUTORADIOBUTTON,78,152,43,9
+    CONTROL         "전기",IDC_CHK_PRT_1,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,131,132,30,12
+    CONTROL         "속도",IDC_CHK_PRT_2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,131,143,30,12
+    CONTROL         "테퍼",IDC_CHK_PRT_3,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,131,153,30,12
+    LTEXT           "업체명",IDC_STATIC,139,25,26,10
+    EDITTEXT        IDC_NAME_COM,170,21,92,12,ES_AUTOHSCROLL
+    LTEXT           "도   명",IDC_STATIC,141,48,26,10
+    LTEXT           "품   명",IDC_STATIC,141,36,23,10
+    LTEXT           "제품두께",IDC_STATIC,141,60,35,10
+    EDITTEXT        IDC_NAME_COM2,170,34,92,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_NAME_COM3,170,46,92,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_NAME_COM4,180,59,82,12,ES_AUTOHSCROLL
+    CONTROL         "CR",IDC_CHK_PRT_4,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,205,146,21,12
+    CONTROL         "랜드",IDC_CHK_PRT_5,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,166,132,29,12
+    CONTROL         "파일명",IDC_CHK_PRT_6,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,166,143,37,12
+    CONTROL         "주석",IDC_CHK_PRT_7,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,165,153,29,12
+    CONTROL         "Z1",IDC_CHK_PRT_8,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,205,124,22,12
+    CONTROL         "Z5",IDC_CHK_PRT_9,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,205,134,22,12
+    COMBOBOX        IDC_PRT_NAME_CMP,172,5,89,12,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "외곽선",IDC_OUTLINE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,156,38,8
+    CONTROL         "조건명",IDC_CHK_PRT_10,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,166,122,35,12
+END
+
+IDD_FILEOPEN_CUSTOM DIALOGEX 0, 0, 300, 50
+STYLE DS_SETFONT | DS_CONTROL | WS_CHILD | WS_VISIBLE | WS_CLIPSIBLINGS
+FONT 9, "굴림", 0, 0, 0x1
+BEGIN
+    CONTROL         "옵션 사용",IDC_CHK_OPTION,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,7,80,12
+    LTEXT           "설명:",IDC_STATIC,7,25,25,10
+    EDITTEXT        IDC_EDIT_DESC,35,23,120,14,ES_AUTOHSCROLL
+END
+
+IDD_FILEOPENPREVIEW DIALOGEX 0, 0, 255, 156
+STYLE DS_SETFONT | DS_3DLOOK | DS_NOFAILCREATE | DS_CONTROL | WS_CHILD | WS_VISIBLE | WS_CLIPSIBLINGS
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    CONTROL         "미리보기",IDC_PREVIEW,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,105,119,50,10
+    CONTROL         "",IDC_IMAGE,"Static",SS_BITMAP | SS_CENTERIMAGE,91,9,155,98,WS_EX_NOPARENTNOTIFY | WS_EX_CLIENTEDGE
+    LTEXT           "",1119,5,9,68,132
+    CONTROL         "UV=SPM Type",IDC_LAY_SPLIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,175,135,61,10
+    CONTROL         "4축 가공",IDC_LAYER_ALL_VIEW,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,175,120,39,10
+    GROUPBOX        "4축옵션",IDC_GROUP_4AXIS,170,108,76,41
+END
+
+IDD_INITSET DIALOGEX 0, 0, 333, 230
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "기본설정"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,205,209,50,14
+    PUSHBUTTON      "취소",IDCANCEL,276,209,50,14
+    CONTROL         "",IDC_INI_TAB,"SysTabControl32",0x0,7,7,319,197
+    CONTROL         "저장",IDC_INI_SAVE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,211,31,12
+END
+
+IDD_INITSET_WIRE DIALOGEX 0, 0, 316, 182
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "원진입각도",IDC_STATIC,218,119,40,8
+    EDITTEXT        IDC_INI_ANGLE_WIREAPP,266,116,40,12,ES_AUTOHSCROLL
+    LTEXT           "연결길이",IDC_STATIC,122,87,34,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_LNG_CHAIN,159,84,35,12,ES_AUTOHSCROLL
+    LTEXT           "접근비율",IDC_STATIC,122,24,35,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_RATE_APP_PULL,162,22,35,12,ES_AUTOHSCROLL
+    LTEXT           "오목대각도",IDC_STATIC,216,16,42,8,0,WS_EX_RIGHT
+    LTEXT           "볼록대각도",IDC_STATIC,216,42,42,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_ACUTE_MAX,264,14,35,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_INI_OBTUSE_MAX,264,40,35,12,ES_AUTOHSCROLL
+    LTEXT           "오목소각도",IDC_STATIC,217,29,42,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_ACUTE_MIN,263,27,35,12,ES_AUTOHSCROLL
+    LTEXT           "볼록소각도",IDC_STATIC,216,56,42,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_OBTUSE_MIN,264,53,35,12,ES_AUTOHSCROLL
+    GROUPBOX        "코너제어",IDC_STATIC,212,7,97,102
+    LTEXT           "연결반지름",IDC_STATIC,217,68,42,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_RAD_CORNER,264,66,35,12,ES_AUTOHSCROLL
+    GROUPBOX        "접근홀제어",IDC_STATIC,113,6,91,58
+    EDITTEXT        IDC_INI_RATE_ACUTE,162,35,35,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_INI_RATE_OBTUSE,162,48,35,12,ES_AUTOHSCROLL
+    LTEXT           "오목비율",IDC_STATIC,122,38,35,8,0,WS_EX_RIGHT
+    LTEXT           "볼록비율",IDC_STATIC,123,50,35,8,0,WS_EX_RIGHT
+    CONTROL         "진행방향 화살표",IDC_INT_WIRE_ARROW,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,21,68,8
+    GROUPBOX        "연결길이",IDC_STATIC,113,69,91,45
+    LTEXT           "4축공차",IDC_STATIC,122,102,34,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_LNG_ABS,159,99,35,12,ES_AUTOHSCROLL
+    CONTROL         "접근코드를 본가공",IDC_INT_WIRE_DEFAULT_LOAD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,10,79,8
+    EDITTEXT        IDC_INI_DEFAULT_FNAME,247,132,58,12,ES_AUTOHSCROLL
+    LTEXT           "파일명",IDC_STATIC,218,135,26,8
+    CONTROL         "각도 보이기",IDC_INT_DRAW_TAPER,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,32,58,8
+    GROUPBOX        "제품정보",IDC_STATIC,115,118,91,39
+    LTEXT           "제품높이",IDC_STATIC,125,131,34,8,0,WS_EX_RIGHT
+    LTEXT           "테이퍼높이",IDC_STATIC,117,144,43,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_HT_PDT,167,127,35,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_INI_HT_TAPER,168,141,35,12,ES_AUTOHSCROLL
+    CONTROL         "옵셑,전기... 조건같게",IDC_AUTO_CHG_ADD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,43,95,8
+    CONTROL         "결선,복귀전 같게",IDC_AUTO_CHG_ADD2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,54,75,8
+    LTEXT           "테이퍼 최소각도",IDC_STATIC,115,160,59,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_HT_MIN,179,159,27,12,ES_AUTOHSCROLL
+    CONTROL         "원점 자동 이동",IDC_AUTO_CHG_ORG,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,65,75,8
+    CONTROL         "NC생성후 정보출력",IDC_POSTANDINFOR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,76,88,8
+    CONTROL         "랜드높이 전역변수",IDC_LAND_GLOBAL_VAL,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,88,82,8
+    LTEXT           "경로선택 픽셀",IDC_STATIC,218,149,51,13
+    EDITTEXT        IDC_ANG_JOIN_APP,277,146,24,12,ES_AUTOHSCROLL
+    CONTROL         "각도 변수 사용",IDC_USED_ANGLE_VAL,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,99,65,10
+    CONTROL         "테이퍼(실린더) 4축변환",IDC_TAPER_CYLINDER_4AXIS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,110,97,10
+    CONTROL         "원 1 블록 출력",IDC_CIRCLE_ONEBLOCK,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,122,65,10
+    CONTROL         "경로 옵셑 그리기",IDC_DRAW_OFFSET_CL,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,133,73,10
+    RTEXT           "번호높이",IDC_STATIC,227,161,35,13
+    EDITTEXT        IDC_CL_NUM_HT,277,160,24,12,ES_AUTOHSCROLL
+    CONTROL         "개곡선 자동 보정",IDC_WIRE_OPEN_COM_AUTO,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,144,80,10
+    LTEXT           "R제어길이",IDC_STATIC,217,81,42,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_RAD_CORNER_LNG,265,79,35,12,ES_AUTOHSCROLL
+    CONTROL         "코너조건출력",IDC_IS_DRAW_TXT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,155,65,10
+    CONTROL         "사용자좌표만 이동",IDC_MOVE_BOTH,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,166,97,9
+    LTEXT           "언더컷각도",IDC_STATIC,218,94,42,8,0,WS_EX_RIGHT
+    EDITTEXT        IDC_INI_ANG_UNDERCUT,266,92,35,12,ES_AUTOHSCROLL
+END
+
+IDD_INI_DRAW DIALOGEX 0, 0, 316, 183
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "원그리기 공차",IDC_STATIC,7,40,52,8
+    EDITTEXT        IDC_INI_DRAW_ARC,68,36,35,12,ES_AUTOHSCROLL
+    LTEXT           "자유곡선 간격",IDC_STATIC,9,54,52,8
+    RTEXT           "점 사이즈",IDC_STATIC,18,66,37,8
+    EDITTEXT        IDC_INI_SPLINE_STEP,68,49,35,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_INI_POINT_SIZE,68,62,35,12,ES_AUTOHSCROLL
+    RTEXT           "문자높이",IDC_STATIC,9,77,48,8
+    EDITTEXT        IDC_INI_HT_TEXT,68,75,35,12,ES_AUTOHSCROLL
+    CONTROL         "오른쪽버튼= 엔터키",IDC_INI_DRAW_RBTN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,114,4,85,15
+    CONTROL         "메세지 박스 숨기기",IDC_INI_SHOW_MSGBOX,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,114,17,85,15
+    RTEXT           "인쇄 문자 높이",IDC_STATIC,9,92,54,8
+    EDITTEXT        IDC_INI_SEL_PIXEL,68,103,35,12,ES_AUTOHSCROLL
+    LTEXT           "요소 최소 길이",IDC_STATIC,3,26,52,8
+    EDITTEXT        IDC_INI_DRAW_MIN_LNG,68,23,35,12,ES_AUTOHSCROLL
+    CONTROL         "사각 다각형으로 정의",IDC_INI_RECT_POLYGON,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,114,30,85,15
+    RTEXT           "문자높이",IDC_STATIC,18,131,50,8
+    EDITTEXT        IDC_INI_HT_TEXT_PRT,68,89,35,12,ES_AUTOHSCROLL
+    RTEXT           "요소선택 픽셀수",IDC_STATIC,10,104,52,8
+    EDITTEXT        IDC_INI_HT_TEXT_DIM,68,126,35,12,ES_AUTOHSCROLL
+    CONTROL         "아이템 마스크 반대",IDC_MASK_RVS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,114,44,90,14
+    EDITTEXT        IDC_CUT_COLOR_0,252,105,18,12,ES_AUTOHSCROLL
+    GROUPBOX        "색조건",IDC_STATIC,232,79,81,101
+    RTEXT           "2)",IDC_STATIC,236,122,11,10
+    LTEXT           "①",IDC_STATIC,239,107,11,10
+    RTEXT           "3)",IDC_STATIC,236,136,11,10
+    RTEXT           "④",IDC_STATIC,236,152,11,10
+    RTEXT           "⑤",IDC_STATIC,236,166,11,10
+    RTEXT           "⑥",IDC_STATIC,276,107,11,10
+    RTEXT           "⑦",IDC_STATIC,276,122,11,10
+    RTEXT           "⑧",IDC_STATIC,276,140,11,10
+    RTEXT           "⑨",IDC_STATIC,276,153,11,10
+    RTEXT           "⑩",IDC_STATIC,276,165,11,10
+    EDITTEXT        IDC_CUT_COLOR_1,252,120,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_2,252,135,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_3,252,148,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_4,252,164,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_5,292,104,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_6,292,119,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_7,292,134,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_8,292,149,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CUT_COLOR_9,292,164,18,12,ES_AUTOHSCROLL
+    RTEXT           "선택",IDC_STATIC,238,94,21,8
+    EDITTEXT        IDC_CUT_COLOR_10,261,91,18,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_INI_SAVE_TIME,68,9,25,12,ES_AUTOHSCROLL
+    LTEXT           "자동저장시간",IDC_STATIC,9,12,52,8
+    RTEXT           "분",IDC_STATIC,95,12,9,8
+    GROUPBOX        "Snap",IDC_STATIC,173,72,55,108
+    CONTROL         "끝점",IDC_CHK_SNAP_0,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,86,32,10
+    CONTROL         "중간점",IDC_CHK_SNAP_1,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,97,40,10
+    CONTROL         "중심점",IDC_CHK_SNAP_2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,109,40,10
+    CONTROL         "접점",IDC_CHK_SNAP_3,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,121,32,10
+    CONTROL         "교점",IDC_CHK_SNAP_4,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,134,32,10
+    CONTROL         "수직점",IDC_CHK_SNAP_5,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,146,40,10
+    CONTROL         "4분점",IDC_CHK_SNAP_6,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,156,36,10
+    CONTROL         "근접점",IDC_CHK_SNAP_7,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,178,167,40,10
+    GROUPBOX        "치수",IDC_STATIC,7,120,98,49
+    RTEXT           "도형Gap",IDC_STATIC,17,144,50,8
+    RTEXT           "화살표Size",IDC_STATIC,18,155,50,8
+    EDITTEXT        IDC_INI_DIM_GAP,68,139,35,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_INI_DIM_ASIZE,68,152,35,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Font",IDC_INI_SEL_FONT,114,60,56,12,WS_DISABLED
+END
+
+IDD_MESSAGEBOX DIALOGEX 0, 0, 639, 247
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "MyCAM 메세지 윈도우"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_DLG_COLOR_PRT DIALOGEX 0, 0, 219, 217
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "프린터 색깔"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,153,179,50,14
+    PUSHBUTTON      "취소",IDCANCEL,153,196,50,14
+    LISTBOX         IDC_LIST_OWNER_DRAW,7,7,132,203,LBS_OWNERDRAWVARIABLE | LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP,WS_EX_ACCEPTFILES | WS_EX_CLIENTEDGE
+    PUSHBUTTON      "도형 색깔",IDC_BT_DRAW_COR,145,20,44,15
+END
+
+IDD_INI_POST DIALOGEX 0, 0, 316, 182
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "출력형식",IDC_STATIC,7,7,56,39
+    CONTROL         "확장명",IDC_INI_EXT_0,"Button",BS_AUTORADIOBUTTON | WS_GROUP,14,15,39,14
+    CONTROL         "파일명",IDC_INI_EXT_1,"Button",BS_AUTORADIOBUTTON,14,28,39,14
+    GROUPBOX        "기계설정",IDC_STATIC,159,23,145,101
+    PUSHBUTTON      "....",IDC_LOAD_POST_0,277,41,20,11
+    PUSHBUTTON      "....",IDC_LOAD_POST_1,277,59,20,11
+    PUSHBUTTON      "....",IDC_LOAD_POST_2,277,75,20,11
+    PUSHBUTTON      "....",IDC_LOAD_POST_3,277,92,20,11
+    PUSHBUTTON      "....",IDC_LOAD_POST_4,277,108,20,11
+    EDITTEXT        IDC_NAME_POST_0,161,39,109,15,ES_RIGHT | ES_AUTOHSCROLL,WS_EX_RTLREADING
+    EDITTEXT        IDC_NAME_POST_1,161,56,109,15,ES_RIGHT | ES_AUTOHSCROLL,WS_EX_RTLREADING
+    EDITTEXT        IDC_NAME_POST_2,161,73,109,15,ES_RIGHT | ES_AUTOHSCROLL,WS_EX_RTLREADING
+    EDITTEXT        IDC_NAME_POST_3,161,89,109,15,ES_RIGHT | ES_AUTOHSCROLL,WS_EX_RTLREADING
+    EDITTEXT        IDC_NAME_POST_4,161,107,109,15,ES_RIGHT | ES_AUTOHSCROLL,WS_EX_RTLREADING
+    EDITTEXT        IDC_NAME_POST_5,161,134,109,15,ES_RIGHT | ES_AUTOHSCROLL | ES_READONLY
+    LTEXT           "복사폴더",IDC_STATIC,121,136,37,12
+    PUSHBUTTON      "....",IDC_LOAD_POST_5,276,136,20,11
+    LTEXT           "와이어지름",IDC_STATIC,7,150,48,12
+    EDITTEXT        IDC_NAME_POST_6,63,146,26,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_NAME_POST_7,64,159,27,12,ES_RIGHT | ES_AUTOHSCROLL
+    LTEXT           "작은형상길이",IDC_STATIC,7,163,49,12
+    LTEXT           "오목TXT",IDC_STATIC,13,61,32,10
+    LTEXT           "오목 R",IDC_STATIC,18,75,25,10
+    GROUPBOX        "출력형식",IDC_STATIC,7,50,92,67
+    EDITTEXT        IDC_NAME_POST_8,51,59,43,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_NAME_POST_9,51,73,43,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_NAME_POST_10,52,87,43,12,ES_RIGHT | ES_AUTOHSCROLL
+    EDITTEXT        IDC_NAME_POST_11,52,101,43,12,ES_RIGHT | ES_AUTOHSCROLL
+    LTEXT           "볼록TXT",IDC_STATIC,15,89,32,10
+    LTEXT           "볼록 R",IDC_STATIC,19,100,25,10
+END
+
+IDD_LANG_SELECT DIALOGEX 0, 0, 200, 80
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "언어 선택 / Language Selection"
+FONT 9, "굴림", 400, 0, 0x81
+BEGIN
+    LTEXT           "언어 / Language:",IDC_STATIC_LANG_LABEL,7,14,60,10
+    COMBOBOX        IDC_COMBO_LANG,72,12,120,60,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    DEFPUSHBUTTON   "확인",IDOK,90,58,50,14
+    PUSHBUTTON      "취소",IDCANCEL,144,58,50,14
+END
+
+IDD_INI_HOTKEY DIALOGEX 0, 0, 316, 182
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_SYSMENU
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Custom1",IDC_HOTKEY_GRID,"MFCGridCtrl",WS_BORDER | WS_TABSTOP,7,7,309,168
+END
+
+IDD_LOCK_CHECK DIALOGEX 0, 0, 165, 53
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Lock"
+FONT 10, "Microsoft Sans Serif", 400, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,24,32,50,14
+    PUSHBUTTON      "취소",IDCANCEL,82,32,50,14
+    EDITTEXT        IDC_ED_LOCK,51,14,81,12,ES_PASSWORD | ES_AUTOHSCROLL
+    RTEXT           "시리얼 넘버",IDC_STATIC,5,17,42,11
+END
+
+IDD_REMOTE_SUPPORT DIALOGEX 0, 0, 260, 214
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "원격지원"
+FONT 9, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "상담원이 불러준 6자리 코드를 입력하고 [연결] 버튼을 누르세요.",IDC_REMOTE_STATUS,7,7,246,16
+    LTEXT           "접속 코드:",IDC_STATIC,7,30,42,10
+    EDITTEXT        IDC_REMOTE_CODE,52,28,148,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "복사",IDC_REMOTE_COPY,204,28,49,14
+    CONTROL         "원격제어 허용",IDC_REMOTE_ALLOW,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,50,120,10
+    PUSHBUTTON      "연결",IDC_REMOTE_START,7,66,50,14
+    PUSHBUTTON      "중지",IDC_REMOTE_STOP,61,66,50,14
+    PUSHBUTTON      "파일 보내기",IDC_REMOTE_SENDFILE,143,66,60,14
+    PUSHBUTTON      "닫기",IDC_REMOTE_CLOSE,204,66,49,14
+    LTEXT           "",IDC_REMOTE_PROGLABEL,7,86,246,10
+    CONTROL         "",IDC_REMOTE_PROGRESS,"msctls_progress32",WS_BORDER,7,98,246,12
+    LISTBOX         IDC_REMOTE_LOG,7,116,246,90,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_FLYOUTGRIDDLG DIALOG 0, 0, 320, 200
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "대화 상자"
+FONT 9, "MS Shell Dlg"
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,209,179,50,14
+    PUSHBUTTON      "취소",IDCANCEL,263,179,50,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 163
+        VERTGUIDE, 32
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 55
+    END
+
+    IDD_MY_LOG, DIALOG
+    BEGIN
+    END
+
+    IDD_PRINT_COLOR, DIALOG
+    BEGIN
+    END
+
+    IDD_PRINTDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 265
+        VERTGUIDE, 65
+        VERTGUIDE, 72
+        VERTGUIDE, 170
+        VERTGUIDE, 208
+        VERTGUIDE, 262
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 162
+    END
+
+    IDD_FILEOPENPREVIEW, DIALOG
+    BEGIN
+        LEFTMARGIN, 5
+        RIGHTMARGIN, 246
+        TOPMARGIN, 9
+        BOTTOMMARGIN, 149
+    END
+
+    IDD_INITSET, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 326
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 223
+    END
+
+    IDD_INITSET_WIRE, DIALOG
+    BEGIN
+        LEFTMARGIN, 8
+        RIGHTMARGIN, 309
+        VERTGUIDE, 8
+        VERTGUIDE, 48
+        VERTGUIDE, 88
+        VERTGUIDE, 218
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 175
+    END
+
+    IDD_INI_DRAW, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 313
+        VERTGUIDE, 68
+        VERTGUIDE, 151
+        VERTGUIDE, 236
+        VERTGUIDE, 252
+        VERTGUIDE, 276
+        VERTGUIDE, 295
+        TOPMARGIN, 7
+    END
+
+    IDD_MESSAGEBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 632
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 240
+    END
+
+    IDD_DLG_COLOR_PRT, DIALOG
+    BEGIN
+    END
+
+    IDD_INI_POST, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 309
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 175
+    END
+
+    IDD_INI_HOTKEY, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 309
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 175
+    END
+
+    IDD_LOCK_CHECK, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 158
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 46
+    END
+
+    IDD_FLYOUTGRIDDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 313
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 193
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDP_OLE_INIT_FAILED     "OLE를 초기화할 수 없습니다. OLE 라이브러리 버전이 올바른지 확인하십시오."
+END
+
+STRINGTABLE
+BEGIN
+    IDR_MAINFRAME           "\nMyCAM2\nMyCAM2\nMyCAM2 Files (*.emt)\n.emt\nMyCAM2.Document\nMyCAM2.Document"
+    ID_WINDOW_MANAGER       "창(&W)..."
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_APP_TITLE       "MyCAM2"
+    AFX_IDS_IDLEMESSAGE     "준비"
+END
+
+STRINGTABLE
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_NEW             "새 문서를 만듭니다.\n새로 만들기"
+    ID_FILE_OPEN            "기존 문서를 엽니다.\n열기"
+    ID_FILE_CLOSE           "활성 문서를 닫습니다.\n닫기"
+    ID_FILE_SAVE            "활성 문서를 저장합니다.\n저장"
+    ID_FILE_SAVE_AS         "활성 문서를 새 이름으로 저장합니다.\n다른 이름으로 저장"
+    ID_FILE_PAGE_SETUP      "인쇄 옵션을 변경합니다.\n페이지 설정"
+    ID_FILE_PRINT_SETUP     "프린터 및 인쇄 옵션을 변경합니다.\n인쇄 설정"
+    ID_FILE_PRINT           "활성 문서를 인쇄합니다.\n인쇄"
+    ID_FILE_PRINT_DIRECT    "현재 옵션을 사용하여 활성 문서를 인쇄합니다.\n빠른 인쇄"
+    ID_FILE_PRINT_PREVIEW   "전체 페이지를 표시합니다.\n인쇄 미리 보기"
+END
+
+STRINGTABLE
+BEGIN
+    ID_APP_ABOUT            "프로그램 정보, 버전 번호 및 저작권을 표시합니다.\n정보"
+    ID_APP_EXIT             "문서를 저장할지를 묻고 응용 프로그램을 끝냅니다.\n끝내기"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_MRU_FILE1       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE2       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE3       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE4       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE5       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE6       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE7       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE8       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE9       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE10      "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE11      "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE12      "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE13      "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE14      "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE15      "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE16      "현재 문서를 엽니다."
+END
+
+STRINGTABLE
+BEGIN
+    ID_NEXT_PANE            "다음 창으로 전환합니다.\n다음 창"
+    ID_PREV_PANE            "이전 창으로 전환합니다.\n이전 창"
+END
+
+STRINGTABLE
+BEGIN
+    ID_WINDOW_ARRANGE       "창의 아래쪽에 아이콘을 정렬합니다.\n아이콘 정렬"
+    ID_WINDOW_CASCADE       "창이 겹치도록 계단식으로 정렬합니다.\n계단식 창 배열"
+    ID_WINDOW_TILE_HORZ     "창이 겹치지 않도록 바둑판식으로 정렬합니다.\n바둑판식 창 배열"
+    ID_WINDOW_TILE_VERT     "창이 겹치지 않도록 바둑판식으로 정렬합니다.\n바둑판식 창 배열"
+    ID_WINDOW_SPLIT         "활성 창을 여러 개의 창으로 분할합니다.\n분할"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_CLEAR           "선택 영역을 지웁니다.\n지우기"
+    ID_EDIT_CLEAR_ALL       "모두 지웁니다.\n모두 지우기"
+    ID_EDIT_COPY            "선택 영역을 복사하여 클립보드에 넣습니다.\n복사"
+    ID_EDIT_CUT             "선택 영역을 잘라내어 클립보드에 넣습니다.\n잘라내기"
+    ID_EDIT_FIND            "지정한 텍스트를 찾습니다.\n찾기"
+    ID_EDIT_PASTE           "클립보드 내용을 삽입합니다.\n붙여넣기"
+    ID_EDIT_REPEAT          "마지막 작업을 반복합니다.\n반복"
+    ID_EDIT_REPLACE         "특정 텍스트를 다른 텍스트로 바꿉니다.\n바꾸기"
+    ID_EDIT_SELECT_ALL      "전체 문서를 선택합니다.\n모두 선택"
+    ID_EDIT_UNDO            "마지막 작업 실행을 취소합니다.\n실행 취소"
+    ID_EDIT_REDO            "이전에 실행 취소된 작업을 다시 실행합니다.\n다시 실행"
+END
+
+STRINGTABLE
+BEGIN
+    ID_VIEW_STATUS_BAR      "상태 표시줄을 표시하거나 숨깁니다.\n상태 표시줄 설정/해제"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_SCSIZE          "창 크기를 변경합니다."
+    AFX_IDS_SCMOVE          "창 위치를 변경합니다."
+    AFX_IDS_SCMINIMIZE      "창을 아이콘으로 축소합니다."
+    AFX_IDS_SCMAXIMIZE      "창을 전체 화면 크기로 확대합니다."
+    AFX_IDS_SCNEXTWINDOW    "다음 문서 창으로 전환합니다."
+    AFX_IDS_SCPREVWINDOW    "이전 문서 창으로 전환합니다."
+    AFX_IDS_SCCLOSE         "문서를 저장할 것인지 확인하고 활성 창을 닫습니다."
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_SCRESTORE       "창을 보통 크기로 복원합니다."
+    AFX_IDS_SCTASKLIST      "작업 목록을 활성화합니다."
+    AFX_IDS_MDICHILD        "이 창을 활성화합니다."
+END
+
+STRINGTABLE
+BEGIN
+    IDS_COMMAND_PROMPT      "Command"
+    IDS_STATUS_PANE1        "창 1"
+    IDS_STATUS_PANE2        "창 2"
+    IDS_TOOLBAR_STANDARD    "표준"
+    IDS_TOOLBAR_CUSTOMIZE   "사용자 지정..."
+END
+
+STRINGTABLE
+BEGIN
+    IDS_FILE_VIEW           "파일 뷰"
+    IDS_CLASS_VIEW          "클래스 뷰"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_EXPLORER            "탐색기"
+    IDS_EDIT_MENU           "편집"
+    IDS_EDIT_MENU2          "편집"
+END
+
+STRINGTABLE
+BEGIN
+    ID_LINETYPE             "선 종류를 지정합니다\n라인타잎"
+    ID_COLOR                "색깔을 지정합니다\n색깔"
+    ID_LAYER                "층을 설정합니다\n층"
+    ID_DUMMY_COMBO          "temp"
+    ID_DUMMY_LINEWIDTH      "선 굵기를 지정합니다"
+    ID_LAYER_SET            "층을 추가 삭제 합니다\n층설정"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TOOLBAR_EDIT_FLY    "편집"
+    IDS_TOOLBAR_DRAW_FLY    "그리기(Fly)"
+    IDS_LAYER_LINE          "라인타잎"
+    IDS_TOOLBAR_DRAW        "그리기"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_TOOLBAR_EDIT        "편집"
+    IDS_TOOLBAR_ARRAY       "복사및배열"
+    IDS_TOOLBAR_SNAP        "스넵"
+    IDS_TOOLBAR_MISC        "보조"
+    IDS_TOOLBAR_WIRE        "와이어"
+    IDS_TOOLBAR_TRIM        "편집"
+    IDS_TOOLBAR_WIREEDIT    "경로편집"
+    IDS_TOOLBAR_WIREINS     "경로삽입"
+    IDS_TOOLBAR_WIREMODI    "경로수정"
+    IDS_TOOLBAR_SELECT      "선택"
+    IDS_TOOLBAR_ITEMMASK    "요소마스크"
+    IDS_TOOLBAR_DIM         "치수"
+    IDS_TOOLBAR_TOOL        "도구"
+    IDS_TOOLTRACE           "트레이스"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_LTYPE_BYLAYER       "층"
+    IDS_LTYPE_CONTINOUS     "실선"
+    IDS_LTYPE_CENTER        "중심선"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_LTYPE_HIDDEN        "숨긴선"
+    IDS_LTYPE_DASH          "대시선"
+    IDS_LTYPEWIDTH_0        "0.1mm"
+    IDS_LTYPEWIDTH_1        "0.25mm"
+    IDS_LTYPEWIDTH_2        "0.5mm"
+    IDS_LTYPEWIDTH_3        "1.0mm"
+    IDS_LTYPEWIDTH_4        "1.25mm"
+    IDS_LTYPEWIDTH_5        "1.5mm"
+    IDS_LTYPEWIDTH_6        "1.75mm"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_PICTYPE_UNKNOWN "인쇄 미리 보기 모드를 닫습니다.\n미리 보기 취소"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_LTYPEWIDTH_7        "2.0mm"
+    IDS_LTYPECOLOR_0        "층색"
+    IDS_LTYPECOLOR_1        "블록색"
+    IDS_LTYPECOLOR_2        "흰색"
+    IDS_LTYPECOLOR_3        "빨강색"
+    IDS_LTYPECOLOR_4        "노랑색"
+    IDS_LTYPECOLOR_5        "초록색"
+    IDS_LTYPECOLOR_6        "하늘색"
+    IDS_LTYPECOLOR_7        "파랑색"
+    IDS_LTYPECOLOR_8        "분홍색"
+    IDS_LTYPECOLOR_9        "기타색.."
+    IDS_DXF_ERROR           "  파일은 DXF 형식이 아닙니다."
+END
+
+STRINGTABLE
+BEGIN
+    ID_DRAW_POINT           "점을 정의 합니다\n점(P)"
+    ID_DRAW_POINT_INC       "지정한 지점을 기준으로 상대값또는 각도로 점을 생성 합니다\n상대/각도점 (PI)"
+    ID_DRAW_POINT_MID       "두 요소의 중간 지점에 점을 생성 합니다\n중간점(PM)"
+    ID_DRAW_POINT_PER       "선택된 요소에 수직이고 지정한 길이만큼 떨어진 점을 생성 합니다\n수직점(PN)"
+    ID_DRAW_POINT_CEN       "원을 점으로 바꿉니다\n원->점(PC)"
+    ID_DRAW_LINE            "두점 직선을 정의 합니다\n두점선(L)"
+    ID_DRAW_LINE_EXT        "확장선을 정의 합니다\n확장선(LE)"
+    ID_DRAW_LINE_HORI       "수평선을 정의 합니다\n수평선(LH)"
+    ID_DRAW_LINE_VERT       "수직선을 정의 합니다\n수직선(LV)"
+    ID_DRAW_LINE_ANGLE      "각도선을 정의 합니다\n각도선(LA)"
+    ID_DRAW_LINE_PERPEN     "한 요소에 수직한 선을 정의 합니다\n직각선(LP)"
+    ID_DRAW_LINE_MIDDLE     "두 직선의 이등분 지점에 선을 정의 합니다\n이등분선(LM)"
+    ID_DRAW_LINE_ROTATE     "기준선을 회전한 선을 정의 합니다\n회전선(LR)"
+    ID_DRAW_LINE_ANGLE_TAN  "원에 접하고 각도를 아는 직선\n각도접원(LT)"
+    ID_DRAW_LINE_TAN2TAN    "두 원,원호에 접하는 직선을 그립나다.\n두접원직선(LTT)"
+    ID_DRAW_LINE_ANGLE_TAN_ST "원에 접하고 각도를 아는 직선\n각도접원(LN)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DRAW_LINE_PERPEN_FULL "한 요소에 수직한 선을 화면에 쫙차게 정의 합니다\n직각선(연장)(LNF)"
+    ID_DRAW_LINE_PT_TAN     "한점을 지나고 원에 접하는 직선\n한점접원직선(LT)"
+    ID_DRAW_CIR_CEN         "중심점과 지름을 알때\n중심원(C)"
+    ID_DRAW_CIR_3P          "세점을 지나는 원\n세점원(C3)"
+    ID_DRAW_CIR_3TAN        "3요소(직선,원,원호)에 접하는 원\n3접원(C3T)"
+    ID_DRAW_1P_TAN          "한 점을 지나고 요소에 접하는 원\n한점 접원(C1T)"
+    ID_DRAW_TAN_ON          "요소(직선,원,원호)상에 원의 중심이 있고 요소(직선,원,원호)에 접하는 원\n직선On원(CO)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DRAW_ARC_CEN         "중심점과 지름을 알때\n중심원호(AC)"
+    ID_DRAW_ARC_3P          "세점을 지나는 원호\n세점원호(A)"
+    ID_DRAW_ARC_2PR         "두점을 지나고 반지름을 알때\n두점R(AP)"
+    ID_DRAW_ARC_PR_TAN      "한 점을 지나고 원이나 직선에 접하는 원호\n접원호(AT)"
+    ID_SPLINE2ARC           "Spline을 원호로 만듭니다.\n자유곡선2원호"
+    ID_DRAW_ARC_2PR_TAN     "두 요소에 접하고 반지름을 아는 원호\n두접원호(ATT)"
+    ID_DRAW_RECT            "중심점과 가로세로 길이로 사각형을 정의 합니다\n중심사각(RC)"
+    ID_DRAW_RECT2           "두점 모서리를 연결하는 사각형을 정의 합니다\n두점사각(RP)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_EXTEND2         "경계를 기준으로 요소를 연장 합니다\n연장(ET)"
+    ID_EDIT_ARC2CIR         "원호를 원으로 변환 합니다\n원호->원"
+    ID_EDIT_QUADRANT        "두 요소에 엣지 경로 원호를 생성합니다 \n엣지원호(AE)"
+    ID_TRIM_OUT             "가장 가까운 요소와 만나는 점까지 남기고 나머지를 자동으로 없앤다.\n근접남기기(TI)"
+    ID_EDIT_PEDIT           "요소를 연결하여 다각형을 생성합니다\n폴리라인"
+    ID_EDIT_TEXT            "문자의 크기,각도를 편집합니다\n문자편집"
+    ID_EDIT_POLY2CIR        "다각형을 원으로 바꾼다\n다각형->원"
+    ID_EDIT_BREAK_2         "한점을 기준으로 요소를 두 개로 나눕니다\n나누기(BI)"
+    ID_DIVIDE_N             "요소를  n등분 합니다\nn등분(DI)"
+    ID_DRAW_EXPLODE         "여러개의 요소로 분해\n분해(EP)"
+    ID_TRIM_BOTH_CONTINUE   "선택한 두 요소를 연속적으로 연결합니다\n연속재단"
+    ID_OFFSET_POLY_REMOVE   "다각형을 간섭을 제거하며 옵셑합니다\n옵셑_간섭제거(OR)"
+    ID_EDIT_OFFSET_PT       "점을 기준으로 평행 이동 요소를 생성합니다\n옵셑점(OP)"
+    ID_EDIT_LOOPARC         "두 요소의 모서리 부분에 고리라운딩 합니다\n고리라운드(FL)"
+    ID_EDIT_JOIN            "두 직선,원호를 연결합니다\n연결(JN)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DRAW_TEXT            "문자를 생성 합니다.\n문자(TX)"
+    ID_DRAW_ELLIPSE         "중심점과 장단축 길이를 알때\n타원(ES)"
+    ID_DRAW_JANG_TAN        "중심점과 장단축 길이를 알때\n장공(접원)"
+    ID_DRAW_JANG_INT        "원지름과 높이를 알때\n장공(교점)"
+    ID_DRAW_LIFT            "반지름과 폭을 알때\n리프트"
+    ID_DRAW_PLOYGON         "원을 이용한 내,외접 다각형을 정의 합니다\n삼각(다각)형"
+    ID_DRAW_EJECTE          "섹션곡선으로 윤곽선을 정의 합니다\n윤곽선"
+    ID_DRAW_LINE_NOR        "한 요소에 수직한 선을 화면에 꽉 차게 정의 합니다\n직각선2"
+    ID_DRAW_SPLINE_FIT      "컨트롤 포인트를 지나는 자유곡선을 그립니다.\nSpline_Fit"
+    ID_DRAW_SPLINE_CTRL     "NURB 자유곡선을 그립니다.\nSpline_NURB"
+    ID_SUPER_GEAR           "인볼루트 기어를 정의 합니다\n기어(GE)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_FILLET          "두 요소의 모서리 부분에 제거하며 라운딩 합니다\n라운딩(F)"
+    ID_EDIT_OFFSET          "평행 이동 요소를 생성합니다\n옵셑(O)"
+    ID_EDIT_CHAMFER         "두 요소의 모서리 부분에 모따기를 합니다\n모따기(CF)"
+    ID_EDIT_ROUND           "두 요소의 모서리 부분에 라운딩을 합니다\n코너원호(FO)"
+    ID_OFFSET_POLY          "다각형을 독립 옵셑합니다\n옵셑독립(OI)"
+    ID_EDIT_FIL_ADJUST      "원호를 다시 라운딩 합니다\n라운딩2(FA)"
+    ID_TRIM_COPY            "두 경계 사이에 선택한 요소를 연장 복사 합니다\n경계복사"
+    ID_TRIM_REMAIN          "두 경계선 사이에 요소를 복사합니다\n근접복사"
+    ID_TRIM_BOTH            "선택한 두 요소를 연결합니다\n재단(T)"
+    ID_TRIM_ONE             "한 개의 경계선으로 요소를 자르거나 연장합니다.\n재단1(T1)"
+    ID_TRIM_TWO             "두 개의 경계선으로 요소를 자르거나 연장합니다.\n재단2(T2)"
+    ID_TRIM_IN              "가장 가까운 요소와 만나는 점까지 자동으로 없앤다.\n근접삭제(TO)"
+    ID_EDIT_BREAK           "하나의 요소를 두개로 나눕니다\n자르기(BK)"
+    ID_EDIT_EXTEND          "요소를 연장 합니다\n연장(EX)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PLANAR_FG_CONE       "원뿔 전개도를 그립니니다\n전개(원뿔)"
+    ID_PLANAR_FG_ELLIPSE    "타원 전개도를 그립니니다\n전개(타원)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PLANAR_FG_POLYGON    "다각형 전개도를 그립니니다\n전개(다각)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_MISC_ORG             "사용자 좌표계를 지정\n사용자좌표계(OG)"
+    ID_MISC_INFO            "요소 정보를 확인 합니다\n정보(I)"
+    ID_SUM_LENGTH           "선택된 도형들의 총 길이를 계산 합니다\n길이계산"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DIM_LINER            "두 점 사이의 수평수직 치수를 기입 합니다\n선형"
+    ID_DIM_HORI             "원점을 기준으로 수평,수직 치수를 기입합니다.\n수평수직"
+    ID_DIM_RAD              "원,원호의 반지름을 기입합니다\n반지름"
+    ID_DIM_ALIGNED          "두 점 사이의 거리를 기입 합니다\n정형"
+    ID_DIM_POINT            "점 좌표를 기입합니다\n점좌표"
+    ID_DIM_ANGLE            "두 직선 사이의 각도를 기입합니다\n각도"
+    ID_DIM_ARCLENGTH        "원호의 길이를 기입합니다\n호길이"
+    ID_DIM_DIA              "원의 지름을 기입합니다\n지름"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DIVIDE               "두 점 사이의 길이를 측정합니다\n길이측정(ME)"
+    ID_MISC_DEL             "요소를 삭제 합니다\n삭제(E)"
+    ID_LENGTH               "두 직선사이의 거리/각도를 확인한다\n직선거리(LG)"
+    ID_SUM_LENGTH_CL        "가공 경로 길이를 계산 합니다\n가공길이"
+    ID_CHANGE_COLOR         "요소의 색을 바꿉니다\n색바꾸기(CC)"
+    ID_CHANGE_LTYPE         "요소의 라인 타잎을 바꿉니다\n라인타잎"
+    ID_CHANGE_LAYER         "요소의 층(Layer)을 바꿉니다\n층이동"
+    ID_CHANGE_DIA           "선택한 원의 지름을 바꿉니다\n지름바꾸기"
+    ID_CHANGE_CIR_COL       "선택한 원의 지름과 같은 원의 색깔을 바꿉니다\n원색깔"
+    ID_CHANGE_ELE_PRO       "원본과 같은  색깔로 바꾼다\n특성일치(XC)"
+    ID_ZOOM_EXT             "모든 요소를 화면에 꽉 차게 보입니다\n자동확대(Alt+s)"
+    ID_ZOOM_PRE             "이전화면으로 되돌아 갑니다.\n이전화면(Alt+q)"
+    ID_ZOOM_WINDOW          "화면의 일부분을 확대 합니다\n부분확대(Alt+a)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DNC                  "NC데이타를 기계로 송수신 합니다\n송수신"
+    ID_EDIT_DUPLICATE       "선택한 요소들을 복사 합니다\n복사(CP)"
+    ID_EDIT_MIRROR          "선택항 요소들을 대칭 복사/이동 합니다\n대칭(MR)"
+    ID_EDIT_ROTATE          "선택한 요소들을 회전 복사/이동 합니다\n회전(RT)"
+    ID_EDIT_SCALE           "선택한 요소들을 확대/축소 시킵니다\n배율"
+    ID_EDIT_MOVE            "선택한 요소들을 이동 합니다\n이동(M)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_ARR_RECT        "선택한 요소들을 사각 배열 합니다\n사각배열"
+    ID_EDIT_MAGNETIC_COPY   "폴리라인을 요소에 붙게 복사합니다.\n자석복사"
+    ID_EDIT_MAGNETIC_VERIFY "겹친 요소의 유무를 확인합니다.\n겹칩검증"
+    ID_EDIT_ARR_ANGLE       "선택한 요소들을 각도 배열 합니다\n각도배열"
+    ID_EDIT_ARR_POLAR       "선택한 요소들을 원형 배열 합니다\n원형배열"
+    ID_CLIP_COPY            "클립보드에 복사 합니다\n클립복사"
+    ID_CLIP_PASTE           "클립보드에 있는 도형을 붙여넣기 합니다\n붙여넣기"
+    ID_BLOCK                "블록을 만듭니다\n블록"
+    ID_BLOCKINS             "블록을 삽입 합니다\n삽입"
+END
+
+STRINGTABLE
+BEGIN
+    ID_SEL_CLICK            "마우스로 요소를 선택 합니다\n하나"
+    ID_SEL_COLOR            "창틀안에 있는 요소중 원하는 색깔만 선택 합니다\n색깔"
+    ID_SEL_CHAIN            "연결된 요소를 선택합니다\n연결"
+    ID_SEL_WINDOW           "창 안에 있는 요소를 모두 선택 하빈다\n창문"
+    ID_SEL_OVERLAP          "기존 도현중 중복된 요소만 선택 한다\n중복"
+    ID_MASK_LINE            "직선을 선택 할 수 없습니다\n직선"
+    ID_MASK_CIRCLE          "원을 선택 할 수 없습니다\n원"
+    ID_MASK_ARC             "원호을 선택 할 수 없습니다\n원호"
+    ID_MASK_POINT           "점을 선택 할 수 없습니다\n점"
+    ID_MASK_PLOYLINE        "다각형을 선택 할 수 없습니다\n다각형"
+    ID_MASK_DIM             "치수을 선택 할 수 없습니다\n치수"
+END
+
+STRINGTABLE
+BEGIN
+    ID_MASK_TEXT            "문자을 선택 할 수 없습니다\n문자"
+    ID_MASK_SPLINE          "자유곡선을 선택 할 수 없습니다\n스프라인"
+    ID_SNAP_END             "요소의 끝점을 지정합니다\n끝  점(S1)"
+    ID_SNAP_MID             "요소의 중간점을 지정합니다\n중간점(S2)"
+    ID_SNAP_CEN             "요소의 중심점을 지정합니다\n중심점(S3)"
+    ID_SNAP_TAN             "요소의 접점을 지정합니다\n접  점(S4)"
+    ID_SNAP_INT             "요소의 교점을 지정합니다\n교점(S5)"
+    ID_SNAP_PER             "요소의 수직점을 지정합니다\n수직점(S6)"
+    ID_SNAP_QRT             "요소의 1/4점을 지정합니다\n1/4점(S7)"
+    ID_SNAP_NEAR            "가장 가까운 위치 선택\n근처점(S8)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_W_LINK_START         "처음 출발점을 지정 합니다\n처음출발점(WS)"
+    ID_W_LINK_START_UCS     "사용자 좌표와 시작점을 이동 합니다\n원점이동(WQ)"
+    ID_HARD2USB             "NC데이타를 USB로 복사 합니다\n화일복사"
+    ID_W_PROPERTY_LIST      "가공요소의 정보를 출력 합니다\n가공요소정보"
+    ID_CUT_CLOSE            "시작과 끝 요소가 같은 폐곡선이나 원   가공 경로 생성\n폐곡선(w)"
+    ID_CUT_CLOSE_COPY       "선택한 경로와 같은 조건으로 폐곡선 가공 경로를 생성 합니다\n폐곡선(복사)(wc)"
+    ID_WIRE_OPEN            "NC데이터를 불러 옵니다.\nNC불러오기(NL)"
+    ID_CUT_AUTO             "창을 이용하여 여러 곡선의 공구 경로를 생성합니다.\n그룹가공"
+    ID_COLOR_SET            "색깔조건을 지정합니다\n색깔조건(CS)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_MACRO_SIMULATE       "가공 경로를 따라 갑니다\n경로추적"
+    ID_WIRE_INFOR_SUMMARY   "가공정보를 출력 합니다\n옵셑출력"
+    ID_OFFSET_ON_OFF        "옵셋 경로 보기를 토글 방식으로 On/Off 합니다\n옵셋On/Off(OO)"
+    ID_CUT_4AXIS_C          "닫힌 형상을 4축 가공을 합니다.\n간편4축닫힘(4C)"
+    ID_CUT_4AXIS_O          "닫힌 형상을 4축 가공을 합니다.\n간편4축열림(4O)"
+    ID_W_AUTOZOOM           "선택한 경로를 화면에 확대/이전 합니다.\n경로확대(CW)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_CUT_CLOSE_COLOR      "시작과 끝 요소가 다른 열린 형상의 가공경로 생성.\n개곡선(WW)"
+    ID_CUT_4AXIS            "상하 요소 갯수가 같은 이형상을 가공합니다.\n4축가공(W4)"
+    ID_CUT_START            "드릴 가공 경로를 생성한다..\n드릴가공"
+    ID_W_MODI_PROPERTY      "가공 조건을 변경합니다\n가공속성(WP)"
+    ID_WIRE_MACH_SET        "기계를 선택합니다\n기계설정"
+    ID_SUPER_NC             "원,점 도형만 DXF 파일로 변환 합니다\n슈퍼데이타(SU)"
+    ID_WIRE_SAVE            "가공경로를 NC데이터로 변환합니다.\nNC데이터 생성(PP)"
+    ID_DATABASE             "가공경로를 거래명세표를 생성합니다\n거래명세서"
+    ID_CUT_OPEN_PER         "시작과 끝 요소가 다른 열린 형상의 가공경로 생성.\n개곡선-수직(WO)"
+    ID_REGEN_CL             "가공경로의 문자및화살표를 현재 비율에 맞게 그립니다\n경로Regen"
+    ID_REGEN_DRAW           "도형을 재배치 합니다\n도형재배치"
+    ID_NC_TRACE             "NC데이타를 따라 갑니다\nNC추적"
+    ID_OFFSET_DATA          "옵셑값을 지정합니다\n옵셑지정"
+END
+
+STRINGTABLE
+BEGIN
+    ID_CUT_TRACE            "요소를 하나씩 선택하여 가공 경로를 생성한다.\nTRACE가공"
+    ID_W_INSERT_TRACE       "경로 일부를 복사하여 피치만큼 삽입 합니다\n피치삽입"
+    ID_TRACE_INFOR          "가공경로 속성 표시\n확인"
+END
+
+STRINGTABLE
+BEGIN
+    ID_WATER_START          "처음 출발점을 지정 합니다\n처음출발점(WS)"
+    ID_WATER_NC_OPEN        "NC데이터를 불러 옵니다.\nNC불러오기"
+    ID_WATER_SAVE           "가공경로를 NC데이터로 변환합니다.\nNC데이터 생성(PP)"
+    ID_WATER_MACH_SET       "기계를 설정 합니다\n기계설정"
+    ID_WATER_CLOSE          "시작과 끝 요소가 같은 폐곡선이나 원   가공 경로 생성\n폐곡선(w)"
+    ID_WATER_OPEN           "시작과 끝 요소가 다른 열린 형상의 가공경로 생성.\n개곡선(WW)"
+    ID_WATER_CLOSE_OUT      "시작과 끝 요소가 같은 폐곡선이나 원의 버깥에서 가공 경로 생성\n폐곡선(wo)"
+    ID_WATERT_AUTO_CLOSE    "창을 이용하여 여러 곡선의 공구 경로를 생성합니다.\n그룹가공"
+    ID_WATER_INOUT          "시작과 끝 요소가 같은 폐곡선이나 원의 버깥/안쪽에서 가공 경로 생성\n폐곡선(wo)"
+    ID_WATER_MODI_PROPERTY  "가공 조건을 변경합니다\n가공속성(WP)"
+    ID_WATER_TRACE          "NC데이타를 검증 합니다\nNC추적"
+    ID_WATERT_AUTO_OPEN     "열린 형상의 경로를 생성합니다.\n그룹가공(오픈)"
+    ID_WATER_REPOSITION     "시작 위치를 변경 합니다\n위치변경"
+END
+
+STRINGTABLE
+BEGIN
+    ID_WATER_POST_CUT       "가공할 요소를 배치 합니다\n배치"
+    ID_WATER_CUT_CREAR      "새로운 가공 배치를 합니다\n배치삭제"
+    ID_WATER_CHANGE         "경로를 재배치 합니다\n재배치"
+END
+
+STRINGTABLE
+BEGIN
+    ID_ELE_PROPERTY_CHANGE  "한 요소의 속성(테이퍼,옷셑,..)을 바꿉니다\n속성바꾸기"
+    ID_W_INS_TRY            "코너를 수정 합니다\n코너제어"
+END
+
+STRINGTABLE
+BEGIN
+    ID_WIRE_CLEARALL        "모든 가공경로를 삭제 합니다\n경로모두삭제(WA)"
+    ID_W_REMOVEAT           "선택한 경로를 부분삭제 합니다\n부분삭제"
+    ID_DELETE_CL            "가공 경로를 삭제 합니다\n경로삭제(WE)"
+    ID_SHOWNO_CLELEMENT     "경로의 요소번호를 보여줍니다\n번호보기(SN)"
+    ID_DEL_CL_ORIGIN        "4축용 요소를 삭제 합니다.\n4축요소삭제(4D)"
+    ID_DELETE_CL_ZOOM       "가공 경로를 창으로 선택하여 삭제 합니다\n경로창틀삭제(WZ)"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_SAVE_ALL        "모두 저장 합니다\n모두저장"
+END
+
+STRINGTABLE
+BEGIN
+    ID_W_MODI_ARRAY         "가공경로를 사각 배열 복사합니다.\n경로사각배열"
+    ID_W_MODI_POLAR         "가공경로를 원형 배열 복사합니다.\n경로원형배열"
+    ID_W_MODI_LINE2RAPID    "직선 이송을 급송 이송으로 바꿉니다\nG00->G01"
+    ID_W_MODI_RAPID2LINE    "떨어져 있는 코어를 연결 합니다\n코어연결"
+    ID_W_MODI_ROTATE        "가공경로를 회전합니다.\n경로회전"
+    ID_RESET_ST_POINT       "시작점을 다른 위치로 지정합니다\n시작점변경"
+END
+
+STRINGTABLE
+BEGIN
+    ID_W_INSERT_PART        "경로 일부를 복사하여 삽입 합니다\n부분삽입"
+END
+
+STRINGTABLE
+BEGIN
+    ID_INI_SET              "초기 조건을 설정합니다\n초기설정"
+    ID_HIDE_EMT             "치수,문자 요소를 숨깁니다\n치수숨김"
+END
+
+STRINGTABLE
+BEGIN
+    ID_W_INSERT_BLOCK_CMD   "선택한 위치에 원하는 코드를 삽입합니다.\n코드삽입"
+    ID_W_OFFSET             "가공 경로의 정보를 화면에 출력 합니다\n가공정보"
+    ID_W_SPLIT_PUNCH        "펀치의 브릿지를 추가합니다\n브릿지추가"
+    ID_W_SQC_CHANGE_BRIDGE  "여러개의 브릿지 있는 펀치 순서 변경\n브릿지 순서변경"
+    ID_W_INSERT_ELE         "임의의 지점에 요소을 추가 합니다\n요소추가"
+    ID_W_INSERT_BLOCK       "1차 경로에만 블록을 삽입합니다\n블록삽입"
+    ID_W_INSERT_MANUAL      "선택한 위치에 코드를 삽입합니다\n수동삽입"
+    ID_W_CHANGE_BREAK       "결선 방법을 지정합니다\n결선방법"
+    ID_W_INSERT_BLOCK_4AXIS "4축용 요소를 추가합니다.\n4축요소추가(4B)"
+    ID_W_INS_RAPID          "급속 이송점을 삽입 합니다\n이동점삽입"
+    ID_W_MODI_LEAD          "펀치타잎 가공의 브릿지 위치를 변경 합니다\n브릿지위치"
+    ID_W_MODI_COPY          "가공조건을 복사합니다\n조건복사"
+    ID_W_MODI_SEQUENCE      "가공 순서를 변경 합니다\n순서바꾸기"
+    ID_W_MODI_CHG           "가공순서를 서로 바꿉니다\n서로바꾸기"
+    ID_W_MODI_END           "가공순서를 끝으로 보냅니다.\n끝으로"
+    ID_W_MODI_INS           "가공경로를 복사합니다.\n경로복사"
+END
+
+STRINGTABLE
+BEGIN
+    ID_W_MODI_REVERSE       "가공방향을 반대로 바꿉니다\n방향바꾸기"
+END
+
+STRINGTABLE
+BEGIN
+    ID_INDICATOR_SNAP       "snap"
+    ID_INDICATOR_COORD      "Coord"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DIM_SET              "치수기입 설정.\n치수설정"
+    ID_DIM_UPDATE           "기존 치수의 문자 높이를 수정합니다.\n치수수정"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_OPEN_DXF        "DXF 파일을 불러 옵니다\nDXF불러오기"
+    ID_EXPLODE              "홈 페이지로 연결합니다\n홈피"
+    ID_REMOTE_ONLINE        "원격서비스로 연결 합니다\n원격서비스"
+END
+
+STRINGTABLE
+BEGIN
+    ID_DLL_UPDATE           "2026 06 26 파일로 업데이트합니다\n업데이트"
+END
+
+STRINGTABLE
+BEGIN
+    ID_MODE_SNAP            "\n스넵모드(F3)"
+    ID_MODE_ORTHO           "\n직교모드(F8)"
+END
+
+STRINGTABLE
+BEGIN
+    IDR_EDIT_MAIN           "편집"
+END
+
+STRINGTABLE
+BEGIN
+    ID_PRINT_COLOR_SET      "프린터 색을 지정합니다."
+END
+
+#endif    // 한국어(대한민국) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// 영어(미국) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_IMAGES              BITMAP                  "res\\smallico.bmp"
+#endif    // 영어(미국) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE 18, 1
+#include "res\mycam2.rc2"  // Microsoft Visual C++ 이외의 다른 도구에서 편집한 리소스입니다.
+#include "l.KOR\afxres.rc"      // 표준 구성 요소
+#include "l.KOR\afxprint.rc"    // 인쇄 미리 보기 리소스
+#if !defined(_AFXDLL)
+#include "l.KOR\afxribbon.rc"        // MFC 리본 및 컨트롤 막대 리소스
+#endif
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

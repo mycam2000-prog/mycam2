@@ -1,0 +1,33 @@
+#pragma once
+#include "createclgroup_wire.h"
+
+class WIRE_EXPORT CCreateWireOpenCut : 	public CCreateCLGroup_Wire
+{
+public:
+	CCreateWireOpenCut(void);
+	virtual ~CCreateWireOpenCut(void);
+
+protected:
+	bool m_bClose,m_b1stpt;
+	double m_z1,m_z2,m_z5,m_htPd;
+	CDPoint * m_pPtst,* m_pPtend;
+	CCl_Group * m_pGroup;
+public:
+	int MakeToolPath(int nfix,CDPoint ptDir);
+	void FinishProcess(CCl_Group * pGrp,int nfix);
+	void InitSetCreateMessage();
+	void SetParamOpen(int dir,CDPoint ptStart,CDPoint ptApp,CDPoint ptDir,CDraw * pDraw1st,CDraw * pDraw2nd,BOOL bChain = TRUE);
+	int SetDiaCompensation(CDPoint ptBase,CDraw * pDraw1st);
+	BOOL SetInput(UINT nChar,LPCTSTR str);
+	BOOL LoadParameter();
+	BOOL ReStartChain(CCl_Group ** pGrp,CDraw * pEle_end);
+	BOOL CreateCLDataOpen(CCl_Group * pClGrp,CDPoint ptStart,CDPoint ptEnd,CDraw * pEntFirst,CDraw * pEntEnd,BOOL bChain = TRUE);
+
+	bool Escape(int mode=RT_ESC);
+	bool ReDraw(int mode=0);
+	void OnLButtonDown(UINT nFlags, CPoint pt);
+	void OnRButtonDown(UINT nFlags, CPoint point);
+	void OnMouseMove(UINT nFlags, CPoint point);
+	BOOL OnMouseWheel(UINT nFlags, short zDelta, CPoint pt);
+};
+

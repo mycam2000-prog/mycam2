@@ -1,0 +1,90 @@
+Recalc grid=5 size=(162,37) btnScr=(1527,534,1561,564) work=(130,130,1570,889) drop=(1562,534) pos=(1363,534) rEdge=1525 bEdge=571
+Recalc grid=5 size=(162,37) btnScr=(1527,534,1561,564) work=(130,130,1570,889) drop=(1363,534) pos=(1363,534) rEdge=1525 bEdge=571
+  afterSWP wnd=(1363,534,1525,571)
+  afterSWP wnd=(1363,534,1525,571)
+Recalc grid=5 size=(162,37) btnScr=(1527,534,1561,564) work=(130,130,1570,889) drop=(1363,534) pos=(1363,534) rEdge=1525 bEdge=571
+  afterSWP wnd=(1363,534,1525,571)
+Recalc grid=5 size=(162,109) btnScr=(1885,426,1919,456) work=(0,0,1920,1040) drop=(1920,426) pos=(1721,426) rEdge=1883 bEdge=535
+Recalc grid=5 size=(162,109) btnScr=(1885,426,1919,456) work=(0,0,1920,1040) drop=(1721,426) pos=(1721,426) rEdge=1883 bEdge=535
+  afterSWP wnd=(1721,426,1883,535)
+  afterSWP wnd=(1721,426,1883,535)
+Recalc grid=5 size=(162,109) btnScr=(1885,426,1919,456) work=(0,0,1920,1040) drop=(1721,426) pos=(1721,426) rEdge=1883 bEdge=535
+  afterSWP wnd=(1721,426,1883,535)
+Recalc grid=5 size=(131,37) btnScr=(1307,288,1341,318) work=(0,0,1920,1040) drop=(1306,318) pos=(1306,318) rEdge=1437 bEdge=355
+Recalc grid=5 size=(131,37) btnScr=(1307,288,1341,318) work=(0,0,1920,1040) drop=(1306,318) pos=(1306,318) rEdge=1437 bEdge=355
+  afterSWP wnd=(1306,318,1437,355)
+  afterSWP wnd=(1306,318,1437,355)
+Recalc grid=5 size=(131,37) btnScr=(1307,288,1341,318) work=(0,0,1920,1040) drop=(1306,318) pos=(1306,318) rEdge=1437 bEdge=355
+  afterSWP wnd=(1306,318,1437,355)
+Recalc grid=5 size=(162,73) btnScr=(1874,288,1908,318) work=(0,0,1920,1040) drop=(1873,318) pos=(1757,318) rEdge=1919 bEdge=391
+Recalc grid=5 size=(162,73) btnScr=(1874,288,1908,318) work=(0,0,1920,1040) drop=(1757,318) pos=(1757,318) rEdge=1919 bEdge=391
+  afterSWP wnd=(1757,318,1919,391)
+  afterSWP wnd=(1757,318,1919,391)
+Recalc grid=5 size=(162,73) btnScr=(1874,288,1908,318) work=(0,0,1920,1040) drop=(1757,318) pos=(1757,318) rEdge=1919 bEdge=391
+  afterSWP wnd=(1757,318,1919,391)
+Recalc grid=5 size=(162,73) btnScr=(1482,426,1516,456) work=(130,130,1570,889) drop=(1481,456) pos=(1407,456) rEdge=1569 bEdge=529
+Recalc grid=5 size=(162,73) btnScr=(1482,426,1516,456) work=(130,130,1570,889) drop=(1407,456) pos=(1407,456) rEdge=1569 bEdge=529
+  afterSWP wnd=(1407,456,1569,529)
+  afterSWP wnd=(1407,456,1569,529)
+Recalc grid=5 size=(162,73) btnScr=(1482,426,1516,456) work=(130,130,1570,889) drop=(1407,456) pos=(1407,456) rEdge=1569 bEdge=529
+  afterSWP wnd=(1407,456,1569,529)
+Recalc grid=5 size=(162,37) btnScr=(1527,534,1561,564) work=(130,130,1570,889) drop=(1562,534) pos=(1363,534) rEdge=1525 bEdge=571
+Recalc grid=5 size=(162,37) btnScr=(1527,534,1561,564) work=(130,130,1570,889) drop=(1363,534) pos=(1363,534) rEdge=1525 bEdge=571
+  afterSWP wnd=(1363,534,1525,571)
+  afterSWP wnd=(1363,534,1525,571)
+Recalc grid=5 size=(162,37) btnScr=(1527,534,1561,564) work=(130,130,1570,889) drop=(1363,534) pos=(1363,534) rEdge=1525 bEdge=571
+  afterSWP wnd=(1363,534,1525,571)
+Recalc grid=5 size=(162,73) btnScr=(1482,426,1516,456) work=(130,130,1570,889) drop=(1481,456) pos=(1407,456) rEdge=1569 bEdge=529
+Recalc grid=5 size=(162,73) btnScr=(1482,426,1516,456) work=(130,130,1570,889) drop=(1407,456) pos=(1407,456) rEdge=1569 bEdge=529
+  afterSWP wnd=(1407,456,1569,529)
+  afterSWP wnd=(1407,456,1569,529)
+Recalc grid=5 size=(162,73) btnScr=(1482,426,1516,456) work=(130,130,1570,889) drop=(1407,456) pos=(1407,456) rEdge=1569 bEdge=529
+  afterSWP wnd=(1407,456,1569,529)
+Recalc grid=5 size=(131,37) btnScr=(1448,426,1482,456) work=(130,130,1570,889) drop=(1447,456) pos=(1438,456) rEdge=1569 bEdge=493
+Recalc grid=5 size=(131,37) btnScr=(1448,426,1482,456) work=(130,130,1570,889) drop=(1438,456) pos=(1438,456) rEdge=1569 bEdge=493
+  afterSWP wnd=(1438,456,1569,493)
+  afterSWP wnd=(1438,456,1569,493)
+Recalc grid=5 size=(131,37) btnScr=(1448,426,1482,456) work=(130,130,1570,889) drop=(1438,456) pos=(1438,456) rEdge=1569 bEdge=493
+  afterSWP wnd=(1438,456,1569,493)
+Recalc grid=5 size=(162,37) btnScr=(1414,426,1448,456) work=(130,130,1570,889) drop=(1413,456) pos=(1407,456) rEdge=1569 bEdge=493
+Recalc grid=5 size=(162,37) btnScr=(1414,426,1448,456) work=(130,130,1570,889) drop=(1407,456) pos=(1407,456) rEdge=1569 bEdge=493
+  afterSWP wnd=(1407,456,1569,493)
+  afterSWP wnd=(1407,456,1569,493)
+Recalc grid=5 size=(162,37) btnScr=(1414,426,1448,456) work=(130,130,1570,889) drop=(1407,456) pos=(1407,456) rEdge=1569 bEdge=493
+  afterSWP wnd=(1407,456,1569,493)
+Recalc grid=5 size=(162,73) btnScr=(1516,426,1550,456) work=(130,130,1570,889) drop=(1515,456) pos=(1407,456) rEdge=1569 bEdge=529
+Recalc grid=5 size=(162,73) btnScr=(1516,426,1550,456) work=(130,130,1570,889) drop=(1407,456) pos=(1407,456) rEdge=1569 bEdge=529
+  afterSWP wnd=(1407,456,1569,529)
+  afterSWP wnd=(1407,456,1569,529)
+Recalc grid=5 size=(162,73) btnScr=(1516,426,1550,456) work=(130,130,1570,889) drop=(1407,456) pos=(1407,456) rEdge=1569 bEdge=529
+  afterSWP wnd=(1407,456,1569,529)
+Recalc grid=5 size=(162,37) btnScr=(1527,534,1561,564) work=(130,130,1570,889) drop=(1562,534) pos=(1363,534) rEdge=1525 bEdge=571
+Recalc grid=5 size=(162,37) btnScr=(1527,534,1561,564) work=(130,130,1570,889) drop=(1363,534) pos=(1363,534) rEdge=1525 bEdge=571
+  afterSWP wnd=(1363,534,1525,571)
+  afterSWP wnd=(1363,534,1525,571)
+Recalc grid=5 size=(162,37) btnScr=(1527,534,1561,564) work=(130,130,1570,889) drop=(1363,534) pos=(1363,534) rEdge=1525 bEdge=571
+  afterSWP wnd=(1363,534,1525,571)
+Recalc grid=5 size=(162,37) btnScr=(1527,700,1561,730) work=(130,130,1570,889) drop=(1562,700) pos=(1363,700) rEdge=1525 bEdge=737
+Recalc grid=5 size=(162,37) btnScr=(1527,700,1561,730) work=(130,130,1570,889) drop=(1363,700) pos=(1363,700) rEdge=1525 bEdge=737
+  afterSWP wnd=(1363,700,1525,737)
+  afterSWP wnd=(1363,700,1525,737)
+Recalc grid=5 size=(162,37) btnScr=(1527,700,1561,730) work=(130,130,1570,889) drop=(1363,700) pos=(1363,700) rEdge=1525 bEdge=737
+  afterSWP wnd=(1363,700,1525,737)
+Recalc grid=5 size=(162,73) btnScr=(1527,790,1561,820) work=(130,130,1570,889) drop=(1562,790) pos=(1363,790) rEdge=1525 bEdge=863
+Recalc grid=5 size=(162,73) btnScr=(1527,790,1561,820) work=(130,130,1570,889) drop=(1363,790) pos=(1363,790) rEdge=1525 bEdge=863
+  afterSWP wnd=(1363,790,1525,863)
+  afterSWP wnd=(1363,790,1525,863)
+Recalc grid=5 size=(162,73) btnScr=(1527,790,1561,820) work=(130,130,1570,889) drop=(1363,790) pos=(1363,790) rEdge=1525 bEdge=863
+  afterSWP wnd=(1363,790,1525,863)
+Recalc grid=5 size=(162,37) btnScr=(1527,700,1561,730) work=(130,130,1570,889) drop=(1562,700) pos=(1363,700) rEdge=1525 bEdge=737
+Recalc grid=5 size=(162,37) btnScr=(1527,700,1561,730) work=(130,130,1570,889) drop=(1363,700) pos=(1363,700) rEdge=1525 bEdge=737
+  afterSWP wnd=(1363,700,1525,737)
+  afterSWP wnd=(1363,700,1525,737)
+Recalc grid=5 size=(162,37) btnScr=(1527,700,1561,730) work=(130,130,1570,889) drop=(1363,700) pos=(1363,700) rEdge=1525 bEdge=737
+  afterSWP wnd=(1363,700,1525,737)
+Recalc grid=5 size=(162,37) btnScr=(1527,498,1561,528) work=(130,130,1570,889) drop=(1562,498) pos=(1363,498) rEdge=1525 bEdge=535
+Recalc grid=5 size=(162,37) btnScr=(1527,498,1561,528) work=(130,130,1570,889) drop=(1363,498) pos=(1363,498) rEdge=1525 bEdge=535
+  afterSWP wnd=(1363,498,1525,535)
+  afterSWP wnd=(1363,498,1525,535)
+Recalc grid=5 size=(162,37) btnScr=(1527,498,1561,528) work=(130,130,1570,889) drop=(1363,498) pos=(1363,498) rEdge=1525 bEdge=535
+  afterSWP wnd=(1363,498,1525,535)

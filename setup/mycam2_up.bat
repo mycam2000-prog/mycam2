@@ -1,0 +1,1 @@
+"C:\Program Files (x86)\NSIS\makensisw.exe" mycam2_upgrade.nsi

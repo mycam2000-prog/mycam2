@@ -1,0 +1,54 @@
+#pragma once
+#include "resource.h"
+#include "EditableListBox.h"
+
+#define		WM_APP_SET_CUT_MODE			( WM_APP + 04110 )
+enum MAIN_MAGNET { MAIN_NULL, MAIN_TOP, MAIN_RIGHT, MAIN_LEFT, MAIN_BOTTOM };
+enum NO_WCHD_MSG { CHANGE_THICK, SAVE_CND, SAVEAS_CND, CHANGE_CND,COPY_CND,PASTE_CND,LBUTTON_DLCLICK};
+// CWireChildDlg 대화 상자입니다.
+
+class CWireChildDlg : public CDialogEx
+{
+	DECLARE_DYNAMIC(CWireChildDlg)
+
+public:
+	CPoint m_ptOld;
+	CRect m_rect;
+
+	int m_nMagnetType,m_noRepeat;
+	TCHAR  *** m_pCutName;
+	CWireChildDlg(CWnd* pParent = NULL);   // 표준 생성자입니다.
+	virtual ~CWireChildDlg();
+
+// 대화 상자 데이터입니다.
+	enum { IDD = IDD_WIRE_NAME_LIST };
+	CEditableListBox m_ListEditable;
+
+protected:
+	virtual void DoDataExchange(CDataExchange* pDX);    // DDX/DDV 지원입니다.
+
+	DECLARE_MESSAGE_MAP()
+	int m_ncombo;
+	bool m_bCopy;
+
+public:
+	void SetSelectItem(int noCut,int noMat,int noThk);
+	void SetListBox(int no);
+	virtual BOOL OnInitDialog();
+	virtual void PostNcDestroy();
+//	afx_msg void OnWindowPosChanging(WINDOWPOS* lpwndpos);
+//	afx_msg void OnWindowPosChanged(WINDOWPOS* lpwndpos);
+	afx_msg LRESULT OnListBoxItemEdited(WPARAM wParam, LPARAM lParam);
+	afx_msg LRESULT OnChangeItem(WPARAM wParam, LPARAM lParam);
+	afx_msg LRESULT OnLButtonDbClick(WPARAM wParam, LPARAM lParam);
+	afx_msg void OnSelchangeList();
+	virtual BOOL PreTranslateMessage(MSG* pMsg);
+//	virtual void OnOK();
+	CComboBox m_ListInw;
+	CButton m_btn_Copy;
+	afx_msg void OnClickedCndCopy();
+	afx_msg void OnClickedWsetchdSaveas();
+	afx_msg void OnClickedWsetchdSave();
+	afx_msg void OnLButtonDblClk(UINT nFlags, CPoint point);
+	afx_msg void OnClickedCndPaste();
+};

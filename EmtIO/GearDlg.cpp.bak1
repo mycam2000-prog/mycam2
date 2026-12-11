@@ -1,0 +1,311 @@
+// GearDlg.cpp : implementation file.
+//
+
+#include "stdafx.h"
+#include "../mydraw/polyline.h"
+#include "../mydraw/line.h"
+#include "../mydraw/arc.h"
+
+#include "GearDlg.h"
+
+#include "afxdialogex.h"
+#include "LangApply.h"
+
+#include "global.h"
+#define DIG_MODI 3
+// CGearDlg dialog.
+
+IMPLEMENT_DYNAMIC(CGearDlg, CDialogEx)
+
+CGearDlg::CGearDlg(CPolyLine & pLine,int col,int lay,CWnd* pParent /*=NULL*/)
+	: CDialogEx(CGearDlg::IDD, pParent),m_pLine(pLine),m_col(col),m_lay(lay)
+{
+	m_dSm = 0.0;
+	m_dZm = 0;
+	m_dAdd = 0.0;
+	m_dck = 0.25;
+	m_dDen = 0.0;
+	m_iExtGear = 0;
+	m_dModi = 0.0;
+	m_dModule = 0.0;
+	m_dOverPinDia = 0.0;
+	m_dOverPinDist = 0.0;
+	m_dPCD = 0.0;
+	m_dAngle = 20.0;
+	m_dFr = 0.3;
+	m_nToothNo = 0;
+	m_nIncStep = 10;
+	m_iFactorType = 0;
+	m_dg = 0.0;
+}
+
+CGearDlg::~CGearDlg()
+{
+}
+
+void CGearDlg::DoDataExchange(CDataExchange* pDX)
+{
+	CDialogEx::DoDataExchange(pDX);
+	DDX_Text(pDX, IDC_BASETOOTH_LENGTH, m_dSm);
+	DDX_Text(pDX, IDC_BASETOOTH_NO, m_dZm);
+	DDX_Text(pDX, IDC_GEAR_ADDENDUM, m_dAdd);
+	DDX_Text(pDX, IDC_GEAR_CLEARANCE, m_dck);
+	DDX_Text(pDX, IDC_GEAR_DEDENDUM, m_dDen);
+	DDX_Radio(pDX, IDC_GEARTYPE, m_iExtGear);
+	DDX_Text(pDX, IDC_MODI_FACTOR, m_dModi);
+	DDX_Text(pDX, IDC_MODULE, m_dModule);
+	DDX_Text(pDX, IDC_OVERPIN_DIA, m_dOverPinDia);
+	DDX_Text(pDX, IDC_OVERPIN_DIST, m_dOverPinDist);
+	DDX_Text(pDX, IDC_PCDDIA, m_dPCD);
+	DDX_Text(pDX, IDC_PRESSUREANGLE, m_dAngle);
+	DDX_Text(pDX, IDC_ROOT_RADIUS, m_dFr);
+	DDX_Text(pDX, IDC_TOOTH_NO, m_nToothNo);
+	DDX_Text(pDX, IDC_GEARENT_NO, m_nIncStep);
+	DDV_MinMaxInt(pDX, m_nIncStep, 3, 100);
+	DDX_Radio(pDX, IDC_GEAR_DIR, m_iFactorType);
+	DDX_Text(pDX, IDC_BASEDIA, m_dg);
+}
+
+
+BEGIN_MESSAGE_MAP(CGearDlg, CDialogEx)
+	ON_EN_KILLFOCUS(IDC_TOOTH_NO, OnKillfocusToothNo)
+	ON_BN_CLICKED(IDC_GEAR_BASE, OnGearBase)
+	ON_BN_CLICKED(IDC_GEAR_OVER, OnGearOver)
+	ON_BN_CLICKED(IDC_GEAR_DIR, OnGearDir)
+	ON_BN_CLICKED(IDC_GEAR_CALCU, OnGearCalcu)
+END_MESSAGE_MAP()
+
+
+// CGearDlg message handlers.
+
+
+BOOL CGearDlg::OnInitDialog()
+{
+	CDialogEx::OnInitDialog();
+
+	// TODO:  Add extra initialization here.
+	GetDlgItem(IDC_BASETOOTH_NO)->EnableWindow(FALSE);
+	GetDlgItem(IDC_BASETOOTH_LENGTH)->EnableWindow(FALSE);
+
+	GetDlgItem(IDC_OVERPIN_DIA)->EnableWindow(FALSE);
+	GetDlgItem(IDC_OVERPIN_DIST)->EnableWindow(FALSE);
+//	GetDlgItem(IDC_GEARTYPE_INT)->EnableWindow(FALSE);
+
+	ApplyDialogLabels(this);
+	return TRUE;  // return TRUE unless you set the focus to a control
+	// EXCEPTION: OCX Property Pages should return FALSE.
+}
+void CGearDlg::OnKillfocusToothNo() 
+{
+	// TODO: Add your control notification handler code here
+	OnFirstCalculator();
+	m_dFr = m_dModule * 0.3;
+	UpdateData(FALSE);
+}
+
+void CGearDlg::OnFirstCalculator() 
+{
+	UpdateData();
+	m_dHelix = m_dHelix_d = 0.;
+	m_dalpha = m_dAngle * PI / 180.;
+	m_dAlpha_s = atan(tan(m_dalpha)/cos(m_dHelix));
+	m_dHelix_g = atan(tan(m_dHelix)/cos(m_dAlpha_s));
+	m_dPCD = (m_dModule * m_nToothNo) / cos(m_dHelix);
+	m_dg = (m_dModule * m_nToothNo) * cos(m_dalpha) / cos(m_dHelix_g);
+	m_dg = ROUNDING(m_dg,3);
+	m_rg = m_dg / 2.;
+	UpdateData(FALSE);
+}
+
+void CGearDlg::root_cir()    //  root circle radius
+{
+	UpdateData(TRUE);
+
+	switch(m_iExtGear)       
+	{
+		case 0 :
+		{
+        m_dAdd = (m_dPCD / 2.0 + (m_dModi + 1.0) * m_dModule) * 2.0;
+        m_dDen = m_dModule * (m_nToothNo / cos(m_dHelix)
+                  + 2.0 * m_dModi - 2.0 - 2.0 * m_dck);
+		}break;
+		case 1 :
+		{
+        m_dAdd = (m_dPCD / 2.0 - (m_dModi + 1.0) * m_dModule) * 2.0;
+        m_dDen = m_dModule * (m_nToothNo / cos(m_dHelix)
+                  + 2.0 * m_dModi + 2.0 + 2.0 * m_dck);
+		}break;
+	}
+//	m_drk = m_dAdd / 2.;  //base circle radius
+	m_drr = m_dDen/2.;
+	UpdateData(FALSE);
+	return;
+}
+
+void CGearDlg::OnGearBase() 
+{
+	// TODO: Add your control notification handler code here
+  CWnd* pWnd;
+	pWnd = GetDlgItem(IDC_BASETOOTH_NO);
+	pWnd->EnableWindow(TRUE);
+	pWnd = GetDlgItem(IDC_BASETOOTH_LENGTH);
+	pWnd->EnableWindow(TRUE);
+
+	pWnd = GetDlgItem(IDC_OVERPIN_DIA);
+	pWnd->EnableWindow(FALSE);
+	pWnd = GetDlgItem(IDC_OVERPIN_DIST);
+	pWnd->EnableWindow(FALSE);
+	pWnd = GetDlgItem(IDC_MODI_FACTOR);
+	pWnd->EnableWindow(FALSE);
+}
+
+void CGearDlg::OnGearOver() 
+{
+	// TODO: Add your control notification handler code here
+  CWnd* pWnd;
+	pWnd = GetDlgItem(IDC_OVERPIN_DIA);
+	pWnd->EnableWindow(TRUE);
+	pWnd = GetDlgItem(IDC_OVERPIN_DIST);
+	pWnd->EnableWindow(TRUE);
+
+	pWnd = GetDlgItem(IDC_BASETOOTH_NO);
+	pWnd->EnableWindow(FALSE);
+	pWnd = GetDlgItem(IDC_BASETOOTH_LENGTH);
+	pWnd->EnableWindow(FALSE);
+	pWnd = GetDlgItem(IDC_MODI_FACTOR);
+	pWnd->EnableWindow(FALSE);
+}
+
+void CGearDlg::OnGearDir() 
+{
+	// TODO: Add your control notification handler code here
+  CWnd* pWnd;
+	pWnd = GetDlgItem(IDC_MODI_FACTOR);
+	pWnd->EnableWindow(TRUE);
+
+	pWnd = GetDlgItem(IDC_OVERPIN_DIA);
+	pWnd->EnableWindow(FALSE);
+	pWnd = GetDlgItem(IDC_OVERPIN_DIST);
+	pWnd->EnableWindow(FALSE);
+
+	pWnd = GetDlgItem(IDC_BASETOOTH_NO);
+	pWnd->EnableWindow(FALSE);
+	pWnd = GetDlgItem(IDC_BASETOOTH_LENGTH);
+	pWnd->EnableWindow(FALSE);
+
+	pWnd = GetDlgItem(IDC_GEAR_ADDENDUM);
+	pWnd->EnableWindow(FALSE);
+	pWnd = GetDlgItem(IDC_GEAR_DEDENDUM);
+	pWnd->EnableWindow(FALSE);
+	pWnd = GetDlgItem(IDOK);
+	pWnd->EnableWindow(FALSE);
+}
+
+double CGearDlg::inv(double x)
+{
+	return(tan(x) -x );
+}  // Involute Function
+double CGearDlg::invr(double x)
+{
+	double co,ta;
+	co = acos(1./x);
+	ta = inv(co);
+	return ta;
+}  // Polar Involute Function
+
+void CGearDlg::Input_Modi_Factor()
+{
+}
+
+//  root circle radius
+void CGearDlg::Base_Tangent() 
+{
+	return;
+}
+
+
+void CGearDlg::Over_pin() 
+{
+	// TODO: Add your control notification handler code here
+	return;
+}
+
+
+void CGearDlg::OnGearCalcu() 
+{
+	// TODO: Add your control notification handler code here
+	return;	
+}
+void CGearDlg::tooth_angle()   // tooth angle calculation
+{
+	switch(m_iExtGear)
+	{
+		case 0:
+		{
+			m_dChi = ((PI -  4.0*m_dModi_Factor*tan(m_dAlpha_s) ) / m_nToothNo) - 2.0*inv(m_dAlpha_s);
+			double aa = 4.0*m_dModi_Factor*tan(m_dAlpha_s);
+			double bb = inv(m_dAlpha_s);
+			double phink = acos(m_rg/m_drk);
+			m_dsigma = PI/m_nToothNo - m_dChi/2.0 - invr(m_drk/m_rg);   // half tooth space angle 1/2
+			m_dtooth_half = m_dsigma + invr(m_drk/m_rg);                // half of tooth thickness: tooth space/2 + involute )
+		}break;
+		case 1:
+			{
+				m_dthetag = ( PI + 4.0*m_dModi_Factor*tan(m_dAlpha_s) ) / m_nToothNo + 2.0*inv(m_dAlpha_s);
+										// tooth space angle at pitch point
+			  m_dsigma = m_dthetag/2. - invr(m_drr/m_rg);			// root circle tooth space half angle 1/2
+			  m_dS_thetag = ( 2.*PI/m_nToothNo - m_dthetag )/2.;
+	        								// pitch circle arc tooth space, half 1/2
+			}break;
+	}
+}
+
+void CGearDlg::OnOK()
+{
+	// TODO: Add your specialized code here and/or call the base class.
+	UpdateData(TRUE);
+/*
+	OnFirstCalculator();
+
+	m_rg = m_dg / 2.;
+	m_drk  = m_dAdd / 2.;
+	m_drr  = m_dDen / 2.;
+	m_dModi_Factor = m_dModi;
+	tooth_angle();
+
+	if(m_iExtGear == 0)
+	{
+		if((m_drk-m_rg) < 0.05)
+		{
+			AfxMessageBox(_T("Too large addendum diameter."));
+			return;
+		}
+	}
+	else
+	{
+		if((m_rg - m_drk) < 0.05)
+		{
+			AfxMessageBox(_T("Too large addendum diameter."));
+			return;
+		}
+	}
+*/
+    m_spec.bInternalGear  = m_iExtGear;
+    m_spec.dModule        = m_dModule;
+    m_spec.nTeeth         = m_nToothNo;
+    m_spec.dPressureAngle = m_dAngle;
+    m_spec.dClearance     = m_dck;
+    m_spec.dShiftCoeff    = m_dModi;
+    m_spec.dRootFilletR   = m_dFr;
+    m_spec.nCurveSegments = m_nIncStep;
+    m_spec.dPitchDiam     = m_dPCD;
+    m_spec.dBaseDiam      = m_dg;
+    m_spec.dAddendum      = m_dAdd;
+    m_spec.dDedendum      = m_dDen;
+    m_spec.dSpanTeeth     = m_dZm;
+    m_spec.dSpanThickness = m_dSm;
+    m_spec.dOverPinDiam   = m_dOverPinDia;
+    m_spec.dOverPinDist   = m_dOverPinDist;
+
+	CDialogEx::OnOK();
+}

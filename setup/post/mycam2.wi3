@@ -1,0 +1,52 @@
+MYCAM 60
+기본^테이퍼^시작파기^오목파기^볼록라운딩^볼록-엣지^브릿지남기기^오목파기-2^기본-띠제거^코너R줄이기^
+분리전멈춤^Item 011^Item 012^Item 013^Item 014^Item 015^Item 016^Item 017^Item 018^Item 019^
+오픈R-R^오픈L-L^Item 022^Item 023^Item 024^Item 025^Item 026^Item 027^Item 028^Item 029^
+Item 030^Item 031^Item 032^Item 033^오픈E-E^오픈R-R^Item 036^Item 037^Item 038^Item 039^
+Item 040^Item 041^Item 042^Item 043^Item 044^Item 045^Item 046^Item 047^Item 048^Item 049^
+기본^m2^DIE 맞춤핀 81 82 떼어내기^DIE 맞춤핀 81 82^20T 홈 INSERT 2차^30T 홈 INSERT 2차^40T 홈 INSERT 2차^50T 홈 INSERT 2차^60T 홈 INSERT 2차^70T 홈 INSERT 2차^
+80T 홈 INSERT 2차^90T 홈 INSERT 2차^Item 112^자동지그^신일^Item 115^Item 116^Item 117^Item 118^Item 119^
+40T PUNCH 2차^펀치-매달기^Item 122^Item 123^Item 124^Item 125^Item 126^Item 127^Item 128^Item 129^
+Item 130^Item 131^Item 132^Item 133^Item 134^Item 135^Item 136^Item 137^Item 138^2파이 달(81 46)^
+25T TA 1.0 2차 완성^Item 141^Item 142^Item 143^Item 144^PUN 2 3^10T PAD 자동^PAD 홈 자동^PAD 속형상 달 65^20T PAD 자동^
+30T PUN 5 6 7 (자동)^20T PUN 5 6 7(자동)^30T 지그 8 9 10(자동)^30T 기준홀 달 61 68 69^20T 기준홀 달 61 68 69^30T 홈 PUN 1 2 3 (자동)^다이 75 76 77 (자동)^다이 75 78 79 (자동)^다이 75 76 77^다이 75 78 79^
+다이 75 76 77 (떼어내기)^다이 75 78 79 (떼어내기)^다이 TAPER 후 56 57^다이 TAPER 후 58 59^다이 TAPER 후 68 69^다이 TAPER 후 70 71^다이 TAPER 후 72 73^다이 역TAPER 후 56 57^다이 역TAPER 후 58 59^다이 역TAPER 후 68 69^
+다이 역TAPER 후 70 71^다이 역TAPER 후 72 73^1.5파이 가이드 달 107 108^2.0파이 가이드 달 68 69^2.5파이 이상 가이드 달 45 46^2.3파이까지 달 TA 105 106^2.3파이까지 달역TA 105 106^2.5이상 달 TA 107 108^2.5이상 달 역 TA 107 108^30T PU 작은것 51 52 53^
+25T 속형상 달 68 69^5T 301 302 303 무인^Item 232^Item 233^Item 234^Item 235^Item 236^Item 237^Item 238^20T 홈 3차 무인^
+Item 240^Item 241^Item 242^Item 243^Item 244^Item 245^Item 246^Item 247^Item 248^연결가공^
+35T PU 4차 무인^INSERT 4차 무인^20T PU 4차 무인^30T PU 4차 무인^10T PU 4차 무인^65T PU 301~304^30T PU 1 2 3 4^30T JIG 1 2 9 10 무인^ST 81 32 33 3차 녹임^30T PU 작은것 52 53 무인^
+20T 기준홀 3차^25T PU 1 2 3 4 무인^25T 속형상 1 2 68 69^25T TA 0.5도 68 69^20T TA 0.5도 68 69 무인^20T TA 0.5도 달 68 69^30T 0.15 301304 PU^20T 속형상 1 2 68 69^Item 318^Item 319^
+Item 320^펀치-송병국^Item 322^Item 323^Item 324^Item 325^Item 326^Item 327^Item 328^Item 329^
+Item 330^Item 331^Item 332^Item 333^Item 334^Item 335^Item 336^Item 337^Item 338^Item 339^
+Item 340^Item 341^Item 342^Item 343^Item 344^Item 345^Item 346^Item 347^Item 348^Item 349^
+INSERT 5차 무인^PUNCH 5차 무인^홀 5차 달팽이^25T 역TA 68 69 무인^Item 404^Item 405^Item 406^Item 407^Item 408^Item 409^
+Item 410^Item 411^Item 412^Item 413^Item 414^Item 415^Item 416^Item 417^Item 418^Item 419^
+Item 420^Item 421^Item 422^Item 423^Item 424^Item 425^Item 426^Item 427^Item 428^Item 429^
+Item 430^Item 431^Item 432^Item 433^Item 434^Item 435^Item 436^Item 437^Item 438^Item 439^
+Item 440^Item 441^Item 442^Item 443^Item 444^Item 445^Item 446^Item 447^Item 448^TAPER 3차 녹임 68 69^
+Item 500^Item 501^Item 502^Item 503^Item 504^Item 505^Item 506^Item 507^Item 508^Item 509^
+Item 510^Item 511^Item 512^Item 513^Item 514^Item 515^Item 516^Item 517^Item 518^Item 519^
+Item 520^Item 521^Item 522^Item 523^Item 524^Item 525^Item 526^Item 527^Item 528^Item 529^
+Item 530^Item 531^Item 532^Item 533^Item 534^Item 535^Item 536^Item 537^Item 538^Item 539^
+Item 540^Item 541^Item 542^Item 543^Item 544^Item 545^Item 546^Item 547^Item 548^Item 549^
+Item 600^Item 601^Item 602^Item 603^Item 604^Item 605^Item 606^Item 607^Item 608^Item 609^
+Item 610^Item 611^Item 612^Item 613^Item 614^Item 615^Item 616^Item 617^Item 618^Item 619^
+Item 620^Item 621^Item 622^Item 623^Item 624^Item 625^Item 626^Item 627^Item 628^Item 629^
+Item 630^Item 631^Item 632^Item 633^Item 634^Item 635^Item 636^Item 637^Item 638^Item 639^
+Item 640^Item 641^Item 642^Item 643^Item 644^Item 645^Item 646^Item 647^Item 648^Item 649^
+Item 700^Item 701^Item 702^Item 703^Item 704^Item 705^Item 706^Item 707^Item 708^Item 709^
+Item 710^Item 711^Item 712^Item 713^Item 714^Item 715^Item 716^Item 717^Item 718^Item 719^
+Item 720^Item 721^Item 722^Item 723^Item 724^Item 725^Item 726^Item 727^Item 728^Item 729^
+Item 730^Item 731^Item 732^Item 733^Item 734^Item 735^Item 736^Item 737^Item 738^Item 739^
+Item 740^Item 741^Item 742^Item 743^Item 744^Item 745^Item 746^Item 747^Item 748^Item 749^
+Item 800^Item 801^Item 802^Item 803^Item 804^Item 805^Item 806^Item 807^Item 808^Item 809^
+Item 810^Item 811^Item 812^Item 813^Item 814^Item 815^Item 816^Item 817^Item 818^Item 819^
+Item 820^Item 821^Item 822^Item 823^Item 824^Item 825^Item 826^Item 827^Item 828^Item 829^
+Item 830^Item 831^Item 832^Item 833^Item 834^Item 835^Item 836^Item 837^Item 838^Item 839^
+Item 840^Item 841^Item 842^Item 843^Item 844^Item 845^Item 846^Item 847^Item 848^Item 849^
+기본^Item 901^Item 902^Item 903^Item 904^Item 905^Item 906^Item 907^Item 908^Item 909^
+Item 910^Item 911^Item 912^Item 913^Item 914^Item 915^Item 916^Item 917^Item 918^Item 919^
+Item 920^Item 921^Item 922^Item 923^Item 924^Item 925^Item 926^Item 927^Item 928^Item 929^
+Item 930^Item 931^Item 932^Item 933^Item 934^Item 935^Item 936^Item 937^Item 938^Item 939^
+Item 940^Item 941^Item 942^Item 943^Item 944^Item 945^Item 946^Item 947^Item 948^Item 949^
+

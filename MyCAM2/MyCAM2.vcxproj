@@ -1,0 +1,384 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{8062B4A5-1F32-4A27-9F2F-74CD4E72A4E0}</ProjectGuid>
+    <RootNamespace>MyCAM2</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <TargetName>$(ProjectName)d</TargetName>
+    <LibraryPath>..\debug;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <LibraryPath>..\release;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_CRT_SECURE_NO_WARNINGS;_DEBUG;_WIRE_;%(PreprocessorDefinitions);_CRT_NON_CONFORMING_SWPRINTFS</PreprocessorDefinitions>
+      <DisableSpecificWarnings>4005</DisableSpecificWarnings>
+      <AdditionalIncludeDirectories>../Interface/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <StackReserveSize>
+      </StackReserveSize>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <PreBuildEvent>
+      <Command>
+      </Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;_WIRE_;%(PreprocessorDefinitions);_CRT_NON_CONFORMING_SWPRINTFS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>../Interface/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    <DebugInformationFormat></DebugInformationFormat></ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram1.cd" />
+    <None Include="ReadMe.txt" />
+    <None Include="res\array_256.bmp" />
+    <None Include="res\biglogoGray.bmp" />
+    <None Include="res\bitmap1.bmp" />
+    <None Include="res\bitmap2.bmp" />
+    <None Include="res\bitmap3.bmp" />
+    <None Include="res\bitmap5.bmp" />
+    <None Include="res\black.ico" />
+    <None Include="res\blue.ico" />
+    <None Include="res\bmp00001.bmp" />
+    <None Include="res\bmp00002.bmp" />
+    <None Include="res\classview.bmp" />
+    <None Include="res\classview_hc.bmp" />
+    <None Include="res\class_view.ico" />
+    <None Include="res\class_view_hc.ico" />
+    <None Include="res\dimension.bmp" />
+    <None Include="res\drawmain.bmp" />
+    <None Include="res\draw_257.bmp" />
+    <None Include="res\draw_arc_sub.bmp" />
+    <None Include="res\draw_cir_sub.bmp" />
+    <None Include="res\draw_dim_sub.bmp" />
+    <None Include="res\draw_line_sub.bmp" />
+    <None Include="res\draw_point_sub.bmp" />
+    <None Include="res\draw_polygon_sub.bmp" />
+    <None Include="res\edittrim.bmp" />
+    <None Include="res\edittrim_sub.bmp" />
+    <None Include="res\edit_copy_sub.bmp" />
+    <None Include="res\edit_extend_sub.bmp" />
+    <None Include="res\edit_fillet_sub.bmp" />
+    <None Include="res\edit_main.bmp" />
+    <None Include="res\explorer.bmp" />
+    <None Include="res\explorer_hc.bmp" />
+    <None Include="res\fileview.bmp" />
+    <None Include="res\fileview_hc.bmp" />
+    <None Include="res\file_view.ico" />
+    <None Include="res\file_view_hc.ico" />
+    <None Include="res\gray.ico" />
+    <None Include="res\green.ico" />
+    <None Include="res\icmonitor.ico" />
+    <None Include="res\icon1.ico" />
+    <None Include="res\icon2.ico" />
+    <None Include="res\icon3.ico" />
+    <None Include="res\IMAGESEL.BMP" />
+    <None Include="res\itemmask.bmp" />
+    <None Include="res\layerlinetype.bmp" />
+    <None Include="res\linecolor.bmp" />
+    <None Include="res\linetype.bmp" />
+    <None Include="res\linetype_hc.bmp" />
+    <None Include="res\linewidth.bmp" />
+    <None Include="res\menuimages.bmp" />
+    <None Include="res\menuimages_hc.bmp" />
+    <None Include="res\monitor.ico" />
+    <None Include="res\MyCAM2-1.ico" />
+    <None Include="res\new_splash.bmp" />
+    <None Include="res\new_splash_small.bmp" />
+    <None Include="res\onoff.bmp" />
+    <None Include="res\pink.ico" />
+    <None Include="res\point_sub.bmp" />
+    <None Include="res\sky.ico" />
+    <None Include="res\smallico.bmp" />
+    <None Include="res\sort.bmp" />
+    <None Include="res\sort_hc.bmp" />
+    <None Include="res\MyCAM2.ico" />
+    <None Include="res\MyCAM2.rc2" />
+    <None Include="res\MyCAM2Doc.ico" />
+    <None Include="res\splash.bmp" />
+    <None Include="res\Toolbar.bmp" />
+    <None Include="res\toolbar1.bmp" />
+    <None Include="res\toolbar2.bmp" />
+    <None Include="res\Toolbar256.bmp" />
+    <None Include="res\toolbar3.bmp" />
+    <None Include="res\tooldraw.bmp" />
+    <None Include="res\toolTrace.bmp" />
+    <None Include="res\toolwire_ins.bmp" />
+    <None Include="res\tool_misc.bmp" />
+    <None Include="res\tool_sel.bmp" />
+    <None Include="res\tool_sna.bmp" />
+    <None Include="res\tool_snap.bmp" />
+    <None Include="res\tool_tool.bmp" />
+    <None Include="res\tool_waterjet.bmp" />
+    <None Include="res\tool_water_misc.bmp" />
+    <None Include="res\tool_wir.bmp" />
+    <None Include="res\tool_wire.bmp" />
+    <None Include="res\wireeidt.bmp" />
+    <None Include="res\wireinsert.bmp" />
+    <None Include="res\wiremodi_sub.bmp" />
+    <None Include="res\wire_app.bmp" />
+    <None Include="res\wire_main.bmp" />
+    <None Include="res\wire_make_sub.bmp" />
+    <None Include="res\wire_mod.bmp" />
+    <None Include="res\wire_modify.bmp" />
+    <None Include="res\wire_rct.bmp" />
+    <None Include="res\wire_sub.bmp" />
+    <None Include="res\WORK_AREA.bmp" />
+    <None Include="res\zoom_256.bmp" />
+    <None Include="UserImages.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\GridCtrl_src\CellRange.h" />
+    <ClInclude Include="..\GridCtrl_src\GridCell.h" />
+    <ClInclude Include="..\GridCtrl_src\GridCellBase.h" />
+    <ClInclude Include="..\GridCtrl_src\GridCtrl.h" />
+    <ClInclude Include="..\GridCtrl_src\GridDropTarget.h" />
+    <ClInclude Include="..\GridCtrl_src\InPlaceEdit.h" />
+    <ClInclude Include="..\GridCtrl_src\MemDC.h" />
+    <ClInclude Include="..\GridCtrl_src\TitleTip.h" />
+    <ClInclude Include="ChildFrm.h" />
+    <ClInclude Include="CmdAlias.h" />
+    <ClInclude Include="CrashRecovery.h" />
+    <ClInclude Include="ClassView.h" />
+    <ClInclude Include="ColorPrtIO.h" />
+    <ClInclude Include="DefaultColourPicker.h" />
+    <ClInclude Include="DIB.H" />
+    <ClInclude Include="DIB2.H" />
+    <ClInclude Include="DIBStatic.h" />
+    <ClInclude Include="DllUpdater.h" />
+    <ClInclude Include="DwgConvert.h" />
+    <ClInclude Include="DxfLoadThread.h" />
+    <ClInclude Include="DwgProgressDlg.h" />
+    <ClInclude Include="NcListBar.h" />
+    <ClInclude Include="RemoteHost.h" />
+    <ClInclude Include="RemoteSupportDlg.h" />
+    <ClInclude Include="..\Remote\RemoteProtocol.h" />
+    <ClInclude Include="..\Remote\RemoteNet.h" />
+    <ClInclude Include="..\Remote\RemoteImage.h" />
+    <ClInclude Include="..\Remote\RemoteIni.h" />
+    <ClInclude Include="..\Remote\RemoteFirewall.h" />
+    <ClInclude Include="..\Remote\RemoteMatch.h" />
+    <ClInclude Include="DNCComm.h" />
+    <ClInclude Include="FileView.h" />
+    <ClInclude Include="GenericPicker.h" />
+    <ClInclude Include="GLCamera.h" />
+    <ClInclude Include="GLView.h" />
+    <ClInclude Include="HotkeyDlg.h" />
+    <ClInclude Include="ImageSelMfcBar.h" />
+    <ClInclude Include="MyMainToolBar.h" />
+    <ClInclude Include="IniDrawSetDlg.h" />
+    <ClInclude Include="InitSetDlg.h" />
+    <ClInclude Include="IniWirePost.h" />
+    <ClInclude Include="IniWireSetDlg.h" />
+    <ClInclude Include="InputEdit.h" />
+    <ClInclude Include="jxglTracker.h" />
+    <ClInclude Include="LangApply.h" />
+    <ClInclude Include="LangManager.h" />
+    <ClInclude Include="..\Interface\VC\LangSatellite.h" />
+    <ClInclude Include="LangSelectDlg.h" />
+    <ClInclude Include="LockCheckDlg.h" />
+    <ClInclude Include="LogListBox.h" />
+    <ClInclude Include="MachineArray.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="MessageBoxDlg.h" />
+    <ClInclude Include="MyBarView.h" />
+    <ClInclude Include="MyComboLine.h" />
+    <ClInclude Include="MyComboLineButton.h" />
+    <ClInclude Include="MyFileDialog.h" />
+    <ClInclude Include="MyLogDlg.h" />
+    <ClInclude Include="MyPrintSetDlg.h" />
+    <ClInclude Include="MyToolBar.h" />
+    <ClInclude Include="OwnerDrawListBox.h" />
+    <ClInclude Include="PreviewFileDlg.h" />
+    <ClInclude Include="PrintColorDlg.h" />
+    <ClInclude Include="PrinterUtils.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="SerialPort.h" />
+    <ClInclude Include="serialport_wrapper.h" />
+    <ClInclude Include="SnapCursor.h" />
+    <ClInclude Include="SplashWindow.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="TabEditDlg.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="MyCAM2.h" />
+    <ClInclude Include="MyCAM2Doc.h" />
+    <ClInclude Include="MyCAM2View.h" />
+    <ClInclude Include="traceUtils.h" />
+    <ClInclude Include="uni2ansi.h" />
+    <ClInclude Include="ViewTree.h" />
+    <ClInclude Include="WinErrorUtils.h" />
+    <ClInclude Include="WinVerUtils.h" />
+    <ClInclude Include="WireSetInfo_old.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\GridCtrl_src\GridCell.cpp" />
+    <ClCompile Include="..\GridCtrl_src\GridCellBase.cpp" />
+    <ClCompile Include="..\GridCtrl_src\GridCtrl.cpp" />
+    <ClCompile Include="..\GridCtrl_src\GridDropTarget.cpp" />
+    <ClCompile Include="..\GridCtrl_src\InPlaceEdit.cpp" />
+    <ClCompile Include="..\GridCtrl_src\TitleTip.cpp" />
+    <ClCompile Include="ChildFrm.cpp" />
+    <ClCompile Include="ClassView.cpp" />
+    <ClCompile Include="CmdAlias.cpp" />
+    <ClCompile Include="ColorPrtIO.cpp" />
+    <ClCompile Include="DefaultColourPicker.cpp" />
+    <ClCompile Include="DIB.CPP" />
+    <ClCompile Include="DIB2.CPP" />
+    <ClCompile Include="DIBStatic.cpp" />
+    <ClCompile Include="DllUpdater.cpp" />
+    <ClCompile Include="DwgConvert.cpp" />
+    <ClCompile Include="DxfLoadThread.cpp" />
+    <ClCompile Include="DwgProgressDlg.cpp" />
+    <ClCompile Include="NcListBar.cpp" />
+    <ClCompile Include="PrintColor.cpp" />
+    <ClCompile Include="RemoteSupportDlg.cpp" />
+    <ClCompile Include="RemoteHost.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\Remote\RemoteMatch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="DNCComm.cpp" />
+    <ClCompile Include="FileView.cpp" />
+    <ClCompile Include="GenericPicker.cpp" />
+    <ClCompile Include="GLCamera.cpp" />
+    <ClCompile Include="GLView.cpp" />
+    <ClCompile Include="HotkeyDlg.cpp" />
+    <ClCompile Include="ImageSelMfcBar.cpp" />
+    <ClCompile Include="MyMainToolBar.cpp" />
+    <ClCompile Include="IniDrawSetDlg.cpp" />
+    <ClCompile Include="InitSetDlg.cpp" />
+    <ClCompile Include="IniWirePost.cpp" />
+    <ClCompile Include="IniWireSetDlg.cpp" />
+    <ClCompile Include="InputEdit.cpp" />
+    <ClCompile Include="jxglTracker.cpp" />
+    <ClCompile Include="LangManager.cpp" />
+    <ClCompile Include="LangSatelliteApp.cpp" />
+    <ClCompile Include="LangSelectDlg.cpp" />
+    <ClCompile Include="LockCheckDlg.cpp" />
+    <ClCompile Include="LogListBox.cpp" />
+    <ClCompile Include="MachineArray.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="MessageBoxDlg.cpp" />
+    <ClCompile Include="MyBarView.cpp" />
+    <ClCompile Include="MyComboLine.cpp" />
+    <ClCompile Include="MyComboLineButton.cpp" />
+    <ClCompile Include="MyFileDialog.cpp" />
+    <ClCompile Include="MyLogDlg.cpp" />
+    <ClCompile Include="MyPrintSetDlg.cpp" />
+    <ClCompile Include="MyToolBar.cpp" />
+    <ClCompile Include="OwnerDrawListBox.cpp" />
+    <ClCompile Include="PreviewFileDlg.cpp" />
+    <ClCompile Include="PrintColorDlg.cpp" />
+    <ClCompile Include="PrinterUtils.cpp" />
+    <ClCompile Include="SerialPort.cpp" />
+    <ClCompile Include="serialport_wrapper.cpp" />
+    <ClCompile Include="SnapCursor.cpp" />
+    <ClCompile Include="SplashWindow.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="CrashRecovery.cpp" />
+    <ClCompile Include="MyCAM2.cpp" />
+    <ClCompile Include="MyCAM2Doc.cpp" />
+    <ClCompile Include="MyCAM2View.cpp" />
+    <ClCompile Include="TabEditDlg.cpp" />
+    <ClCompile Include="uni2ansi.cpp" />
+    <ClCompile Include="ViewTree.cpp" />
+    <ClCompile Include="WinVerUtils.cpp" />
+    <ClCompile Include="WireSetInfo_old.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="MyCAM2.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="MyCAM2.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
